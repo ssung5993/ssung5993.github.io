@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소·돼지 감염병리 한눈에 보기</title>
+<style>
+@font-face{font-family:'GmarketSans';font-style:normal;font-weight:500;font-display:swap;
+  src:local('GmarketSansMedium'),local('지마켓산스 Medium'),
+      url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');}
+@font-face{font-family:'GmarketSans';font-style:normal;font-weight:700;font-display:swap;
+  src:local('GmarketSansBold'),local('지마켓산스 Bold'),
+      url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');}
+
+:root{--ink:#111;--red:#c62828;--navy:#1f3a68;--gray:#6b6b6b;--line:#9a9a9a;}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:#d6d6d6;font-family:'GmarketSans','맑은 고딕','Malgun Gothic','Apple SD Gothic Neo',sans-serif;
+  font-weight:500;color:var(--ink);font-size:13.6px;line-height:1.6;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;}
+.page{width:210mm;max-width:100%;min-height:297mm;margin:14px auto;padding:12mm 11mm 14mm;background:#fff;
+  box-shadow:0 2px 10px rgba(0,0,0,.22);position:relative;overflow:hidden;}
+.pno{position:absolute;right:11mm;bottom:6mm;font-size:11px;color:#8a8a8a;}
+
+/* 제목 */
+.doc-title{font-weight:700;font-size:25px;color:#111;letter-spacing:-.4px;margin:0 0 6px;line-height:1.3;padding-bottom:6px;border-bottom:2px solid #111;}
+.doc-title .num{color:var(--red);}
+.doc-title .en{font-size:13px;color:var(--gray);font-weight:500;margin-left:6px;}
+.doc-sub{font-size:12.8px;color:var(--gray);margin:0 0 10px;line-height:1.55;}
+.hr-hand{display:none;}
+
+/* 위계 */
+h2.lv1{display:block;font-weight:700;font-size:20px;color:#111;margin:22px 0 8px;padding-bottom:4px;border-bottom:1px solid #111;line-height:1.35;}
+h2.lv1 .en{font-size:13px;color:var(--gray);font-weight:500;margin-left:6px;}
+h3.lv2{font-weight:700;font-size:18px;color:var(--navy);margin:16px 0 5px 2px;line-height:1.35;}
+h4.lv3{font-weight:700;font-size:16.5px;color:#111;margin:11px 0 4px 10px;line-height:1.35;}
+h5.lv4{font-weight:700;font-size:15.5px;color:#111;margin:9px 0 3px 18px;line-height:1.35;}
+
+ul{list-style:none;margin:0;padding:0;}
+li{position:relative;padding-left:15px;margin:2px 0;}
+li::before{position:absolute;left:0;top:0;}
+ul.d{margin-left:22px;}
+ul.d>li::before{content:"◆";font-size:9px;color:#111;top:1px;}
+ul.c{margin-left:38px;}
+ul.c>li{font-size:12.8px;color:#222;}
+ul.c>li::before{content:"✓";color:var(--red);font-weight:700;}
+ul.d ul.c{margin-left:14px;}
+
+b,strong{font-weight:700;}
+.r{color:var(--red);font-weight:700;}
+.k{color:#111;font-weight:700;}
+.gray{color:var(--gray);font-size:12.6px;}
+.sp{font-family:'Times New Roman',Times,serif;font-style:italic;color:var(--navy);font-size:14.5px;}
+.hl,.hlp{background:linear-gradient(transparent 58%,#fadcdc 58%);}
+.hlb{background:linear-gradient(transparent 58%,#dbe6f3 58%);}
+.up{color:var(--red);font-weight:700;}
+.dn{color:var(--navy);font-weight:700;}
+
+/* 출처 태그: 수업=빨강 / 필기=남색 / 보충(원리)=회색 테두리 / 시험=빨강 채움 */
+.tag{display:inline-block;font-size:10.5px;line-height:15px;padding:0 5px;border-radius:3px;margin:0 3px;vertical-align:1px;font-weight:700;background:#fff;}
+.t-rec{color:var(--red);border:1px solid var(--red);}
+.t-pen{color:var(--navy);border:1px solid var(--navy);}
+.t-tip{color:var(--gray);border:1px solid #b5b5b5;font-weight:500;}
+.t-ex{color:#fff;background:var(--red);border:1px solid var(--red);}
+
+/* 박스 */
+.memo{border:1px solid #c8c8c8;background:#fafafa;padding:8px 12px;margin:10px 4px 12px 12px;color:#111;border-radius:2px;}
+.memo .mt{font-weight:700;color:#111;margin-bottom:3px;}
+.memo.red{border:1.5px dashed var(--red);background:#fff;}
+.memo.red .mt{color:var(--red);}
+.memo.blue .mt{color:var(--navy);}
+.memo.green{border-left:3px solid #2e7d32;}
+.memo.green .mt{color:#2e7d32;}
+.memo.violet{border:1px solid var(--navy);background:#fff;}
+.memo.violet .mt{color:var(--navy);}
+.memo ul.d{margin-left:4px;}
+.memo ul.c{margin-left:18px;}
+.side{background:#f4f4f4;border-left:3px solid #111;padding:6px 10px;margin:8px 4px 10px 12px;color:#111;font-size:12.8px;}
+.side .mt{font-weight:700;color:#111;}
+.clear{clear:both;}
+
+/* 표 */
+table{width:calc(100% - 12px);margin:8px 0 12px 12px;border-collapse:collapse;font-size:11.6px;line-height:1.45;color:#111;background:#fff;}
+caption{caption-side:top;text-align:left;font-size:15.5px;font-weight:700;color:#111;padding:0 0 5px;line-height:1.35;}
+th{background:#dee6ef;color:#111;font-weight:700;padding:4px 5px;border:1px solid var(--line);text-align:center;}
+td{padding:4px 5px;border:1px solid var(--line);vertical-align:middle;}
+tbody tr td{background:#fff;}
+tbody tr.hi td{background:#fff7f7;}
+td.c,th.c{text-align:center;}
+td.kc{font-weight:700;background:#f2efe8 !important;text-align:center;color:#111;}
+.tnote{font-size:11px;color:var(--gray);margin:-8px 0 10px 14px;line-height:1.45;}
+
+.two{display:flex;gap:10px;margin-left:12px;}
+.two>div{flex:1;min-width:0;}
+.two table{margin-left:0;width:100%;}
+.two .memo,.two .side{margin-left:0;margin-right:0;}
+
+/* 사진·모식도 */
+figure.fig{margin:8px 0 12px 12px;background:#fff;border:1px solid #cfcfcf;padding:5px;}
+figure.fig img{width:100%;display:block;}
+figure.fig figcaption{font-size:11.8px;color:var(--gray);line-height:1.45;margin-top:4px;}
+figure.fig figcaption b{color:#111;}
+.figrow{display:flex;gap:8px;margin-left:12px;align-items:flex-start;}
+.figrow figure.fig{margin:8px 0 12px 0;flex:1;min-width:0;}
+.diagram{margin:8px 0 12px 12px;background:#fff;border:1px solid #cfcfcf;padding:6px 8px 4px;}
+.diagram .dt{font-weight:700;color:#111;font-size:13.6px;margin-bottom:2px;}
+.diagram svg{width:100%;height:auto;display:block;font-family:'GmarketSans','Malgun Gothic',sans-serif;}
+.diagram .dc{font-size:11.8px;color:var(--gray);line-height:1.45;margin-top:2px;}
+
+/* Check 문제 */
+.q{margin:8px 4px 10px 12px;padding:7px 12px;border-left:3px solid var(--red);background:#fafafa;color:#111;}
+.q .qt{font-weight:700;color:#111;}
+.q ol{margin:3px 0 3px 22px;padding:0;font-size:12.8px;}
+.q .ans{font-size:12.6px;color:#111;margin-top:3px;}
+.q .ans b{color:var(--red);}
+
+/* 좌측 목차 */
+#toc{position:fixed;left:0;top:0;bottom:0;width:236px;overflow-y:auto;background:#fff;border-right:1px solid #c4c4c4;
+  padding:14px 10px 20px 14px;font-size:12px;line-height:1.4;z-index:20;}
+#toc .tt{font-weight:700;font-size:13.6px;color:#111;border-bottom:2px solid #111;padding-bottom:6px;margin-bottom:8px;}
+#toc a{display:block;color:#111;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+#toc a:hover{color:var(--red);}
+#toc a.t1{font-weight:700;margin:9px 0 3px;font-size:12.4px;}
+#toc a.t1::before{content:"";display:inline-block;width:3px;height:11px;background:var(--red);margin-right:6px;vertical-align:-1px;}
+#toc a.t2{color:#444;padding-left:12px;margin:2px 0;font-size:11.6px;}
+@media (min-width:1001px){body{padding-left:240px;}}
+@media (max-width:1000px){
+  #toc{position:sticky;top:0;bottom:auto;width:auto;height:auto;display:flex;gap:6px;overflow-x:auto;overflow-y:hidden;
+    padding:8px 10px;border-right:0;border-bottom:1px solid #c4c4c4;}
+  #toc .tt,#toc a.t2{display:none;}
+  #toc a.t1{flex:0 0 auto;margin:0;border:1px solid #9a9a9a;border-radius:14px;padding:3px 10px;font-size:11.6px;background:#fff;}
+  #toc a.t1::before{display:none;}
+}
+html{scroll-behavior:smooth;}
+h2.lv1,h3.lv2{scroll-margin-top:12px;}
+@media (max-width:1000px){h2.lv1,h3.lv2{scroll-margin-top:52px;}}
+
+@media print{
+  body{background:none;padding-left:0;}
+  #toc{display:none;}
+  .page{margin:0;box-shadow:none;page-break-after:always;break-after:page;}
+  .page:last-child{page-break-after:auto;}
+}
+@page{size:A4;margin:0;}
+@media (max-width:800px){
+  .page{width:100%;min-height:auto;padding:16px;}
+  .two,.figrow{display:block;margin-left:0;}
+  .figrow figure.fig{margin:8px 0;}
+  table{width:100%;margin-left:0;font-size:11px;}
+  ul.d{margin-left:8px;} ul.c{margin-left:20px;}
+  .memo,.side,.q,figure.fig,.diagram{margin-left:0;}
+}
+</style>
+</head>
+<body>
+<nav id="toc"><div class="tt">★ 소·돼지 감염병리 한눈에 보기</div><a class="t1" href="#s1" title="Ⅰ. 증상별 묶음">Ⅰ. 증상별 묶음</a><a class="t1" href="#s2" title="Ⅱ. 같은 소견, 다른 질병 — 헷갈리는 짝 비교">Ⅱ. 같은 소견, 다른 질병 — 헷갈리는 짝 비교</a><a class="t2" href="#s2-1" title="Ⓐ 조직·육안 소견이 같은 짝">Ⓐ 조직·육안 소견이 같은 짝</a><a class="t2" href="#s2-2" title="Ⓑ 임상증상·검사 소견이 같은 짝">Ⓑ 임상증상·검사 소견이 같은 짝</a><a class="t1" href="#s3" title="Ⅲ. 원인체 특성 — 핵산·외피·봉입체·그람">Ⅲ. 원인체 특성 — 핵산·외피·봉입체·그람</a><a class="t2" href="#s3-1" title="Ⓐ 바이러스 — RNA / DNA · 외피 · 봉입체">Ⓐ 바이러스 — RNA / DNA · 외피 · 봉입체</a><a class="t2" href="#s3-2" title="Ⓑ 세균 — 그람 · 특수 성질 · 배양">Ⓑ 세균 — 그람 · 특수 성질 · 배양</a></nav>
+<section class="page"><style>
+.an{display:inline-block;font-size:10.5px;line-height:15px;padding:0 5px;border-radius:3px;font-weight:700;color:#fff;}
+.an.c{background:#1f3a68}.an.p{background:#c62828}.an.b{background:#6b6b6b}
+table{font-size:10.6px;line-height:1.3;margin:4px 0 7px 12px}
+td,th{padding:2px 4px}
+caption{font-size:13.6px;padding-bottom:2px}
+h2.lv1{margin:10px 0 5px}
+.tnote{margin:-5px 0 6px 14px}
+td.kc{text-align:left}
+table.cmp{font-size:10px;line-height:1.25}
+table.cmp td{padding:1.5px 4px}
+table.cmp td:nth-child(3){text-align:left}
+table.vt{font-size:10px;line-height:1.25}
+table.vt td{padding:1.5px 4px}
+table.vt td.l{text-align:left}
+tr.grp td{background:#eef1f6!important;text-align:left;font-weight:700;color:#1f3a68;padding:2px 6px}
+.memo.rule{font-size:11.2px;line-height:1.45;padding:5px 10px;margin:4px 0 8px 12px}
+.memo.rule p{margin:0;font-size:11.2px}
+</style><h1 class="doc-title"><span class="num">★</span> 소·돼지 감염병리 한눈에 보기 <span class="en">Cattle Ⅰ·Ⅱ + Swine Ⅰ·Ⅱ</span></h1><p class="doc-sub">병리집담회1 소 감염병리진단 (Ⅰ)·(Ⅱ), 돼지 감염병리진단 (Ⅰ)·(Ⅱ) 정리본 4개를 비슷한 증상끼리 묶음 &nbsp;|&nbsp; <span class="an c">소</span> <span class="an p">돼지</span> <span class="an b">소·돼지</span> &nbsp;|&nbsp; <span class="r">빨강</span> = 홀마크</p><h2 class="lv1" id="s1">Ⅰ. 증상별 묶음</h2><table>
+<caption>① 소화기 — 설사·장염</caption>
+<thead><tr><th style="width:18%">질병</th><th style="width:15%">원인체</th><th style="width:25%">육안</th><th style="width:20%">조직</th><th>감별 키워드</th></tr></thead>
+<tbody>
+<tr><td class="kc"><span class="an c">소</span> Rota</td><td>BRV</td><td>장 발적·충출혈, 점막 탈락</td><td><span class="r">Villus atrophy</span> (융모 끝)</td><td><b>&lt;2주</b>, 수양성 설사 → 혈변</td></tr>
+<tr><td class="kc"><span class="an c">소</span> Corona</td><td>BCoV</td><td>출혈성 장염</td><td><span class="r">Villus atrophy</span> (융모 중간)</td><td><b>1~3주</b>, Rota보다 severe, 성우 = winter dysentery</td></tr>
+<tr class="hi"><td class="kc"><span class="an p">돼지</span> PED · 3종</td><td>PEDV (코로나)</td><td><span class="r">소장벽이 투명할 정도로 얇음</span></td><td>Villus atrophy, IHC 융모 양성</td><td><b>&lt;2주 거의 100% 폐사</b>, 모돈 무유증 → 인공감염</td></tr>
+<tr><td class="kc"><span class="an c">소</span> Crypto</td><td><i>C. parvum</i> (원충)</td><td>소장 울혈, 괴사궤양성 점막</td><td>Villus atrophy + <b>원충</b></td><td>1~4주, <b>단숙주</b>, 혈변 드묾, <b>분변 부유법</b></td></tr>
+<tr><td class="kc"><span class="an c">소</span> Johne's · 2종</td><td>MAP (AFB)</td><td><span class="r">회장 점막 비후</span>(뇌회 모양)</td><td><span class="r">Diffuse 육아종</span>, MGC, AF+ rod</td><td><b>성우</b> 만성 설사·소모, 잠복 2~5년, 빙산</td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> Salmonellosis</td><td><i>S.</i> Typhimurium / Choleraesuis</td><td><span class="r">Button ulcer</span> / 괴사성 대장염·전신(폐렴·비장 종대)</td><td>MØ 안 생존, C3b 회피 ✕ → 급성 괴사</td><td>Choleraesuis = 패혈증(SpvB)·피부 홍반 / 경계부 채취·RV broth</td></tr>
+<tr><td class="kc"><span class="an c">소</span> BVD 설사형</td><td>Pestivirus</td><td>대장 녹색·회백색 수양성 설사</td><td>—</td><td>이름만 설사, <b>메인은 유산</b>(→⑥)</td></tr>
+</tbody>
+</table><p class="tnote">* 공격 깊이: 로타(끝) &lt; 코로나(중간) &lt; 파보(crypt) / Button ulcer = 살모넬라 or CSF</p><table>
+<caption>② 호흡기 — 폐렴·흉막염·비염</caption>
+<thead><tr><th style="width:18%">질병</th><th style="width:15%">원인체</th><th style="width:25%">육안</th><th style="width:20%">조직</th><th>감별 키워드</th></tr></thead>
+<tbody>
+<tr class="hi"><td class="kc"><span class="an c">소</span> Shipping fever</td><td><i>M. haemolytica</i></td><td><span class="r">Cranioventral</span> 섬유소성 기관지·흉막폐렴</td><td><span class="r">Oat cell</span></td><td>수송 스트레스 → Ⅱ 비교표</td></tr>
+<tr class="hi"><td class="kc"><span class="an p">돼지</span> 흉막폐렴 (APP)</td><td><i>A. pleuropneumoniae</i></td><td>심한 섬유소성 흉막염 + <span class="r">black consolidation</span></td><td><span class="r">Oat-shaped cell</span></td><td>비육돈 → Ⅱ 비교표</td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> 유행성 폐렴</td><td><i>M. hyopneumoniae</i></td><td><b>전엽(cranial lobe)</b> 경화, "fish flesh"</td><td><span class="r">BALT hyperplasia</span></td><td>섬모 공격 → 2차 감염, <b>균분리 ✕ → 조직 PCR</b></td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> PRRS · 3종</td><td>Arterivirus</td><td><span class="r">간질성 폐렴</span>, 모자이크</td><td>폐포 간질 비후</td><td>자돈 기침 + <b>모돈 유산</b>, 폐 대식세포(PAM)</td></tr>
+<tr><td class="kc"><span class="an c">소</span> Tuberculosis · 2종</td><td><i>M. bovis</i></td><td>폐·LN <b>결절</b>, 노란 <span class="r">치즈양 괴사</span></td><td><span class="r">Nodular 육아종</span>(TH1), 광물화</td><td>요네병(장·diffuse)과 짝, 도축장 발견</td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> 위축성 비염</td><td>BB + toxigenic PM type D</td><td><span class="r">Deviated snout</span>, 비갑개 위축(0~5)</td><td>파골세포 증식, 뼈벽 소실</td><td><b>P1–P2 사이 횡단</b>, 육안만으로 진단 가능</td></tr>
+</tbody>
+</table><table>
+<caption>③ 다발성 장막염 (흉막·심낭·복막·관절·뇌막)</caption>
+<thead><tr><th style="width:18%">질병</th><th style="width:15%">원인체</th><th style="width:25%">육안</th><th style="width:20%">조직·배양</th><th>감별 키워드</th></tr></thead>
+<tbody>
+<tr><td class="kc"><span class="an p">돼지</span> Glässer병</td><td><i>G. parasuis</i></td><td><span class="r">Fibrinous</span> 다발성 장막염</td><td>NAD 요구 → Chocolate, satellite</td><td><b>포유·이유자돈</b>, 상재균, 교차방어 ✕</td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> <i>S. suis</i></td><td><i>S. suis</i> (G+)</td><td><span class="r">Suppurative</span> 장막염 + <b>심한 화농성 뇌막염</b></td><td>Blood agar α-용혈</td><td><b>페달링</b>, 나이 무관, <b>인수공통</b></td></tr>
+</tbody>
+</table><p class="tnote">* APP는 장막염 ✕(흉막염만) / 다른 강의: 닭 APEC도 섬유소성 장막염</p><table>
+<caption>④ 수포·피부</caption>
+<thead><tr><th style="width:18%">질병</th><th style="width:15%">원인체</th><th style="width:25%">육안</th><th style="width:20%">조직</th><th>감별 키워드</th></tr></thead>
+<tbody>
+<tr class="hi"><td class="kc"><span class="an b">소·돼지</span> FMD · 1종</td><td>FMDV (RNA)</td><td>성체 입·발굽 <span class="r">수포</span> / 어린 개체 <span class="r">Tiger heart</span></td><td>Zenker's 괴사 + 단핵세포</td><td>αvβ6 integrin 분포 차이 / <b>소 = 침흘림, 돼지 = 발굽(coronet)</b>, 배출량 돼지 &gt; 소</td></tr>
+<tr><td class="kc"><span class="an c">소</span> LSD · 2종</td><td>Capripoxvirus</td><td>단단한 피부 결절, <span class="r">sit-fast</span></td><td><span class="r">세포질 내 호산성 봉입체</span>, 괴사성 피부염·혈관염</td><td><b>모기</b>, 가을·해안 / DDx 많아 육안 확진 ✕</td></tr>
+</tbody>
+</table><span class="pno">1</span></section><section class="page"><table>
+<caption>⑤ 전신 출혈·패혈증</caption>
+<thead><tr><th style="width:18%">질병</th><th style="width:15%">원인체</th><th style="width:25%">육안</th><th style="width:20%">조직</th><th>감별 키워드</th></tr></thead>
+<tbody>
+<tr class="hi"><td class="kc"><span class="an p">돼지</span> ASF · 1종</td><td>Asfivirus (<b>DNA</b>)</td><td><span class="r">거대비장 + 위간LN·신장LN 충출혈</span></td><td><span class="r">Lymphoid depletion</span></td><td>치사율 ~100%, <b>백신 ✕</b>, 물렁진드기·잔반</td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> CSF · 1종</td><td>Pestivirus (RNA)</td><td><span class="r">Turkey egg kidney</span>, button ulcer, <span class="r">비장 변연부 출혈성 경색</span></td><td>—</td><td>편도 증폭, <b>수직전파</b>, 신생자돈 신경증상, ~80%</td></tr>
+</tbody>
+</table><table>
+<caption>⑥ 유·사산·기형</caption>
+<thead><tr><th style="width:18%">질병</th><th style="width:15%">원인체</th><th style="width:25%">육안 (태아)</th><th style="width:20%">조직</th><th>감별 키워드</th></tr></thead>
+<tbody>
+<tr class="hi"><td class="kc"><span class="an c">소</span> BVD</td><td>Pestivirus</td><td><span class="r">소뇌형성부전</span>, 점막 미란</td><td>—</td><td><b>임신 전 기간</b> 유산, PI, 국내 유산원인 <b>1위</b></td></tr>
+<tr><td class="kc"><span class="an c">소</span> Akabane</td><td>Orthobunyavirus</td><td>뇌수종, <span class="r">소뇌형성부전</span>, <b>관절 굴곡</b></td><td>비화농성 뇌척수염</td><td><b>모기·진드기</b>, 어미 무증상</td></tr>
+<tr><td class="kc"><span class="an c">소</span> Q fever</td><td><i>C. burnetii</i></td><td>태반염 (특징 소견 ✕)</td><td>Fibrin ring granuloma (not always)</td><td>사람 법정감염병, 유산원인 2위</td></tr>
+</tbody>
+</table><p class="tnote">* 돼지: PRRS(임신 후반 유산), CSF(태반감염 → 유산·선천성 진전), ASF도 유산</p><table>
+<caption>⑦ 근육·뼈·턱</caption>
+<thead><tr><th style="width:18%">질병</th><th style="width:15%">원인체</th><th style="width:25%">육안</th><th style="width:20%">조직</th><th>감별 키워드</th></tr></thead>
+<tbody>
+<tr><td class="kc"><span class="an c">소</span> Blackleg · 2종</td><td><i>C. chauvoei</i></td><td><span class="r">검은 근육</span>, 열감, <span class="r">crepitus</span></td><td>Gas bubble, 응고괴사, 세균 집락</td><td>급사, 포르말린에 뜸</td></tr>
+<tr><td class="kc"><span class="an c">소</span> Lumpy jaw</td><td><i>A. bovis</i></td><td>턱<b>뼈</b> 딱딱한 종괴, osteomyelitis</td><td><span class="r">Sulfur granule</span> (Splendore-Hoeppli)</td><td>vs Wooden tongue(혀) / Bottle jaw(저알부민 부종)</td></tr>
+</tbody>
+</table><h2 class="lv1" id="s2">Ⅱ. 같은 소견, 다른 질병 — 헷갈리는 짝 비교</h2><h3 class="lv2" id="s2-1">Ⓐ 조직·육안 소견이 같은 짝</h3><table class="cmp">
+<thead><tr><th style="width:12%">공통 소견</th><th style="width:22%">해당 질병</th><th>구별 포인트</th></tr></thead>
+<tbody>
+<tr class="hi"><td class="kc">Oat cell<br><span class="gray">(길쭉한 변성 백혈구)</span></td><td><span class="an c">소</span> Shipping fever (<i>M. haemolytica</i>)<br><span class="an p">돼지</span> 흉막폐렴 (APP)</td><td><b>공통</b>: Gram(−), 백혈구 독소(RTX계)로 막에 pore → 부종·elongation, 응고괴사를 둘러쌈<br><b>소</b> = Leukotoxin(반추류 백혈구만), 수송 스트레스, <span class="r">cranioventral</span>, 주로 호중구 / <b>돼지</b> = Apx Ⅰ~Ⅲ, 비육돈, <span class="r">black consolidation + 심한 흉막염</span>, 주로 MØ, NAD 요구</td></tr>
+<tr class="hi"><td class="kc">Button ulcer<br><span class="gray">(장 단추양 궤양)</span></td><td><span class="an p">돼지</span> Salmonellosis (<i>S.</i> Typhimurium)<br><span class="an p">돼지</span> CSF (만성형, 맹결장)</td><td><b>살모넬라</b> = 설사·고열, 균 배양(RV broth·XLD) / <b>CSF</b> = <span class="r">turkey egg kidney</span>(신장 점상출혈) + <span class="r">비장 변연부 경색</span> 동반, 바이러스 검사<br><span class="gray">* 단추 = 장 궤양, 신장은 "칠면조 알" 무늬 — 둘 다 CSF 3대 소견</span></td></tr>
+<tr><td class="kc">Acid-fast rod<br>+ 육아종</td><td><span class="an c">소</span> Johne's (MAP)<br><span class="an c">소</span> Tuberculosis (<i>M. bovis</i>)</td><td><b>요네병</b> = 장(회장), <span class="r">diffuse</span>(TH2·IL-4), 괴사 ✕, 균 많음 / <b>결핵</b> = 폐·LN, <span class="r">nodular</span>(TH1·IFN-γ), <span class="r">치즈양 괴사</span>·광물화</td></tr>
+<tr><td class="kc">화농육아종<br><span class="gray">(턱 종창)</span></td><td><span class="an c">소</span> Lumpy jaw · Wooden tongue · Bottle jaw</td><td><b>Lumpy jaw</b> = 턱<b>뼈</b>, <span class="r">sulfur granule</span>(<i>A. bovis</i>) / <b>Wooden tongue</b> = <b>혀</b>(<i>Actinobacillus</i>) / <b>Bottle jaw</b> = 감염 ✕, 저알부민 부종(말랑)</td></tr>
+<tr><td class="kc">Cranioventral<br>폐 경화</td><td><span class="an c">소</span> Shipping fever<br><span class="an p">돼지</span> 유행성 폐렴</td><td><b>Shipping fever</b> = 섬유소성, 소엽간 중격 젤라틴 부종, oat cell / <b>유행성 폐렴</b> = 전엽만, "fish flesh", <span class="r">BALT 증생</span>, 균분리 ✕ → PCR<br><span class="gray">* PRRS = 간질성, 폐 전체 + 모자이크</span></td></tr>
+<tr class="hi"><td class="kc">비장 이상</td><td><span class="an p">돼지</span> ASF · CSF</td><td><b>ASF</b> = <span class="r">거대비장</span>(검붉고 둥근 끝) + 위간·신장 LN 충출혈, lymphoid depletion / <b>CSF</b> = 크기 정상, <span class="r">변연부 출혈성 경색</span></td></tr>
+<tr><td class="kc">심근 흰 줄무늬</td><td><span class="an b">소·돼지</span> FMD (어린 개체)</td><td><span class="r">Tiger heart</span> = Zenker's 괴사 / DDx: <b>White muscle disease</b>(Vit E·Se 결핍) — 성체에 수포 동반이면 FMD</td></tr>
+<tr class="hi"><td class="kc">소뇌형성부전<br><span class="gray">(유산 태아)</span></td><td><span class="an c">소</span> BVD · Akabane</td><td><b>BVD</b> = 임신 전 기간 유산, PI(40~120일), 점막 미란 / <b>Akabane</b> = <span class="r">관절 굴곡 + 뇌수종</span>, 모기·진드기, 어미 무증상</td></tr>
+</tbody>
+</table><h3 class="lv2" id="s2-2">Ⓑ 임상증상·검사 소견이 같은 짝</h3><table class="cmp">
+<thead><tr><th style="width:12%">공통 소견</th><th style="width:22%">해당 질병</th><th>구별 포인트</th></tr></thead>
+<tbody>
+<tr><td class="kc">Villus atrophy<br><span class="gray">(수양성 설사)</span></td><td><span class="an c">소</span> Rota · Corona · Crypto<br><span class="an p">돼지</span> PED</td><td><b>일령</b>: Rota &lt;2주 / Corona 1~3주 / Crypto 1~4주 / PED &lt;2주(거의 100% 폐사)<br><b>단서</b>: 공격 깊이 끝(Rota) &lt; 중간(Corona) / Crypto = 원충 보임·부유법 / PED = <span class="r">소장벽 투명</span></td></tr>
+<tr class="hi"><td class="kc">섬유소성 흉막염·<br>장막염</td><td><span class="an p">돼지</span> APP · Glässer · <i>S. suis</i></td><td><b>APP</b> = 장막염 ✕(흉막염만), 비육돈, oat cell / <b>Glässer</b> = <span class="r">fibrinous</span> 다발성, 자돈 / <b><i>S. suis</i></b> = <span class="r">suppurative</span> + 심한 화농성 뇌막염, 페달링</td></tr>
+<tr><td class="kc">NAD 요구<br><span class="gray">(satellite)</span></td><td><span class="an p">돼지</span> APP · Glässer</td><td>둘 다 Chocolate agar + <i>S. aureus</i> 옆 satellite / G(−)인데 MacConkey ✕ (위축성 비염 PM도 MacConkey ✕)</td></tr>
+<tr><td class="kc">구강 수포·미란</td><td><span class="an b">소·돼지</span> FMD<br><span class="an c">소</span> BVD 점막병형</td><td><b>FMD</b> = 입·<b>발굽</b> 수포, 침흘림·파행, 전염률 ~100% / <b>BVD</b> = 비강·구강 점막 미란(구제역과 비슷) + 설사·<b>유산</b></td></tr>
+<tr><td class="kc">모기 매개</td><td><span class="an c">소</span> LSD · Akabane</td><td><b>LSD</b> = 피부 결절·sit-fast, 가을·해안, 산발적 / <b>Akabane</b> = 어미 무증상, 기형 송아지 (직접 전파 ✕)</td></tr>
+</tbody>
+</table><span class="pno">2</span></section><section class="page"><h2 class="lv1" id="s3">Ⅲ. 원인체 특성 — 핵산·외피·봉입체·그람</h2><h3 class="lv2" id="s3-1">Ⓐ 바이러스 — RNA / DNA · 외피 · 봉입체</h3><table class="vt">
+<thead><tr><th style="width:15%">질병</th><th style="width:22%">과 / 속</th><th style="width:11%">핵산</th><th style="width:7%">외피</th><th style="width:17%">봉입체</th><th>기억 포인트</th></tr></thead>
+<tbody>
+<tr class="grp"><td colspan="6">RNA 바이러스 — 8종 (변이 많음 → 백신 어려움)</td></tr>
+<tr><td class="kc"><span class="an c">소</span> Rota</td><td class="l">Reoviridae / <i>Rotavirus</i></td><td><b class="r">dsRNA</b>·분절</td><td>✕</td><td class="l">—</td><td class="l">RNA인데 <b>이중가닥</b> / 외피 ✕ → 환경 저항성↑</td></tr>
+<tr><td class="kc"><span class="an c">소</span> Corona (BCoV)</td><td class="l">Coronaviridae / <i>Betacoronavirus</i></td><td>+ssRNA</td><td>○</td><td class="l">—</td><td class="l">성우 = winter dysentery</td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> PED</td><td class="l">Coronaviridae / <i>Alphacoronavirus</i></td><td>+ssRNA</td><td>○</td><td class="l">—</td><td class="l">소 Corona와 같은 과</td></tr>
+<tr><td class="kc"><span class="an c">소</span> BVD</td><td class="l">Flaviviridae / <i>Pestivirus</i></td><td>+ssRNA</td><td>○</td><td class="l">—</td><td class="l"><b>CSF와 같은 속</b> → 돼지 혈청검사 교차반응 <span class="tag t-tip">보충</span></td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> CSF</td><td class="l">Flaviviridae / <i>Pestivirus</i></td><td>+ssRNA</td><td>○*</td><td class="l">—</td><td class="l">40~60nm / *슬라이드는 "non-envelope" — Flaviviridae는 외피 있음(정리자 주의)</td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> PRRS</td><td class="l">Arteriviridae</td><td>+ssRNA</td><td>○</td><td class="l">—</td><td class="l">변이가 가장 많음, 폐포 대식세포(PAM)</td></tr>
+<tr><td class="kc"><span class="an b">소·돼지</span> FMD</td><td class="l">Picornaviridae / <i>Aphthovirus</i></td><td>+ssRNA</td><td>✕</td><td class="l">—</td><td class="l"><b>25~30nm</b> 아주 작음 / 외피 ✕</td></tr>
+<tr><td class="kc"><span class="an c">소</span> Akabane</td><td class="l">Peribunyaviridae / <i>Orthobunyavirus</i></td><td><b class="r">−ssRNA</b>·3분절</td><td>○</td><td class="l">—</td><td class="l">유일한 (−)가닥 / 모기·진드기</td></tr>
+<tr class="grp"><td colspan="6">DNA 바이러스 — 2종뿐 (LSD·ASF: 둘 다 외피 ○ · 큼 · 세포질 복제)</td></tr>
+<tr><td class="kc"><span class="an c">소</span> LSD</td><td class="l">Poxviridae / <i>Capripoxvirus</i></td><td><b class="r">dsDNA</b></td><td>○</td><td class="l"><b class="r">세포질 내</b> 호산성 (각질세포) <span class="tag t-rec">수업</span></td><td class="l">Pox = DNA인데 <b>세포질에서 복제</b></td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> ASF</td><td class="l">Asfarviridae / <i>Asfivirus</i></td><td><b class="r">dsDNA</b> 170~190kbp</td><td>○</td><td class="l">특징 소견 ✕ (세포질에서 복제)</td><td class="l"><b>200nm</b> 아주 큼 / 변이 적음·환경 저항성↑ / 백신 ✕</td></tr>
+</tbody>
+</table><p class="tnote">* 봉입체 "—" = 이 강의들에서 진단 포인트로 다루지 않음 / 외피 ✕(Rota·FMD) = 소독제·환경에 강함 <span class="tag t-tip">보충</span></p><div class="memo blue rule"><div class="mt">봉입체 위치 = 바이러스가 복제하는 곳 <span class="tag t-tip">보충</span></div><p>◆ <b>DNA → 핵 안</b>에서 복제 → <b class="r">핵내</b> 봉입체: ILT(헤르페스, Cowdry A · 가금) / ICH(아데노, 양염성 · 반려) / 파보(심근 · 반려)</p><p>&nbsp;&nbsp;&nbsp;예외 = <b>Pox(LSD)·ASFV</b> → DNA인데 세포질에서 복제 → 세포질</p><p>◆ <b>RNA → 세포질</b>에서 복제 → <b class="r">세포질 내</b> 봉입체: 광견병 Negri body(반려)</p><p>&nbsp;&nbsp;&nbsp;예외 = <b>CDV</b> → 핵내 + 세포질 <b>둘 다</b>(반려)</p></div><h3 class="lv2" id="s3-2">Ⓑ 세균 — 그람 · 특수 성질 · 배양</h3><table class="vt">
+<thead><tr><th style="width:24%">세균</th><th style="width:14%">질병</th><th style="width:15%">Gram · 형태</th><th style="width:22%">특징</th><th>배양 · 진단</th></tr></thead>
+<tbody>
+<tr><td class="kc"><span class="an c">소</span> <i>M. haemolytica</i></td><td>Shipping fever</td><td>G(−) 간균</td><td class="l">Leukotoxin, 비강 상재균</td><td class="l">-a로 끝남 → G(−)</td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> <i>A. pleuropneumoniae</i></td><td>흉막폐렴</td><td>G(−)</td><td class="l"><b>NAD 요구</b>, Apx Ⅰ~Ⅲ</td><td class="l">Chocolate·satellite / MacConkey ✕</td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> <i>G. parasuis</i></td><td>Glässer</td><td>G(−)</td><td class="l"><b>NAD 요구</b>, 상재균</td><td class="l">Chocolate·satellite / MacConkey ✕</td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> <i>P. multocida</i> D</td><td>위축성 비염</td><td>G(−)</td><td class="l">DNT 독소</td><td class="l">MacConkey ✕, mucoid·흙냄새</td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> <i>B. bronchiseptica</i></td><td>위축성 비염</td><td>G(−)</td><td class="l">PM 감염 길 터줌</td><td class="l">MacConkey ○</td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> <i>Salmonella</i></td><td>살모넬라증</td><td>G(−)</td><td class="l">MØ 안에서 생존</td><td class="l">MacConkey ○, RV broth·XLD</td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> <i>S. suis</i></td><td>연쇄구균증</td><td><b>G(+)</b> 연쇄구균</td><td class="l">편도 상재, 인수공통</td><td class="l">Blood agar α-용혈 / MacConkey ✕</td></tr>
+<tr><td class="kc"><span class="an p">돼지</span> <i>M. hyopneumoniae</i></td><td>유행성 폐렴</td><td><b>세포벽 ✕</b></td><td class="l">섬모에 부착</td><td class="l">균분리 ✕ → 조직 PCR</td></tr>
+<tr><td class="kc"><span class="an c">소</span> MAP · <i>M. bovis</i></td><td>요네병 · 결핵</td><td><b>G(+) AFB</b></td><td class="l">세포내, 매우 느림, 지질 세포벽</td><td class="l">acid-fast 염색 (빨간 막대)</td></tr>
+<tr><td class="kc"><span class="an c">소</span> <i>C. chauvoei</i></td><td>기종저</td><td>G(+) 간균</td><td class="l"><b>혐기 · 아포</b></td><td class="l">가스·crepitus</td></tr>
+<tr><td class="kc"><span class="an c">소</span> <i>A. bovis</i></td><td>Lumpy jaw</td><td>G(+)</td><td class="l"><b>혐기</b>, 구강 상재</td><td class="l">Sulfur granule</td></tr>
+<tr><td class="kc"><span class="an c">소</span> <i>C. burnetii</i></td><td>Q fever</td><td>G(−)</td><td class="l"><b>세포내 기생</b> <span class="tag t-tip">보충</span></td><td class="l">인수공통</td></tr>
+</tbody>
+</table><p class="tnote">* "-a로 끝나면 G(−)" — 예외: <i>Actinobacillus</i>(안 끝나도 G−) / <i>Listeria·Nocardia</i>(끝나도 G+) / <i>Mycoplasma</i>(세포벽 ✕) · DNA 추출 끓이기 G(+) 20분 / G(−) 10분</p><span class="pno">3</span></section>
+</body>
+</html>
