@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>반려동물 감염병리 한눈에 보기</title>
+<style>
+@font-face{font-family:'GmarketSans';font-style:normal;font-weight:500;font-display:swap;
+  src:local('GmarketSansMedium'),local('지마켓산스 Medium'),
+      url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');}
+@font-face{font-family:'GmarketSans';font-style:normal;font-weight:700;font-display:swap;
+  src:local('GmarketSansBold'),local('지마켓산스 Bold'),
+      url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');}
+
+:root{--ink:#111;--red:#c62828;--navy:#1f3a68;--gray:#6b6b6b;--line:#9a9a9a;}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:#d6d6d6;font-family:'GmarketSans','맑은 고딕','Malgun Gothic','Apple SD Gothic Neo',sans-serif;
+  font-weight:500;color:var(--ink);font-size:13.6px;line-height:1.6;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;}
+.page{width:210mm;max-width:100%;min-height:297mm;margin:14px auto;padding:12mm 11mm 14mm;background:#fff;
+  box-shadow:0 2px 10px rgba(0,0,0,.22);position:relative;overflow:hidden;}
+.pno{position:absolute;right:11mm;bottom:6mm;font-size:11px;color:#8a8a8a;}
+
+/* 제목 */
+.doc-title{font-weight:700;font-size:25px;color:#111;letter-spacing:-.4px;margin:0 0 6px;line-height:1.3;padding-bottom:6px;border-bottom:2px solid #111;}
+.doc-title .num{color:var(--red);}
+.doc-title .en{font-size:13px;color:var(--gray);font-weight:500;margin-left:6px;}
+.doc-sub{font-size:12.8px;color:var(--gray);margin:0 0 10px;line-height:1.55;}
+.hr-hand{display:none;}
+
+/* 위계 */
+h2.lv1{display:block;font-weight:700;font-size:20px;color:#111;margin:22px 0 8px;padding-bottom:4px;border-bottom:1px solid #111;line-height:1.35;}
+h2.lv1 .en{font-size:13px;color:var(--gray);font-weight:500;margin-left:6px;}
+h3.lv2{font-weight:700;font-size:18px;color:var(--navy);margin:16px 0 5px 2px;line-height:1.35;}
+h4.lv3{font-weight:700;font-size:16.5px;color:#111;margin:11px 0 4px 10px;line-height:1.35;}
+h5.lv4{font-weight:700;font-size:15.5px;color:#111;margin:9px 0 3px 18px;line-height:1.35;}
+
+ul{list-style:none;margin:0;padding:0;}
+li{position:relative;padding-left:15px;margin:2px 0;}
+li::before{position:absolute;left:0;top:0;}
+ul.d{margin-left:22px;}
+ul.d>li::before{content:"◆";font-size:9px;color:#111;top:1px;}
+ul.c{margin-left:38px;}
+ul.c>li{font-size:12.8px;color:#222;}
+ul.c>li::before{content:"✓";color:var(--red);font-weight:700;}
+ul.d ul.c{margin-left:14px;}
+
+b,strong{font-weight:700;}
+.r{color:var(--red);font-weight:700;}
+.k{color:#111;font-weight:700;}
+.gray{color:var(--gray);font-size:12.6px;}
+.sp{font-family:'Times New Roman',Times,serif;font-style:italic;color:var(--navy);font-size:14.5px;}
+.hl,.hlp{background:linear-gradient(transparent 58%,#fadcdc 58%);}
+.hlb{background:linear-gradient(transparent 58%,#dbe6f3 58%);}
+.up{color:var(--red);font-weight:700;}
+.dn{color:var(--navy);font-weight:700;}
+
+/* 출처 태그: 수업=빨강 / 필기=남색 / 보충(원리)=회색 테두리 / 시험=빨강 채움 */
+.tag{display:inline-block;font-size:10.5px;line-height:15px;padding:0 5px;border-radius:3px;margin:0 3px;vertical-align:1px;font-weight:700;background:#fff;}
+.t-rec{color:var(--red);border:1px solid var(--red);}
+.t-pen{color:var(--navy);border:1px solid var(--navy);}
+.t-tip{color:var(--gray);border:1px solid #b5b5b5;font-weight:500;}
+.t-ex{color:#fff;background:var(--red);border:1px solid var(--red);}
+
+/* 박스 */
+.memo{border:1px solid #c8c8c8;background:#fafafa;padding:8px 12px;margin:10px 4px 12px 12px;color:#111;border-radius:2px;}
+.memo .mt{font-weight:700;color:#111;margin-bottom:3px;}
+.memo.red{border:1.5px dashed var(--red);background:#fff;}
+.memo.red .mt{color:var(--red);}
+.memo.blue .mt{color:var(--navy);}
+.memo.green{border-left:3px solid #2e7d32;}
+.memo.green .mt{color:#2e7d32;}
+.memo.violet{border:1px solid var(--navy);background:#fff;}
+.memo.violet .mt{color:var(--navy);}
+.memo ul.d{margin-left:4px;}
+.memo ul.c{margin-left:18px;}
+.side{background:#f4f4f4;border-left:3px solid #111;padding:6px 10px;margin:8px 4px 10px 12px;color:#111;font-size:12.8px;}
+.side .mt{font-weight:700;color:#111;}
+.clear{clear:both;}
+
+/* 표 */
+table{width:calc(100% - 12px);margin:8px 0 12px 12px;border-collapse:collapse;font-size:11.6px;line-height:1.45;color:#111;background:#fff;}
+caption{caption-side:top;text-align:left;font-size:15.5px;font-weight:700;color:#111;padding:0 0 5px;line-height:1.35;}
+th{background:#dee6ef;color:#111;font-weight:700;padding:4px 5px;border:1px solid var(--line);text-align:center;}
+td{padding:4px 5px;border:1px solid var(--line);vertical-align:middle;}
+tbody tr td{background:#fff;}
+tbody tr.hi td{background:#fff7f7;}
+td.c,th.c{text-align:center;}
+td.kc{font-weight:700;background:#f2efe8 !important;text-align:center;color:#111;}
+.tnote{font-size:11px;color:var(--gray);margin:-8px 0 10px 14px;line-height:1.45;}
+
+.two{display:flex;gap:10px;margin-left:12px;}
+.two>div{flex:1;min-width:0;}
+.two table{margin-left:0;width:100%;}
+.two .memo,.two .side{margin-left:0;margin-right:0;}
+
+/* 사진·모식도 */
+figure.fig{margin:8px 0 12px 12px;background:#fff;border:1px solid #cfcfcf;padding:5px;}
+figure.fig img{width:100%;display:block;}
+figure.fig figcaption{font-size:11.8px;color:var(--gray);line-height:1.45;margin-top:4px;}
+figure.fig figcaption b{color:#111;}
+.figrow{display:flex;gap:8px;margin-left:12px;align-items:flex-start;}
+.figrow figure.fig{margin:8px 0 12px 0;flex:1;min-width:0;}
+.diagram{margin:8px 0 12px 12px;background:#fff;border:1px solid #cfcfcf;padding:6px 8px 4px;}
+.diagram .dt{font-weight:700;color:#111;font-size:13.6px;margin-bottom:2px;}
+.diagram svg{width:100%;height:auto;display:block;font-family:'GmarketSans','Malgun Gothic',sans-serif;}
+.diagram .dc{font-size:11.8px;color:var(--gray);line-height:1.45;margin-top:2px;}
+
+/* Check 문제 */
+.q{margin:8px 4px 10px 12px;padding:7px 12px;border-left:3px solid var(--red);background:#fafafa;color:#111;}
+.q .qt{font-weight:700;color:#111;}
+.q ol{margin:3px 0 3px 22px;padding:0;font-size:12.8px;}
+.q .ans{font-size:12.6px;color:#111;margin-top:3px;}
+.q .ans b{color:var(--red);}
+
+/* 좌측 목차 */
+#toc{position:fixed;left:0;top:0;bottom:0;width:236px;overflow-y:auto;background:#fff;border-right:1px solid #c4c4c4;
+  padding:14px 10px 20px 14px;font-size:12px;line-height:1.4;z-index:20;}
+#toc .tt{font-weight:700;font-size:13.6px;color:#111;border-bottom:2px solid #111;padding-bottom:6px;margin-bottom:8px;}
+#toc a{display:block;color:#111;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+#toc a:hover{color:var(--red);}
+#toc a.t1{font-weight:700;margin:9px 0 3px;font-size:12.4px;}
+#toc a.t1::before{content:"";display:inline-block;width:3px;height:11px;background:var(--red);margin-right:6px;vertical-align:-1px;}
+#toc a.t2{color:#444;padding-left:12px;margin:2px 0;font-size:11.6px;}
+@media (min-width:1001px){body{padding-left:240px;}}
+@media (max-width:1000px){
+  #toc{position:sticky;top:0;bottom:auto;width:auto;height:auto;display:flex;gap:6px;overflow-x:auto;overflow-y:hidden;
+    padding:8px 10px;border-right:0;border-bottom:1px solid #c4c4c4;}
+  #toc .tt,#toc a.t2{display:none;}
+  #toc a.t1{flex:0 0 auto;margin:0;border:1px solid #9a9a9a;border-radius:14px;padding:3px 10px;font-size:11.6px;background:#fff;}
+  #toc a.t1::before{display:none;}
+}
+html{scroll-behavior:smooth;}
+h2.lv1,h3.lv2{scroll-margin-top:12px;}
+@media (max-width:1000px){h2.lv1,h3.lv2{scroll-margin-top:52px;}}
+
+@media print{
+  body{background:none;padding-left:0;}
+  #toc{display:none;}
+  .page{margin:0;box-shadow:none;page-break-after:always;break-after:page;}
+  .page:last-child{page-break-after:auto;}
+}
+@page{size:A4;margin:0;}
+@media (max-width:800px){
+  .page{width:100%;min-height:auto;padding:16px;}
+  .two,.figrow{display:block;margin-left:0;}
+  .figrow figure.fig{margin:8px 0;}
+  table{width:100%;margin-left:0;font-size:11px;}
+  ul.d{margin-left:8px;} ul.c{margin-left:20px;}
+  .memo,.side,.q,figure.fig,.diagram{margin-left:0;}
+}
+</style>
+</head>
+<body>
+<nav id="toc"><div class="tt">★ 반려동물 감염병리 한눈에 보기</div><a class="t1" href="#s1" title="Ⅰ. 장기별 묶음">Ⅰ. 장기별 묶음</a><a class="t1" href="#s2" title="Ⅱ. 같은 소견, 다른 질병">Ⅱ. 같은 소견, 다른 질병</a><a class="t1" href="#s3" title="Ⅲ. 원인체 특성 — 핵산·외피·봉입체">Ⅲ. 원인체 특성 — 핵산·외피·봉입체</a></nav>
+<section class="page"><style>
+.an{display:inline-block;font-size:10.5px;line-height:15px;padding:0 5px;border-radius:3px;font-weight:700;color:#fff;}
+.an.c{background:#1f3a68}.an.p{background:#c62828}.an.b{background:#6b6b6b}.an.d{background:#1f3a68}.an.f{background:#c62828}
+table{font-size:10.6px;line-height:1.3;margin:4px 0 7px 12px}
+td,th{padding:2px 4px}
+caption{font-size:13.6px;padding-bottom:2px}
+h2.lv1{margin:10px 0 5px}
+.tnote{margin:-5px 0 6px 14px}
+td.kc{text-align:left}
+table.cmp{font-size:10px;line-height:1.25}
+table.cmp td{padding:1.5px 4px}
+table.cmp td:nth-child(3){text-align:left}
+table.vt{font-size:10px;line-height:1.25}
+table.vt td{padding:1.5px 4px}
+table.vt td.l{text-align:left}
+tr.grp td{background:#eef1f6!important;text-align:left;font-weight:700;color:#1f3a68;padding:2px 6px}
+.memo.rule{font-size:11.2px;line-height:1.45;padding:5px 10px;margin:4px 0 8px 12px}
+.memo.rule p{margin:0;font-size:11.2px}
+table .gray{font-size:inherit}
+.memo.rule{padding:4px 10px!important;margin:3px 0 0 12px!important}
+.memo.rule .mt{margin-bottom:1px}
+</style><h1 class="doc-title"><span class="num">★</span> 반려동물 감염병리 한눈에 보기 <span class="en">Dog · Cat</span></h1><p class="doc-sub">병리집담회1 반려동물 감염병리진단 정리본을 증상·소견·원인체별로 묶음 | <span class="an d">개</span> <span class="an f">고양이</span> | <span class="r">빨강</span> = 졸마크</p><h2 class="lv1" id="s1">Ⅰ. 장기별 묶음</h2><table class="vt">
+<thead><tr><th style="width:13%">질병</th><th style="width:15%">원인체</th><th style="width:13%">표적</th><th style="width:21%">육안</th><th style="width:20%">조직</th><th>감별 키워드</th></tr></thead>
+<tbody>
+<tr class="grp"><td colspan="6">① 장 — 출혈성 장염 (파보)</td></tr>
+<tr class="hi"><td class="kc"><span class="an d">개</span> CPV</td><td>CPV-2 (FPV 유래)</td><td>Crypt, 어린 심근</td><td><span class="r">분절성 출혈성 장염</span> / 심근 <span class="r">white line</span></td><td>음와 괴사·융모 위축, 림프구 괴사</td><td>장염형 8~12주 / 심장형 3~8주</td></tr>
+<tr><td class="kc"><span class="an f">고양이</span> FPV</td><td>Parvovirus</td><td>S기 분열 세포</td><td>소장 출혈, 얇은 장벽</td><td>Crypt 괴사, 핵내 봉입체, <b>골수 위축</b></td><td><b>범백혈구감소</b>, 새끼 <b>소뇌형성부전</b></td></tr>
+<tr class="grp"><td colspan="6">② 신경 — 비화농성 뇌염</td></tr>
+<tr class="hi"><td class="kc"><span class="an d">개</span> CDV</td><td>Morbillivirus</td><td>상피·림프·CNS·눈</td><td><span class="r">Hard pad</span>(콧잔등·발바닥 과각화), 치아 불규칙, 간질성 폐렴(rib impression)</td><td><span class="r">핵내 + 세포질내</span> 봉입체, <span class="r">탈수초</span>, 비화농성 뇌염</td><td>"I like epithelial cells" · DHPPL</td></tr>
+<tr><td class="kc"><span class="an d">개</span> Rabies</td><td>Lyssavirus · 3종</td><td>Neuron</td><td><b>특징 없음</b></td><td>비화농성 뇌염, <span class="r">Negri body</span>(세포질내)</td><td>DMZ 너구리 · 노출 후 백신</td></tr>
+<tr class="grp"><td colspan="6">③ 간·복막 — 면역이 병을 키움</td></tr>
+<tr class="hi"><td class="kc"><span class="an d">개</span> ICH</td><td>CAV-1</td><td>간세포·내피</td><td>간 비대·황색 얼룩, 전신 점상출혈, <span class="r">Blue eye</span></td><td><span class="r">양염성 핵내 봉입체</span>, 간세포 괴사</td><td>Blue eye = Type Ⅲ</td></tr>
+<tr><td class="kc"><span class="an f">고양이</span> FIP</td><td>FCoV (FECV→FIPV)</td><td>대식세포 (변이 후)</td><td>노란 gelatinous 복수(wet) / 장기 흰 결절</td><td><span class="r">Pyogranuloma</span></td><td><b>항체↑ = 악화</b> · wet/dry · 불치병</td></tr>
+<tr class="grp"><td colspan="6">④ 구강·상부호흡기</td></tr>
+<tr><td class="kc"><span class="an f">고양이</span> FCV</td><td>Calicivirus</td><td>상부호흡기 점막</td><td>혀·잇몸 궤양, 눈 분비물</td><td>간질성 폐렴</td><td>구강·눈 staging · FVR과 80%</td></tr>
+</tbody></table><h2 class="lv1" id="s2">Ⅱ. 같은 소견, 다른 질병</h2><table class="cmp">
+<thead><tr><th style="width:15%">공통 소견</th><th style="width:20%">해당 질병</th><th>구별 포인트</th></tr></thead>
+<tbody>
+<tr class="hi"><td class="kc">비화농성 뇌염</td><td><span class="an d">개</span> CDV · Rabies</td><td><b>CDV</b> = <span class="r">탈수초 ○</span>(oligodendrocyte 공격), 핵+세포질 봉입체, hard pad 동반 / <b>광견병</b> = 탈수초 ✕, 신경세포 <span class="r">Negri body</span>, 육안 소견 없음, DMZ 너구리</td></tr>
+<tr><td class="kc">핵내 봉입체</td><td><span class="an d">개</span> ICH · CPV · CDV<br><span class="an f">고양이</span> FPV</td><td><b>ICH</b> = 간세포 <span class="r">양염성</span>, halo / <b>파보</b> = crypt·심근 / <b>CDV</b> = 핵내 + 세포질 <b>둘 다</b> (Q1 ①)</td></tr>
+<tr class="hi"><td class="kc">Crypt 괴사·<br>출혈성 장염</td><td><span class="an d">개</span> CPV · <span class="an f">고양이</span> FPV</td><td>같은 파보(ssDNA), CPV는 FPV에서 유래 / <b>FPV</b> = 골수 위축 → <span class="r">범백혈구감소</span> + 소뇌형성부전<br><span class="gray">* 공격 깊이: 파보(crypt) &gt; 코로나(중간) &gt; 로타(끝) — 소 송아지 설사와 연결</span></td></tr>
+<tr><td class="kc">어린 심근<br>흰 줄무늬</td><td><span class="an d">개</span> CPV 심장형</td><td><span class="r">White line</span>(3~8주) ≈ 소·돼지 <b>FMD Tiger heart</b> — 둘 다 어린 개체 심근 괴사</td></tr>
+<tr><td class="kc">소뇌형성부전</td><td><span class="an f">고양이</span> FPV</td><td>새끼 고양이 발달 중 소뇌(분열 세포) 공격 ≈ 소 <b>BVD · Akabane</b></td></tr>
+<tr><td class="kc">육아종</td><td><span class="an f">고양이</span> FIP</td><td><span class="r">Pyogranuloma</span> + gelatinous 복수 = FIP (Q4) ≈ 결핵·요네병·방선균·브루셀라·곰팡이</td></tr>
+<tr class="hi"><td class="kc">면역 반응이<br>병변을 만듦</td><td><span class="an d">개</span> ICH · <span class="an f">고양이</span> FIP</td><td><b>ICH</b> = <span class="r">Blue eye</span> = 국소 Type Ⅲ(각막 부종·전포도막염) / <b>FIP</b> = 항체 높을수록 악화 (ADE + 면역복합체 혈관염 <span class="tag t-tip">보충</span>)</td></tr>
+<tr><td class="kc">간질성 폐렴</td><td><span class="an d">개</span> CDV · <span class="an f">고양이</span> FCV</td><td><b>CDV</b> = rib impression + 신경·피부 증상 / <b>FCV</b> = 구강 궤양·눈 분비물 동반</td></tr>
+</tbody></table><h2 class="lv1" id="s3">Ⅲ. 원인체 특성 — 핵산·외피·봉입체</h2><table class="vt">
+<thead><tr><th style="width:11%">질병</th><th style="width:33%">과 / 속 <span class="tag t-tip">보충</span></th><th style="width:8%">핵산</th><th style="width:5%">외피</th><th style="width:17%">봉입체</th><th>기억 포인트</th></tr></thead>
+<tbody>
+<tr class="grp"><td colspan="6">RNA 바이러스 — 4종 (변이 많음)</td></tr>
+<tr><td class="kc"><span class="an d">개</span> CDV</td><td>Paramyxoviridae / <i>Morbillivirus</i></td><td>−ssRNA</td><td>○</td><td><span class="r">핵내 + 세포질내</span> (예외)</td><td>RNA인데 핵내에도 생김</td></tr>
+<tr><td class="kc"><span class="an d">개</span> Rabies</td><td>Rhabdoviridae / <i>Lyssavirus</i></td><td>−ssRNA</td><td>○</td><td><span class="r">세포질내</span> = Negri body</td><td>신경 따라 역행</td></tr>
+<tr><td class="kc"><span class="an f">고양이</span> FIP</td><td>Coronaviridae / <i>Alphacoronavirus</i></td><td>+ssRNA</td><td>○</td><td>—</td><td>FECV 체내 돌연변이 → FIPV</td></tr>
+<tr><td class="kc"><span class="an f">고양이</span> FCV</td><td>Caliciviridae / <i>Vesivirus</i></td><td>+ssRNA</td><td>✕</td><td>—</td><td>변이 많음</td></tr>
+<tr class="grp"><td colspan="6">DNA 바이러스 — 3종 (외피 ✕ → 환경 저항성↑)</td></tr>
+<tr><td class="kc"><span class="an d">개</span> ICH</td><td>Adenoviridae / <i>Mastadenovirus</i></td><td><b class="r">dsDNA</b></td><td>✕</td><td><span class="r">핵내</span> 양염성</td><td>전염 너무 잘됨 (환경 저항성)</td></tr>
+<tr><td class="kc"><span class="an d">개</span> CPV</td><td>Parvoviridae / <i>Protoparvovirus</i></td><td><b class="r">ssDNA</b></td><td>✕</td><td><span class="r">핵내</span></td><td>숙주 DNA pol 필요 → <b>S기 세포만</b></td></tr>
+<tr><td class="kc"><span class="an f">고양이</span> FPV</td><td>Parvoviridae / <i>Protoparvovirus</i></td><td><b class="r">ssDNA</b></td><td>✕</td><td><span class="r">핵내</span></td><td>crypt·골수·새끼 소뇌 (Q3: G0 ✕)</td></tr>
+</tbody></table><div class="memo blue rule"><div class="mt">봉입체 규칙이 그대로 맞아떨어진다 (7종 모두 바이러스) <span class="tag t-tip">보충</span></div><p>◆ <b>DNA → 핵내</b>: ICH · CPV · FPV ✓ &nbsp;/&nbsp; <b>RNA → 세포질</b>: 광견병 Negri ✓ &nbsp;/&nbsp; <b>예외 = CDV</b>(RNA인데 핵내 + 세포질)</p><p>◆ 소·돼지와 비교: DNA인데 세포질 = LSD(Pox)·ASFV / 핵내 = ILT(헤르페스, 가금)</p></div><span class="pno">1</span></section>
+</body>
+</html>
