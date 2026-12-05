@@ -1,0 +1,1343 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>조류질병학 기말 - 강의 통합정리</title>
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --ink:#1c2330; --sub:#5b6677; --line:#e3e7ee;
+  --accent:#1f6feb; --accent-soft:#eaf2ff; --key-bg:#fff8e1; --key-line:#f2c94c;
+  --case-bg:#f3f8f5; --case-line:#3fa37a; --th:#f1f4f9; --mark:#ffe58a; --strong:#b3261e;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#12151b; --card:#1b2029; --ink:#e6e9ef; --sub:#9aa6b8; --line:#2c3441;
+    --accent:#6ea8ff; --accent-soft:#1d2a40; --key-bg:#2b2616; --key-line:#c9a227;
+    --case-bg:#17241f; --case-line:#3fa37a; --th:#232a36; --mark:#6b5a12; --strong:#ff8a80;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  font-size:16px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;max-width:1120px;margin:0 auto;padding:24px 16px 80px}
+nav{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 12px}
+nav .nt{font-weight:700;font-size:14px;color:var(--sub);padding:2px 6px 8px}
+
+nav a{display:flex;gap:8px;padding:6px 8px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;line-height:1.4}
+nav a:hover{background:var(--accent-soft)}
+nav a .n{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums;min-width:1.6em}
+header h1{font-size:26px;line-height:1.35;margin:4px 0 12px}
+.meta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 18px;color:var(--sub);font-size:14.5px}
+.meta ul{margin:0;padding-left:18px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 22px 18px;margin-top:22px;scroll-margin-top:12px}
+h2{display:flex;align-items:baseline;gap:10px;font-size:21px;line-height:1.4;margin:16px 0 10px;padding-bottom:10px;border-bottom:2px solid var(--line)}
+h2 .n{flex:none;background:var(--accent);color:#fff;border-radius:8px;padding:1px 9px;font-size:15px;font-variant-numeric:tabular-nums}
+h3{font-size:16.5px;margin:22px 0 6px;padding-left:10px;border-left:4px solid var(--accent)}
+ul{margin:6px 0;padding-left:22px}
+li{margin:3px 0}
+li>ul{margin:2px 0}
+
+
+strong{color:var(--strong);font-weight:700}
+mark{background:var(--mark);color:inherit;padding:0 3px;border-radius:3px}
+code{background:var(--th);padding:1px 5px;border-radius:5px;font-size:.92em}
+.key{background:var(--key-bg);border-left:5px solid var(--key-line);border-radius:10px;padding:10px 14px;margin:12px 0 4px;font-size:15.5px}
+.key strong{color:inherit}
+.key .tag{display:inline-block;font-weight:800;margin-right:6px}
+.case{background:var(--case-bg);border:1px solid var(--line);border-left:5px solid var(--case-line);border-radius:10px;padding:2px 16px 10px;margin:18px 0 6px}
+.case h3{border-left:0;padding-left:0;margin-top:12px}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:var(--th);font-weight:700;white-space:nowrap}
+table.lab{width:auto;min-width:320px}
+table.lab td:nth-child(n+2){font-variant-numeric:tabular-nums;white-space:nowrap}
+table.lab td:first-child{font-weight:600}
+.part{margin-top:40px;scroll-margin-top:12px}.part:first-child{margin-top:8px}
+.part h1.pt{font-size:23px;line-height:1.35;margin:0 0 10px;padding:4px 0 4px 14px;border-left:7px solid var(--accent)}
+nav a.pl{display:block;font-weight:700;color:var(--accent);margin-top:10px;padding-top:10px;border-top:1px solid var(--line);border-radius:0}
+nav .nl>a.pl:first-child{margin-top:0;padding-top:6px;border-top:0}
+img.ph{display:block;max-width:100%;height:auto;border-radius:8px;margin:8px 0}
+td img.ph{margin:6px 0}
+td:first-child strong{color:inherit}
+tr.ah td{background:var(--th);font-weight:700}
+td>details{min-width:260px}
+details>summary{cursor:pointer;color:var(--accent);font-weight:700}
+.rvb{position:fixed;right:16px;bottom:16px;z-index:9;border:0;border-radius:999px;padding:11px 18px;background:var(--accent);color:#fff;font:inherit;font-size:14.5px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.src{color:var(--sub);font-size:13px;margin:16px 0 0;padding-top:10px;border-top:1px dashed var(--line)}
+footer{color:var(--sub);font-size:13px;margin-top:26px;text-align:center}
+@media (max-width:860px){
+  .wrap{grid-template-columns:1fr;gap:14px;padding:14px 12px 60px}
+  nav{position:sticky;top:0;z-index:5;max-height:none;border-radius:0 0 12px 12px;padding:8px 10px;margin:0 -12px}
+  nav .nt{display:none}
+  nav .nl{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  nav a{flex:none;border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px;white-space:nowrap}
+  section{scroll-margin-top:56px}
+  section{padding:4px 14px 14px}
+  header h1{font-size:22px}
+  h2{font-size:19px}
+}
+
+@media print{
+  body{background:#fff;font-size:11.5pt}
+  nav,.rvb{display:none}
+  .wrap{display:block;max-width:none;padding:0}
+  section{border:0;padding:0;margin-top:18pt}
+  .case,.key,table,tr{break-inside:avoid}
+  h2,h3{break-after:avoid}
+}
+
+:root{--blank:#dfe5ee}
+@media (prefers-color-scheme: dark){:root{--blank:#2e3746}}
+.bl{cursor:pointer;color:transparent;background:var(--blank);box-shadow:inset 0 -2px 0 var(--accent);border-radius:4px;padding:0 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone;-webkit-tap-highlight-color:transparent;transition:background .15s,color .15s;user-select:none;-webkit-user-select:none}
+.bl *{color:inherit!important;background:transparent!important}
+.bl.on{color:var(--strong);background:var(--accent-soft);box-shadow:none;user-select:auto;-webkit-user-select:auto}
+.bl.on mark{background:var(--mark)!important}
+.bl:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="nt">목차</div>
+<div class="nl">
+<a href="#s1"><span class="n">&middot;</span><span>16장 Salmonella infections (살모넬라감염증)</span></a>
+<a href="#s2"><span class="n">&middot;</span><span>17장 Colibacillosis (대장균증)</span></a>
+<a href="#s3"><span class="n">&middot;</span><span>18장 Fowl cholera (가금콜레라)</span></a>
+<a href="#s4"><span class="n">&middot;</span><span>19장 Infectious coryza (전염성코라이자)</span></a>
+<a href="#s5"><span class="n">&middot;</span><span>20장 Mycoplasmosis (마이코플라즈마감염증)</span></a>
+<a href="#s6"><span class="n">&middot;</span><span>21장 Clostridial diseases (클로스트리디움질병)</span></a>
+<a href="#s7"><span class="n">&middot;</span><span>22장 Staphylococcosis (포도상구균감염증)</span></a>
+<a href="#s8"><span class="n">&middot;</span><span>23장 Avian tuberculosis (조류결핵)</span></a>
+<a href="#s9"><span class="n">&middot;</span><span>24장 ORT infection (ORT감염증)</span></a>
+<a href="#s10"><span class="n">&middot;</span><span>25장 Aspergillosis (아스퍼질러스증)</span></a>
+<a href="#s11"><span class="n">&middot;</span><span>26장 Candidiasis (칸디다증)</span></a>
+<a href="#s12"><span class="n">&middot;</span><span>오리질병 — 개관 (오리 산업·품종·전파경로)</span></a>
+<a href="#s13"><span class="n">&middot;</span><span>오리질병 — Duck viral hepatitis (오리 바이러스성 간염)</span></a>
+<a href="#s14"><span class="n">&middot;</span><span>오리질병 — Riemerella anatipestifer infection (오리 리메렐라 감염증)</span></a>
+<a href="#s15"><span class="n">&middot;</span><span>오리질병 — Duck virus enteritis (오리 바이러스성 장염)</span></a>
+<a href="#s16"><span class="n">&middot;</span><span>기생충질병 — Avian coccidiosis (닭 콕시듐증)</span></a>
+<a href="#s17"><span class="n">&middot;</span><span>기생충질병 — Histomoniasis (히스토모나스증, 흑두병)</span></a>
+<a href="#s18"><span class="n">&middot;</span><span>기생충질병 — Leucocytozoonosis (류코사이토준병)</span></a>
+<a href="#s19"><span class="n">&middot;</span><span>관련 자료</span></a>
+
+</div></nav>
+<main>
+<header><h1>조류질병학 기말 - 강의 통합정리</h1>
+<div class="meta">
+<ul>
+<li><b>빈칸</b>을 누르면 정답이 보이고, 다시 누르면 가려짐. 오른쪽 아래 버튼으로 전체 보기/가리기.</li>
+<li>범위: 16–26장(세균성·진균성 질병)과 「오리질병 및 기생충질병」. 기말고사는 중간 범위도 포함 → 중간 강의 통합정리(1–15장).</li>
+<li>슬라이드 화면에 적힌 내용만 옮긴 뼈대 정리. 쪽 번호는 강의 PDF 파일 쪽.</li>
+<li>원본 목록: 기말 강의 자료 · 족보: 족보 정답과 해설</li>
+</ul>
+
+</div></header>
+<section id="s1"><h2><span>16장 Salmonella infections (살모넬라감염증)</span></h2>
+<ul><li>원본: 261102-16장 살모넬라감염증.pdf · 31쪽 · <code>AVIAN-FIN-2026-CH16</code></li></ul>
+<h3>개요와 분류</h3>
+<ul><li>가금 Salmonellosis 두 갈래<ul><li><span class="bl" tabindex="0"><strong>숙주 특이성·비운동성</strong></span>: S. Pullorum(SP, 추백리균), S. Gallinarum(SG, 가금티푸스균) → 가금류 전신성 질병, 질병 자체의 발생 억제가 가장 중요<ul><li>장 정착 불량, 도체 오염 없음, 사람 감염과 무관</li>
+<li>macrophage 내에서 단핵식세포계 침입 → <span class="bl" tabindex="0"><strong>간·비장 지속 감염(carrier state)</strong></span> → 생식기 감염·감염란 산란</li></ul></li>
+<li><span class="bl" tabindex="0"><strong>숙주 비특이성</strong></span>: Paratyphoid salmonellae(SE, ST 등) → 가금은 대부분 무증상, 장관·내부장기 집락 → 계란·도체 오염 → 사람 <span class="bl" tabindex="0"><strong>식중독</strong></span>(공중보건)</li>
+<li>S. enterica subsp. arizonae: 최근 어린 칠면조 급성 패혈증</li></ul></li>
+<li>감염경로: PD/FT, 파라티푸스 모두 난계대전염 + 광범위 수평전파</li>
+<li>혈청형: O항원(LPS) 67종 x H항원(flagella) 약 80여 종 = 2,600~2,700종<ul><li>S. enterica subsp. I enterica (1,547): 사람·동물 감염의 99%</li></ul></li>
+<li>Salmonella 방제 전략 5가지: 1 Husbandry improvement → 2 Hygiene management → 3 Test &amp; slaughter → 4 Vaccination(생백신·불활화: ST, SE, SG / subunit: SE) → 5 Antibiotic therapy(내성 문제)</li></ul>
+<p class="src">출처: p.2–5</p>
+<h3>Pullorum disease·Fowl typhoid (추백리·가금티푸스) — 원인체와 역학</h3>
+<ul><li>정의: SP/SG에 의한 패혈증 + 호흡기(호흡곤란)·소화기(설사) 증상, 두 질병은 역사·증상·병변·박멸대책 유사</li>
+<li>숙주: 주로 닭, 칠면조 / 메추라기, 꿩, 오리, 공작새 등도 감염 가능 / <span class="bl" tabindex="0"><strong>인체감염 불가</strong></span> → 공중보건학적 중요성 없음<ul><li>오리: SP/SG 실험감염에 저항성</li></ul></li>
+<li>분류: S. enterica subsp. enterica serovar Pullorum-Gallinarum, 숙주의존성 매우 높음<ul><li>비운동성 SP/SG는 운동성 SE와 같은 <span class="bl" tabindex="0"><strong>D group</strong></span></li>
+<li>SP/SG 구분: rfbS·glgC 유전자 PCR, EcoRI ribotyping 등</li></ul></li>
+<li>형태·배양: 그람음성 통성혐기성 간균, <span class="bl" tabindex="0"><strong>비운동성</strong></span><ul><li>MacConkey agar 등 일반 배지에서 쉽게 자람 / 야외분리 선택배지: Brilliant Green agar, Salmonella-Shigella agar (일반 살모넬라보다 발육 더딤)</li></ul></li>
+<li>생화학 성상 차이</li></ul>
+<div class="tw"><table><thead><tr><th>항목</th><th>SP</th><th>SG</th></tr></thead><tbody>
+<tr><td>Dulcitol, Maltose 발효</td><td>X</td><td>○</td></tr>
+<tr><td>Ornithine decarboxylation</td><td>○</td><td>X</td></tr>
+</tbody></table></div>
+<ul><li>공통: Lactose, Sucrose, Salicin 비발효</li>
+<li>저항성 낮음: 60℃ 10분 이내, 햇빛 직접 노출 수 분 이내 사멸 / 2% 포르말린 1분 이내 / 닭 배설물 중 최대 11일 생존</li>
+<li>항원: SP/SG 모두 O항원 <span class="bl" tabindex="0"><strong>1, 9, 12</strong></span> / SG는 12 변이 없음, SP는 12₁·12₂·12₃ 변이(표준형·변이형·중간형)</li>
+<li>병원성 인자: LPS 내독소, 85 kb plasmid(상피세포 부착·유입), SPI 1(비특이적 식세포 침습), SPI 2(병원성과 생존에 필수)</li>
+<li>역사: FT 원인체 1888년 보고, PD 1899년 보고(bacillary white diarrhea) / 1935년 미국 NPIP 설립(PD 박멸), 1954년 FT 포함</li>
+<li>국내<ul><li>PD: 1924년 최초 보고, <span class="bl" tabindex="0"><strong>제2종 법정전염병</strong></span>, GPS/PS 양성계 살처분 → 최근 거의 발생 없음</li>
+<li>FT: <span class="bl" tabindex="0"><strong>1992년</strong></span> 최초 발생 후 전국 확산, <span class="bl" tabindex="0"><strong>제2종 법정전염병</strong></span>, 2000년대 중반 <span class="bl" tabindex="0"><strong>SG-9R 생백신</strong></span> 도입 후 감소, 현재도 지속 발생</li></ul></li>
+<li>감수성 시기<ul><li>PD: 난계대전염 → 부화 후 3~4일경 발생, 1~2주령 전후 피크, 폐사는 생후 <span class="bl" tabindex="0"><strong>2~3주 이내</strong></span> 국한</li>
+<li>FT: <span class="bl" tabindex="0"><strong>모든 일령</strong></span> 닭·칠면조에서 패혈증성 높은 폐사</li></ul></li>
+<li>전파<ul><li>난계대전염: SP가 SG보다 빈발, 주로 난소오염, 감염 종계 암탉 종란의 <span class="bl" tabindex="0"><strong>최대 33%</strong></span></li>
+<li>부화장 접촉전파: 입고 종란 포르말린 훈증소독</li>
+<li>수평전염: 감염 개체·계란 섭취, 피부상처, 분변, 사료, 물, 기구 / 사람·야생조류·설치류·곤충 매개</li></ul>
+</li></ul>
+<p class="src">출처: p.8–14</p>
+<h3>Pullorum disease·Fowl typhoid — 임상증상과 병변</h3>
+<ul><li>증상 발현 일령: PD·Paratyphoid → 어린 병아리만 / <span class="bl" tabindex="0"><strong>FT → 전 일령</strong></span></li>
+<li>어린 병아리(3주령 이하)<ul><li>감염종란 부화 병아리: 부화 후 3~4일경 증상·폐사, 폐사 정점은 부화 후 2~3주째</li>
+<li>열원으로 모임, 졸음, 쇠약, 성장부전, 식욕감소</li>
+<li><span class="bl" tabindex="0"><strong>항문주위 석고모양 흰색분변</strong></span>(백리, PD) vs 수양성 점액성 노란설사(FT)</li>
+<li>호흡곤란(폐 광범위 감염), 윤활막염 → 무릎관절 종창·파행, 안구염 → 시력상실 가능</li>
+<li>생존개체: 성장지연·균일도 불량, 보균계 역할</li></ul></li>
+<li>중추·성계<ul><li>PD: 무증상 건강보균계, 간혹 산란율·수정률·부화율 감소, 일시적 설사</li>
+<li>급성 FT: 사료섭취량 급감, 헝클어진 깃털, 창백·위축된 볏, 설사, 감염 2~3일 후 1~3℃ 체온상승 → <span class="bl" tabindex="0"><strong>5~10일 후 폐사</strong></span></li>
+<li>칠면조: 닭과 유사, 초록빛 섞인 노란설사</li></ul></li>
+<li>폐사율: PD 병아리 0~100%, FT 병아리 10~93%</li>
+<li>병변(어린 병아리)<ul><li>부화 후 1주 미만 급성 패혈증 폐사 → 대부분 뚜렷한 병변 없음</li>
+<li>간·비장·신장 종대 및 충혈, <span class="bl" tabindex="0"><strong>간 직경 2~4mm 괴사소</strong></span></li>
+<li>난황흡수 불량, 폐·심장 회백색 결절(심근염·심장결절), 맹장 내 치즈양 삼출물, 다발성 수포성 관절염</li></ul></li>
+<li>병변(성계)<ul><li>PD: 육안소견 거의 없음, 간혹 난포 퇴행·결절</li>
+<li>만성보균계: 기형난포, 난관경색, 복막배란 → 복막염·유착</li>
+<li>급성 FT 폐사계: 피하·골격근 충출혈, 소장 카타르성 장염, 간·비장·신장 종대와 회백색 괴사반점, 심근염·심근결절, 난포출혈·난황파열</li></ul>
+</li></ul>
+<p class="src">출처: p.8, p.15–18</p>
+<h3>Pullorum disease·Fowl typhoid — 진단과 예방·치료</h3>
+<ul><li>분리: 간, 비장, 맹장, 난포, 관절활액 등 → MacConkey, BHI, tryptose agar 직접 도말<ul><li>미국 NPIP 시험법: 선택배지 VI agar/broth, BG agar, TBG broth / 의심집락 → TSI 또는 LI slant agar 37℃ 24hr</li>
+<li><span class="bl" tabindex="0"><strong>SP/SG균 분리·동정으로만 확진</strong></span></li></ul></li>
+<li>혈청검사<ul><li>SP균체 이용 PD 진단액: 시험관응집반응, 혈청 또는 전혈 평판응집반응 (SP/SG 항원구조 유사 → 함께 사용)</li>
+<li>D group LPS ELISA: SE 항체도 검출 → 양성혈청은 편모(flagella) 항원 ELISA로 감별</li></ul></li>
+<li>감별<ul><li>간·비장·내장 병변: Paratyphoid 살모넬라</li>
+<li>어린 일령 폐: Aspergillus / 관절: MS, S. aureus, P. multocida / 심장 흰색결절: MD 종양 / 간 결절: Yersinia pseudotuberculosis</li></ul></li>
+<li>면역·백신<ul><li>세포내감염 → 세포매개성면역(IFN-γ, T세포) 중요</li>
+<li>PD: 백신접종 X (박멸프로그램)</li>
+<li>FT 불활화백신: 안전하나 세포성 면역 유도 미약 → 거의 사용 X</li>
+<li><span class="bl" tabindex="0"><strong>SG-9R 생백신</strong></span>: 2회 접종 권고(WOAH), SG 감염 이전·미감염 개체에 접종, 보균계 접종 시 폐사 다발 / 야외주 감염 완전방어 불가, 백신주의 병원성 변이주 출현</li></ul></li>
+<li>예방: PD/FT 부재 종계군 유래 병아리 입식이 가장 중요 / 살모넬라 부재 사료 / 종란 2hr 이내 소독, 부화장 포르말린 훈증 / 부화 직전 종란 neomycin sulfate 도포 또는 400~800 ppm gentamicin 세척</li>
+<li>치료<ul><li>(원)종계: <span class="bl" tabindex="0"><strong>살처분정책(test and slaughter)</strong></span>, 원칙적 치료 불가</li>
+<li>실용계: 다제약제내성균 만연 → 약제감수성검사 후 처방 / sulfonamides, tetracyclines, aminoglycosides는 폐사율 감소뿐, 감염균 완전제거 X</li></ul>
+</li></ul>
+<p class="src">출처: p.19–22</p>
+<h3>Paratyphoid infection (파라티푸스감염증)</h3>
+<ul><li>정의: SP/SG 이외의 <span class="bl" tabindex="0"><strong>숙주비의존성 살모넬라</strong></span>에 의한 가금 급만성 질병, 사람 식중독 → 공중보건상 매우 중요</li>
+<li>원인체: <span class="bl" tabindex="0"><strong>S. Enteritidis(SE), S. Typhimurium(ST)</strong></span> 가장 대표적 / S. Heidelberg 등 100종 이상<ul><li>SE/ST: 어린 일령 가금에 장염·패혈증 / 그 외 균종은 가금 증상 없이 오염으로 문제</li>
+<li>소독제, 포르말린 훈증가스에 쉽게 불활화</li></ul></li>
+<li>숙주: 온혈·냉혈동물 대다수 / 가금류: 닭, 칠면조, 오리, 거위, 앵무새, 카나리아</li>
+<li>전파<ul><li>산란 중 생식기 감염 → 오염종란 → <span class="bl" tabindex="0"><strong>in ovo 수직전파</strong></span></li>
+<li>SE/ST: 난각표면 오염균의 난황침습 → <span class="bl" tabindex="0"><strong>on ovo 수직전파</strong></span></li>
+<li>난각표면 분변오염 → 부화 후 발생실 등 부화장 내 수평전파</li>
+<li>무증상 보균계(장, 담낭 국소 보균) → 환경오염 지속 → 수평전파</li></ul></li>
+<li>잠복기: 부화 후 3~4일경 증상발현, 2주까지 지속 폐사</li>
+<li>임상증상<ul><li><span class="bl" tabindex="0"><strong>2주령 이하</strong></span>: 특징적 증상 없이 허약, 식욕부진, 탈수 후 폐사(<span class="bl" tabindex="0"><strong>10~20%</strong></span>), 회백색 설사, 왜소, 간혹 실명·관절염증·발바닥 종대</li>
+<li>성계: 대부분 불현성감염 보균계</li></ul></li>
+<li>병변: 간 괴사반점 동반한 장염, 탈수, 난황흡수불량, 제대염, 관절·발바닥 화농성 삼출물</li>
+<li>진단<ul><li>2주령 이하 병아리 높은 폐사 → 대장균증, 살모넬라감염증 의심</li>
+<li>혈청형 동정: 표준항혈청 이용 O항원·H항원 응집반응 / SE/ST 등 일부는 PCR</li>
+<li>혈청검사: SE/ST는 (원)종계 감염 확인용 ELISA키트, 기타 혈청형은 균 분리·동정으로만</li>
+<li>감별: PD/FT, 대장균증 → 원인균 분리·동정 / 다리질병은 Reovirus 관절염, MS감염증, 대장균증, 포도상구균증 등과 감별</li></ul></li>
+<li>예방: (원)종계 양성계군 적발·도태, 종계농장·부화장 환경위생, 생산단계별 정기미생물검사<ul><li>백신: 외국은 SE/ST 생균·사균 모두 / <span class="bl" tabindex="0"><strong>국내는 SE 사균백신만</strong></span></li></ul></li>
+<li>치료: 항생제감수성검사 후 투여</li></ul>
+<p class="src">출처: p.25–31</p>
+<h3>확인 필요</h3>
+<ul><li>원인체명 표기가 p.2, p.8은 "S. Pullroum", p.4, p.10은 "S. Pullorum"</li>
+<li>p.11 균 크기 단위가 "1.0~2.5 x 0.3~1.5 mm"로 표기됨</li>
+<li>p.11 표의 Ornithine 행은 "Fermented / Not fermented"로, 본문의 "Ornithine decarboxylation"과 표현이 다름</li>
+<li>p.13 PD 품종별 감수성 문장("백색계통(레그혼) vs 갈색계통(로드아일랜드레드)에 비해 저항성 보임")은 어느 쪽이 저항성인지 문장만으로 불명확</li>
+<li>파라티푸스균 환경 저항성: p.12 "저항성 낮음 ▷ paratyphoid 살모넬라도 거의 유사" vs p.27 "자연환경 저항성 큼"</li>
+<li>p.21 "거의 근절(?)", "산란용 실용계만 접종 허가(?)"는 슬라이드에 물음표로 표기됨</li></ul>
+</section>
+<section id="s2"><h2><span>17장 Colibacillosis (대장균증)</span></h2>
+<ul><li>원본: 261102-17장 대장균증.pdf · 17쪽 · <code>AVIAN-FIN-2026-CH17</code></li></ul>
+<h3>원인체와 역학</h3>
+<ul><li>정의: 가금류의 가장 흔한 전염성 세균성 질병, 국소 또는 전신 감염</li>
+<li>원인체: 주로 <span class="bl" tabindex="0"><strong>avian pathogenic E. coli (APEC)</strong></span><ul><li>병원성 대장균 = 설사유발대장균(DEC: EPEC, EHEC, ETEC, EIEC, VTEC) + 장관외병원성대장균(ExPEC: UPEC, NMEC, SePEC, MPEC, <span class="bl" tabindex="0"><strong>APEC</strong></span>)</li>
+<li>가금 대장균증은 대부분 장외질환 → APEC은 ExPEC</li>
+<li>IB, MG 등 호흡기질병 이후 2차 감염이 일반적, 최근 APEC 원발적 대장균증 다발</li></ul></li>
+<li>형태·배양: 그람음성 통성혐기성간균, 주모성 편모, 1.0 x 0.6 μm<ul><li>MacConkey agar → 밝은 분홍색 집락 / Blood agar에서 APEC은 대개 비용혈성</li>
+<li>oxidase 음성, H₂S 생성 X, IMViC: indole·methyl red 양성, Voges-Proskauer·citrate 음성</li></ul></li>
+<li>저항성 높지 않음: 60℃ 30분, 70℃ 2분 불활화 / R-plasmid가 접합(pili)으로 다른 세균에 전달</li>
+<li>항원: O항원(LPS) 180, H항원(편모) 60, K항원(협막) 80<ul><li>H항원: 운동성 관여, 병원성 무관 / K항원: 병원성 관여, 장관 외 감염과 직접 연관</li>
+<li>가금 대장균증 관여 O혈청형: 1, 2, 3, 18, 21, 35, 36, 53, <span class="bl" tabindex="0"><strong>78</strong></span>, 86, 111, 115, 174 등</li>
+<li>국내: 30종 이상 APEC 혈청형, <span class="bl" tabindex="0"><strong>O78 약 20%</strong></span>로 가장 높은 비중</li></ul></li>
+<li>독력인자<ul><li>부착인자 fimbria: Type 1(상부호흡기 상피세포 초기 정착), P(하부호흡기·내장기관 정착), Curli(세포 외 매트릭스 단백 결합)</li>
+<li>TSH(온도감수성혈구응집소): 26℃ 닭 적혈구 응집, 42℃ 활력억제, 주로 ColV plasmid / 패혈증·SHS 유래 APEC 20~50% 검출 vs 상재 대장균 0~6% → APEC 검출 분자지표</li>
+<li>외독소: LT, ST, verotoxins / 철분획득: aerobactin, yersiniabactin, iucA, fepC, sit, iro</li></ul></li>
+<li>숙주: 대부분 조류종, 주로 집단사육 닭·칠면조·메추라기 / 야생조류 발생 흔치 않음<ul><li>전 일령 발생, 어린 일령이 더 민감 / 산란계·종계는 난관염·복막염 형태 흔함</li></ul></li>
+<li>전파<ul><li>생식기 감염 → <span class="bl" tabindex="0"><strong>in ovo</strong></span> 난계대전염 / 종란표면 분변오염 → 난각 통해 난황감염 → <span class="bl" tabindex="0"><strong>on ovo</strong></span> 난계대전염</li>
+<li>집파리 유충·성충: 기계적 전파 벡터</li>
+<li>수평전파: 계사 내 먼지(약 10⁵~10⁶ CFU/g), 사료, 깔짚</li></ul></li>
+<li>가금류 장관 내 대장균 중 약 10~15%가 대장균증 유래 균주와 동일 혈청형</li></ul>
+<p class="src">출처: p.3–9</p>
+<h3>임상증상</h3>
+<ul><li>외관상 특정 가능한 증상 없음: 무증상감염 ~ 폐사직전까지 다양</li>
+<li>국소감염: 전신감염보다 증상 미약<ul><li>어린 일령: 제대염, 난황염 → 복부팽창, 보행곤란</li>
+<li>육계 봉와직염: 보통 도계 시까지 감지 어려움</li></ul></li>
+<li>전신성 패혈증: 빈사상태, 무기력, 음수량 감소 → 예후 불량 / 후유증으로 골격병변(성장지연, 파행)</li>
+<li>중증: 머리·목·날개 처지고 눈 감고 움크림, 자극에 무반응, 다리·발 피부 검고 건조, 녹색변</li></ul>
+<p class="src">출처: p.3, p.10</p>
+<h3>병변 — 국소성 대장균증</h3>
+<ul><li>국소감염 병명: omphalitis(제대염), yolk sacculitis(난황낭염), cellulitis(봉와직염), SHS, salpingoperitonitis(수란관염·복막염), 설사증, 생식기대장균증(급성질염), (부)고환염</li>
+<li>Coliform omphalitis/yolk sacculitis (제대염·난황낭염)<ul><li><span class="bl" tabindex="0"><strong>부화 후 1주령 내외</strong></span> 병아리, 가장 일반적 폐사 원인 중 하나</li>
+<li>배꼽 부종·발적·작은 농양 / 난황 흡수불량, 색·경도·냄새 비정상, 복부팽창</li>
+<li>4일 이상 생존개체: 복막염, 심낭염, 간포막염(난황낭 통해 전신확산)</li></ul></li>
+<li>Coliform cellulitis (봉와직염)<ul><li>주로 <span class="bl" tabindex="0"><strong>하복부·대퇴부 피하조직</strong></span> 염증, <span class="bl" tabindex="0"><strong>도계검사</strong></span> 과정 중 확인, 두꺼운 노랑·적갈색 복벽</li>
+<li>원인: 사육밀도, 다습한 깔짚, 빠른 성장 육계의 피부 상처, 깃털 성장 느린 품종</li></ul></li>
+<li>Swollen head syndrome (SHS, 두부종창증후군)<ul><li>안와주위·인접피하조직 (아)급성 봉와직염, 결막염·기관염 동반 가능</li>
+<li><span class="bl" tabindex="0"><strong>aMPV, IBV</strong></span> 등 상부호흡기감염 이후 피부 아래 대장균 축적 / 높은 암모니아 농도가 악화</li></ul></li>
+<li>Coliform salpingoperitonitis (수란관염·복막염)<ul><li>복강기낭 또는 총배설강 통해 감염 / 종계·산란계 산란율 저하</li>
+<li>IBV, Mycoplasma 복합감염, 과도한 산란 관련 estrogen → 질·총배설강 사이 괄약근 이완</li>
+<li>수란관염 → 손상 난관벽 통해 체강으로 이행 → 복막염 (수란관염 없이 복막염만 생기는 사례 흔치 않음)</li>
+<li>Egg peritonitis(난황복막염): 체강 내 치즈양 삼출물(응고된 난황과 유사)</li></ul>
+</li></ul>
+<p class="src">출처: p.11–13</p>
+<h3>병변 — 전신성 대장균증</h3>
+<ul><li>Colisepticemia (대장균성 패혈증)<ul><li>aMPV, NDV, IBV, AIV, Mycoplasma 등과 밀접히 관련</li>
+<li>진행: 급성패혈증 → 아급성다발성장막염 → 만성 육아종성 염증</li>
+<li><span class="bl" tabindex="0"><strong>호흡기 유래가 가장 흔함</strong></span>, 간혹 장관 유래</li>
+<li>육안소견: 심근염, <span class="bl" tabindex="0"><strong>심낭염(pericarditis)</strong></span>(노란색 섬유소성 삼출물 → 치즈양), <span class="bl" tabindex="0"><strong>기낭염</strong></span>, <span class="bl" tabindex="0"><strong>간포막염</strong></span>, 흉막폐렴, 간혹 복막염</li></ul></li>
+<li>호흡기 유래: 닭·칠면조 빈발 / 호흡기 점막·섬모 손상(CRD, 먼지, 암모니아, 백신주, Mycoplasma, IBV, NDV) 후 전신 침입</li>
+<li>장관 유래: <span class="bl" tabindex="0"><strong>칠면조</strong></span>에서 가장 흔함, hemorrhagic enteritis virus 감염 후 발생 용이</li>
+<li>신생 병아리: 부화 후 24~48hr 내 감염 → 2~3주간 10~20% 폐사율, 최대 5% 위축 도태</li>
+<li>오리: 심낭염, 간포막염, 기낭염 → 오리리메렐라감염증과 유사 병변 / 늦가을~겨울철~봄철</li>
+<li>후유증: 골관절염, 골수염, 다발성 관절염(건막염 동반), 수막염, 뇌염, 범안구염</li>
+<li>Coliform granuloma (대장균성 육아종, <span class="bl" tabindex="0"><strong>Hjarre's Disease</strong></span>)<ul><li>드물게 육계·산란계·칠면조, 대개 산발적 / 전 계군 전파 시 75% 내외 폐사율</li>
+<li>간, 십이지장, 맹장, 장간막 육아종 → 백혈병성 종양과 유사</li></ul>
+</li></ul>
+<p class="src">출처: p.11, p.14–15</p>
+<h3>진단과 예방·치료</h3>
+<ul><li>분리: 전형적 병변부위 채취(오염 주의) / 비선택배지: 혈액배지 / 선택배지: EMB agar, MacConkey agar, Tergitol-7 agar</li>
+<li>혈청검사: <span class="bl" tabindex="0"><strong>진단 목적으로 실시 안 함</strong></span></li>
+<li>감별<ul><li>급성 패혈증: Fowl cholera, Fowl typhoid</li>
+<li>심낭염·복막염: Chlamydophila, Pasteurella, Streptococcus, Enterococcus</li>
+<li>기낭염: Mycoplasma, Chlamydophila</li>
+<li>관절병변: Reovirus 감염증, Mycoplasma synoviae</li></ul></li>
+<li>예방<ul><li>환기로 먼지·암모니아 최소화, 깔짚관리, 설치류 방제, 염소화 급수, 펠렛사료, 유효미생물(Bacillus subtilis 등)</li>
+<li>종란: 산란 후 2hr 이내 소독</li>
+<li>백신: 유행 혈청형 혼합 다가 불활화백신, <span class="bl" tabindex="0"><strong>자가백신 권고</strong></span> / 동종 혈청형만 방어, 이종 혈청형 교차방어 기대 어려움</li></ul></li>
+<li>치료: 주로 항생제요법, 다제약제내성균 증가 → 항생제감수성검사 후 약제 선발<ul><li>국내 APEC 내성률: ampicillin 83.5%, nalidixic acid 65.8%, tetracycline 64.6%, cephalothin &amp; ciprofloxacin 46.8%</li>
+<li>cefotaxime, ceftazidime, cefepime: 20% 이상 내성</li></ul>
+</li></ul>
+<p class="src">출처: p.16–17</p>
+<h3>확인 필요</h3>
+<ul><li>p.6, p.7에 "APCE"로 표기된 곳이 있음(다른 쪽은 APEC)</li>
+<li>p.5 "장내세균과 ▷ 3개 속(genus) ▷ E. coli, E. fergusonii, E. albertii"로 표기됨(속·종 구분이 화면 표기 그대로)</li>
+<li>p.6 O157:H7 감별지표 줄("MacConkey agar 상 lactose ▷ sorbitol 발효 ▷ 무색~노랑색 집락 vs 분홍색")은 문장만으로 어느 균이 어느 색인지 불명확</li>
+<li>p.6 "pH 4.5 ≤ 또는 pH 9.0 ≥ 균증식 억제"의 부등호 방향은 화면 표기 그대로</li>
+<li>p.9 집파리를 "생물학적 전파 ▷ … 기계적 전파 벡터"로 표기</li>
+<li>p.11 "골수염(osteoarthritis)", p.15 "골관절염(osteroarthritis)", "건막염(tenosynovitis)"로 한글·영문 짝이 쪽마다 다름</li>
+<li>p.9 "가금류 장관 내 약 10⁹ CFU/g 생균 중 ▷ 대장균 비중 최대 10⁶ CFU/g": 지수는 작은 윗첨자라 재확인 권장</li></ul>
+</section>
+<section id="s3"><h2><span>18장 Fowl cholera (가금콜레라)</span></h2>
+<ul><li>원본: 261109-18장 가금콜레라.pdf · 15쪽 · <code>AVIAN-FIN-2026-CH18</code></li></ul>
+<h3>원인체와 역학</h3>
+<ul><li>정의: 그람음성 <span class="bl" tabindex="0"><strong>양단염색 간균</strong></span> Pasteurella multocida에 의한 조류의 급성 혹은 만성 패혈증성 전신질환, 급성 발생 시 발병률·폐사율 매우 높음</li>
+<li>별칭: avian cholera, avian hemorrhagic septicemia, avian pasteurellosis<ul><li>1879년 파스퇴르: 가금콜레라균 약독화 → 현대적 의미의 인류 최초 백신</li>
+<li>국내 2000년: 천수만 가창오리 대규모 발생·폐사, 가금류는 토종닭에서 보고</li></ul></li>
+<li>분류: Pasteurella 속 11종 / P. multocida는 4아종(gallicida, multocida, septica, tigris)<ul><li>multocida 아종 우점(닭, 칠면조, 맹금류, 꿩) / gallicida 아종은 주로 물갈퀴발 수조류</li>
+<li>균체항원(O) 혈청형: 튜브응집반응, AGP / 협막항원(K) 혈청형: <span class="bl" tabindex="0"><strong>A, B, D, E, F</strong></span> 5가지</li></ul></li>
+<li>형태·배양: 그람음성, 비운동성, 양단염색 단간균, 0.2~0.4×0.6~2.5 μm, 포자 형성 X, 반복배양 시 다형태성<ul><li>37℃, pH 7.2~7.8, 호기·혐기 모두 증식 / 5% 조류혈청 부가 Dextrose Starch agar</li></ul></li>
+<li>저항성: 일반 소독제, 고온(56℃ 15분, 60℃ 10분), 건조, 햇볕에 쉽게 사멸 / 3℃, 50% 습도, pH 7.15 토양에서 113일간 생존</li>
+<li>병원성 인자<ul><li><span class="bl" tabindex="0"><strong>협막</strong></span> 유무가 좌우: 협막 상실 = 독력 상실</li>
+<li>내독소(LPS): 혈관 내피 손상·확장 → 전신성 울혈성 충혈 → 패혈증성 쇼크</li>
+<li>이열성(외)독소: 협막항원 혈청형 A/D 균주</li></ul></li>
+<li>숙주: 모든 조류종<ul><li><span class="bl" tabindex="0"><strong>칠면조, 거위, 오리 &gt; 닭</strong></span> / 칠면조는 감염 후 2~3일 이내 대부분 폐사</li>
+<li><span class="bl" tabindex="0"><strong>연령 높을수록 감수성↑</strong></span>: 16주령 이하 닭 저항성, 높은 폐사는 대부분 19주령 이상 산란계</li>
+<li>자연감염 닭 0~20% 폐사 또는 그 이상, 최소 4년 이상 감염 유지 가능</li>
+<li>늦여름~겨울철 다발</li></ul></li>
+<li>전파<ul><li>주요 전파원: 만성 감염된 조류 / <span class="bl" tabindex="0"><strong>난계대전파 X</strong></span> (식란·종란 통한 전파 매우 드묾)</li>
+<li>야생조류 접촉감염</li>
+<li>농장 내: 구강, 코, 결막으로 배출 → 사료, 음수, 기구, 사체 오염</li>
+<li>포유동물은 대부분 보균자: 돼지, 고양이 제외한 가축 유래 균은 가금에 비병원성 / 돼지 분리주 → 닭에 병원성↑ / 너구리 분리주 → 칠면조에 병원성↑</li>
+<li>텃새류(무증상), 설치류: 농장간 전파 / 파리·진드기 매개 가능성 낮음</li></ul>
+</li></ul>
+<p class="src">출처: p.3–10</p>
+<h3>임상증상과 병변</h3>
+<div class="tw"><table><thead><tr><th>구분</th><th>급성형</th><th>만성형</th></tr></thead><tbody>
+<tr><td>배경</td><td>감염 초기 일부 무증상 폐사</td><td>급성감염 후 and/or 저병원성주 감염</td></tr>
+<tr><td>증상</td><td>고열, 식욕부진, 거칠어진 깃털, 호흡곤란, 구강 점액성 분비물, 설사, 폐사 직전 벼슬·육수 <span class="bl" tabindex="0"><strong>청색증</strong></span></td><td>육수, 안와하동, 흉골 점액낭, 다리·날개 관절, 발바닥 <span class="bl" tabindex="0"><strong>부종</strong></span> / 기관성 수포음 / 두개부·뇌막 화농성염증 → <span class="bl" tabindex="0"><strong>사경</strong></span></td></tr>
+<tr><td>병변</td><td>전신성 패혈증: 충·출혈, 괴사</td><td>국소적 황색 치즈양 화농성 염증</td></tr>
+</tbody></table></div>
+<ul><li>급성형 설사: 초기 수양성 백색설사 → 후기 점액성 녹색설사</li>
+<li>급성형 병변<ul><li>LPS 내독소 → 전신성 울혈성 충혈, 파종성 혈관내 응고, 전신장기 점상·반상출혈</li>
+<li>간: 종대, <span class="bl" tabindex="0"><strong>다수의 백색 괴사소</strong></span>, 위호중구 침윤</li>
+<li>심외막 지방표면 점상출혈, 소장 궤양, 급성 화농성 폐렴</li>
+<li>난포: 난황 파괴 → 복막염</li></ul></li>
+<li>만성형 병변: 결막낭, 안와하동, 부비강, 호흡기계, 관절, 두개골 / 안면부종 / 칠면조는 폐렴 매우 흔함</li>
+<li>생존·회복 개체: 장기간 보균자</li>
+<li>두 유형의 중간 정도라 구별 불가한 경우 많음</li></ul>
+<p class="src">출처: p.3, p.11–12</p>
+<h3>진단과 감별</h3>
+<ul><li>시료: 복강장기, 간, 폐, 심장, 골수, 뇌막 / 생환개체는 비강 삼출물·면봉스왑</li>
+<li>배양: 5% 닭 혈청 첨가 Dextrose Starch agar / Blood agar <span class="bl" tabindex="0"><strong>비용혈성</strong></span> 증식 / <span class="bl" tabindex="0"><strong>MacConkey agar 증식 X</strong></span></li>
+<li>급성형 잠정진단: 간 병변부위 직접 도말 → <span class="bl" tabindex="0"><strong>Wright 염색</strong></span> 후 양단염색 간균 확인 / IFA</li>
+<li>분리균 오염 시: 토끼, 햄스터, 쥐에 피하 혹은 복강 내 접종 후 재분리</li>
+<li>감별<ul><li>급성형(전신 충출혈·괴사): <span class="bl" tabindex="0"><strong>HPAI, virulent ND</strong></span></li>
+<li>양단염색 간균: 전염성코라이자 원인균 Avibacterium paragallinarum (전염성코라이자는 상부호흡기 국한 병변)</li>
+<li>이외 Av. gallinarum, Gallibacterium anatis biovar haemolytica</li></ul>
+</li></ul>
+<p class="src">출처: p.13</p>
+<h3>예방과 치료</h3>
+<ul><li>차단방역: 발생 후 회복된 상태에서 신계군 입식 금지 / 야생조류, 돼지, 개, 고양이, 쥐 접근차단</li>
+<li>백신<ul><li>박테린(불활화백신): 보통 (O항원) 혈청형 <span class="bl" tabindex="0"><strong>1, 3, 4</strong></span> 균체, 타 혈청형 교차방어 불가<ul><li>오일 보조제: 심한 접종반응, 접종 후 급격한 산란율 저하 가능</li>
+<li>수산화알루미늄: 접종반응 X, 산란기간 중 반복접종, 칠면조 효과적</li></ul></li>
+<li>생균백신: 다른 혈청형 교차방어 가능 / 백신주 폐사 유발, 만성형 전환 부작용</li>
+<li>종계군: 보통 2회 이상 접종 권고 (생균: 익막 천자 / 박테린: 대퇴근 or 흉근)<ul><li>LL or LK: 생균 10~12주령 → 생균 or 박테린 18~20주령</li>
+<li>KL: 박테린 10~12주령 → 생균 18~20주령 (다수 혈청형 방어, 백신주 만성형 전환 최소화)</li></ul></li>
+<li>(원)종계 칠면조: 생균 6~8주령부터 4주간격 음수투여 / 박테린 6~8주령부터 6~8주간격 2~5회</li></ul></li>
+<li>치료: 설파제, 광범위 항생제 / 항생제감수성검사 후 처방<ul><li>설파제 단점: 정균효과뿐(살균 X), 국소 농양 치료 불가, 생체 유독성</li>
+<li>주요 항생제: streptomycin, penicillin, oxytetracycline, chlortetracycline, novobiocin, chloramphenicol</li></ul>
+</li></ul>
+<p class="src">출처: p.14–15</p>
+<h3>확인 필요</h3>
+<ul><li>과명이 "Pasteurellacease"로, 아종명이 p.5 "gallicida" / p.6 "galicida"로 표기됨</li>
+<li>p.9 "52개월령 칠면조 농장 발생 6일 이내 68% 폐사" (개월령 표기 그대로)</li>
+<li>p.12 본문은 "위호중구 침윤", 같은 쪽 조직 사진 캡션은 "위호산구 침윤(★)"</li>
+<li>p.15 오일 보조제를 "오일(ISCom)"으로 표기, 오일·수산화알루미늄 모두 "면역유도 저조"로 표기</li>
+<li>p.4 표의 첫 행 연도는 "1836년"인데 내용에 1782년 보고가 함께 있음</li>
+<li>p.12 조직 사진 캡션 일부는 사진 위에 겹쳐 흐림(폐 방기관지 출혈 캡션의 첫 글자)</li></ul>
+</section>
+<section id="s4"><h2><span>19장 Infectious coryza (전염성코라이자)</span></h2>
+<ul><li>원본: 261109-19장 전염성코라이자.pdf · 12쪽 · <code>AVIAN-FIN-2026-CH19</code></li></ul>
+<h3>원인체와 역학</h3>
+<ul><li>정의: 닭의 비강 및 안와하동 등 <span class="bl" tabindex="0"><strong>상부 호흡기계</strong></span>에 감염, 급성 혹은 아급성 염증이 특징</li>
+<li>원인체: <span class="bl" tabindex="0"><strong>Avibacterium paragallinarum</strong></span><ul><li>명칭 변천: 1932년 Bacillus hemoglobinophilus coryzae gallinarum → Haemophilus paragallinarum → 최근 Avibacterium paragallinarum으로 재분류</li>
+<li>1978년 국내 병원체 분리 보고</li></ul></li>
+<li>분류: Avibacterium 속 현재 5개 종 + 미분류 종 다수<ul><li>Av. gallinarum, Av. endocarditidis: 가금류 기회감염 / Av. avium, Av. volantium: 거의 비병원성</li></ul></li>
+<li>형태: 가금콜레라균(P. multocida) 유사, 그람음성, 비운동성, <span class="bl" tabindex="0"><strong>양단염색 단간균</strong></span>, 1~3×0.4~0.8 um, 포자 형성 X, 협막 보유·비보유 균주 존재</li>
+<li>배양: 34~42℃, 호기·혐기 모두 증식, Dextrose Starch agar<ul><li><span class="bl" tabindex="0"><strong>V-인자(NAD) 필요</strong></span>: NAD 1.56~25μg/mL 혹은 산화 NAD 20~100μg/mL / NAD 의존성·비의존성 야외주 모두 존재</li>
+<li>1.0~1.5% NaCl, 1% 닭 혈청 추가</li>
+<li>집락: Blood agar에서 S. aureus(NAD 생산) 주변 균락형성 → <span class="bl" tabindex="0"><strong>위성현상</strong></span> / 1.5 mm 이슬방울 모양, 무지갯빛(iridescent)</li>
+<li>5℃ 12~14일 후 계대 불가능 → 장기보존 시 냉동 or 동결건조</li></ul></li>
+<li>저항성 약함: 숙주 외 2~3일 내 사멸 / 수돗물 4시간 내 불활화 / 45~55℃ 2~10분 이내 사멸 / 22℃ 식염수 24hr, 37℃ 24~48hr, 4℃ 수일 간 생존</li>
+<li>혈청형(HI)<ul><li><span class="bl" tabindex="0"><strong>Page 혈청형: A, B, C 3종</strong></span> (가장 일반적) / 한국·독일은 A, B형</li>
+<li>Kume 혈청형: A형 1~4 / B-1 / C형 1~4, 9종</li>
+<li>병원성(Kume): A-1/-4, C-1/-2/-3↑ vs A-2/-3, B-1, C-4↓</li>
+<li>병원성 인자: 협막 및 협막분비독소, 균체 추출 다당류 등</li></ul></li>
+<li>숙주: 모든 일령 닭 / 칠면조, 뿔닭, 오리, 까마귀, 비둘기, 참새, 토끼, 기니아픽, 쥐 등은 저항성<ul><li>어린 일령보다 <span class="bl" tabindex="0"><strong>밀집사육 중추 또는 성계</strong></span> 다발 (산란 중 성계: 감수성 높고 잠복기 짧으며 경과 김)</li>
+<li><span class="bl" tabindex="0"><strong>가을~겨울철</strong></span> 다발</li></ul></li>
+<li>전파: 급성감염 후 회복 and/or 만성감염 <span class="bl" tabindex="0"><strong>보균계</strong></span> / 오염공기 / <span class="bl" tabindex="0"><strong>난계대전파 X</strong></span></li>
+<li>잠복기: 실험감염 24~48hr, 접촉감염 24~72hr 이내 발병 / 양계농장 발병 시 2~3주간 지속</li></ul>
+<p class="src">출처: p.3–8</p>
+<h3>임상증상과 병변</h3>
+<ul><li>상부 호흡기계 급성염증: <span class="bl" tabindex="0"><strong>안면부종</strong></span>, 장액성·점액성 비강염 / 심한 경우 기관지염 동반</li>
+<li>사료·음수 소모량 감소 → 발육지연 / 연변, 녹변 등 설사</li>
+<li>육계: 심한 성장률 저하, 단독 or Mycoplasma 등 혼합감염 시 기낭염 → 도계불량육</li>
+<li>산란계: <span class="bl" tabindex="0"><strong>10~40% 산란 저하</strong></span> 혹은 정지, 연란 및 혈종난포, 난황 복강 내 난추 → 복막염</li>
+<li>수탉: 벼슬 부종성 종창, 안검부 종창 → 실명 가능</li>
+<li>폐사율: 낮은 편<ul><li>계사환경 불량, 밀집사육 시 높음 → 국내 백세미(삼계), 재래식 산란계 다발</li>
+<li>단독감염 낮음 / 혼합감염 높음<ul><li>세균성: 마이코플라즈마, 대장균, 파스튜렐라균, 포도상구균, 연쇄상구균, 녹농균</li>
+<li>바이러스성: NDV, IBV, aMPV, ILTV, FPV</li></ul></li></ul></li>
+<li>안면부 병변<ul><li>비강·안와하동: 충혈·종창, 장액성·점액성 삼출물 저류</li>
+<li>종창부위 삼출물: 초기 장액성 → 점액성 → 만성화 <span class="bl" tabindex="0"><strong>치즈모양</strong></span></li>
+<li>안검부종 및 점액성 결막염 / 육수, 안검, 벼슬 종창</li>
+<li>조직: 점막상피 종대·증식 혹은 탈락, 점막고유층~점막하조직 현저한 부종, 위호산구 침윤</li></ul></li>
+<li>혼합감염 병변: 급성 점액성 폐렴, 기낭 점액성 → 화농성 기낭염</li></ul>
+<p class="src">출처: p.3, p.9–10</p>
+<h3>진단과 감별</h3>
+<ul><li>시료: 안검피하, 안와하동, 기관, 기낭 / 생환개체는 비강 삼출물·면봉스왑</li>
+<li>배양: 1% 닭 혈청 + NaCl + NAD 등 첨가 Dextrose Starch agar<ul><li>V-factor producing S. aureus or S. epidermidis or S. hyicus 도말 Blood agar → 위성현상</li></ul></li>
+<li>도말: Wright 염색 후 양단염색 간균 확인 / IFA</li>
+<li>PCR: NAD 의존성·비의존성 무관하게 이용</li>
+<li>혈청검사: <span class="bl" tabindex="0"><strong>HI</strong></span> (Page/Kume 혈청형 분류 목적)<ul><li>백신 유도 항체: 혈구응집억제능 <span class="bl" tabindex="0"><strong>1:5 이상</strong></span> → 동종 혈청형 예방 가능</li>
+<li>야외 진단목적 혈청검사는 실시하지 않음</li></ul></li>
+<li>감별: 만성형 Fowl cholera, FP, CRD, SHS, 비타민 A 결핍증</li></ul>
+<p class="src">출처: p.6, p.11</p>
+<h3>예방과 치료</h3>
+<ul><li>차단방역: 발병 후 회복 개체 <span class="bl" tabindex="0"><strong>약 2개월간 보균</strong></span> → 보균개체 제거 혹은 농장접근 차단</li>
+<li>면역: 감염 2주 후 일정 수준 재감염 저항성<ul><li>박테린: 동일 혈청형 방어, <span class="bl" tabindex="0"><strong>이종 혈청형 교차방어능 X</strong></span><ul><li>Kume A-1, A-2, A-3 상호간 교차방어능 높음, A-1·A-4도 좋음</li></ul></li>
+<li>생균백신: 이종 혈청형 교차방어능 보임 (협막항원 주목)</li></ul></li>
+<li>박테린 백신 상용화<ul><li>백신주 혈청형 = 농장 내 유행 혈청형 일치 시 효과적</li>
+<li>불활화 용매: 포르말린보다 <span class="bl" tabindex="0"><strong>티메로살(thimerosal)</strong></span> 우수</li>
+<li>면역보강제: 오일보다 <span class="bl" tabindex="0"><strong>수산화알미늄</strong></span> 우수</li>
+<li>접종: 산란개시 4주 전 <span class="bl" tabindex="0"><strong>16주령부터 2회</strong></span> 피하/근육접종 / 비강 및 구강 접종 효능 X</li>
+<li>면역 지속: 약 <span class="bl" tabindex="0"><strong>9개월</strong></span></li></ul></li>
+<li>치료: 설파제, 항생제 / 항생제감수성검사 필요 / erythromycin, oxytetracycline 자주 사용</li></ul>
+<p class="src">출처: p.7, p.12</p>
+<h3>확인 필요</h3>
+<ul><li>p.5 절 제목은 "Pasteurellacease", 같은 쪽 계통도는 "Pasteurellaceae" / 본문에 "전염병코라이자 원인체", "Av. Paragallinarum"으로 표기</li>
+<li>p.6 "위성현상", p.11 "위상현상"으로 표기가 다름</li>
+<li>p.6 크기 단위가 "um"으로 표기됨</li>
+<li>p.8 "급성감염 후 회북"으로 표기됨(p.3은 "회복")</li>
+<li>p.11 "급성형 잠정진단 ▷ 간의 병변부위 등 slide glass 직접 도말" 줄은 18장 가금콜레라 p.13과 같은 문구</li>
+<li>p.10 조직병변은 "위호산구 침윤", "위호산구 충만"으로 표기됨</li></ul>
+</section>
+<section id="s5"><h2><span>20장 Mycoplasmosis (마이코플라즈마감염증)</span></h2>
+<ul><li>원본: 261109-20장 마이코플라즈마감염증.pdf · 27쪽 · <code>AVIAN-FIN-2026-CH20</code></li></ul>
+<h3>Mycoplasma 공통 특성</h3>
+<ul><li>세포벽 없는 원핵생물, 인공배지 배양 가능 → penicillin 등 세포벽 작용 항생제 X</li>
+<li>가금 병원성 종: <span class="bl" tabindex="0"><strong>M. gallisepticum(MG), M. synoviae(MS)</strong></span>, M. iowae, M. meleagridis 등<ul><li>MG → CRD 원인체 / MS → 호흡기 질병 + 관절 이상</li></ul></li>
+<li>분류: Mollicutes 강 → Mycoplasmatales 목 → Mycoplasma 속(120개 이상 종)<ul><li>유전체 DNA 580~1,350 kb, G+C 23~40%</li></ul></li>
+<li>형태: 직경 0.2~0.5μm, 가장 작은 다형태성 세균 → <span class="bl" tabindex="0"><strong>0.45μm 여과막 통과</strong></span><ul><li>Giemsa 염색 → 암시야현미경 관찰</li></ul></li>
+<li>특징: <span class="bl" tabindex="0"><strong>유두상 집락, 고영양성 배지 요구, 세포벽 합성억제 항생제 내성, 높은 숙주 특이성</strong></span><ul><li>MG, MS 및 일부 종 → 세포 내 침입·증식 가능 (대부분 종은 비침습적)</li>
+<li>수평 + 수직 감염, 생균백신으로 예방 가능</li></ul></li>
+<li>배양: 까다로움, 증식 느림(3~7일)<ul><li>콜레스테롤 함유 배지 + 10~15% 돼지 or 말 혈청</li>
+<li><span class="bl" tabindex="0"><strong>MS → NAD 추가 필요</strong></span></li>
+<li>오염방지: thallous acetate, 페니실린</li>
+<li>37~38℃, 5~10% CO2 증식 촉진</li>
+<li>포도당 발효 → Phenol red 적색 → 주황색 or 황색</li></ul></li>
+<li>MG, MS, M. meleagridis → 닭·칠면조 적혈구 응집 → 진단 이용</li>
+<li>저항성 약함: 숙주 없는 외부환경 4일 이하<ul><li>분변, 깃털, 먼지, 사료, 식수 → 6시간~4일만 생존</li>
+<li>-70℃ 액체배지, 4℃ 동결건조 → 수년간 생존</li></ul>
+</li></ul>
+<p class="src">출처: p.3–5</p>
+<h3>MG 감염증 — 원인체와 역학</h3>
+<ul><li>닭 → <span class="bl" tabindex="0"><strong>만성호흡기질환(chronic respiratory disease; CRD)</strong></span> / 칠면조 → <span class="bl" tabindex="0"><strong>감염성 부비강염(infectious sinusitis)</strong></span></li>
+<li>단독감염 시 무증상 경과 많음 → NDV, IBV, 대장균 복합감염 시 기낭염으로 악화</li>
+<li>역사: 1905년 칠면조 최초 발생 보고, 국내 1967년 처음 발생 보고<ul><li>미국 NPIP 등 국가방제프로그램 운영 나라 → 종계단계 종식</li></ul></li>
+<li>독력인자: 활주운동(gliding motility), 세포 부착능(adhesion) → 집락화, 호흡기 심부·전신 감염</li>
+<li>숙주: 주로 닭, 칠면조 (이외 꿩, 메추리, 자고, 공작 등 감수성)</li>
+<li>발생: 모든 일령 감수성, 초생추 거의 비발생 → <span class="bl" tabindex="0"><strong>대부분 4주령 이후 다발</strong></span><ul><li>산란피크기 스트레스 → 준임상형 → 임상형 악화</li>
+<li>국내 높은 양성률 보고</li></ul></li>
+<li>전파<ul><li>수평: (준)임상형 개체 직간접 접촉, 비말·깃털·먼지 → 사육밀도 높을수록 빠름</li>
+<li>수직: 후대병아리 → 부화장 내 수평전파 유발</li></ul></li>
+<li>잠복기: 닭·칠면조 실험감염 <span class="bl" tabindex="0"><strong>6~21일</strong></span></li>
+<li>이병률·폐사율<ul><li>계태아: 종란감염 → 부화률 감소</li>
+<li>닭: 복합감염 시 complicated CRD(CCRD), 성계 보통 폐사 거의 없음 → 복합감염 시 추운계절 30% 내외</li>
+<li>칠면조: 일반적으로 8~15주 사이 발생, 80~90% 심한 기침, 1~70% 콧물·부비동 부종</li></ul>
+</li></ul>
+<p class="src">출처: p.8–12</p>
+<h3>MG 감염증 — 임상증상과 병변</h3>
+<ul><li>닭: 단독감염 대부분 무증상 → 계군 내 서서히 발현<ul><li>기관지수포음, 콧물, 기침, 결막염(눈물과다, 눈꺼풀·안면 종창)</li>
+<li>사료 섭취량·증체율 감소, 산란계 육성율·산란율 저하</li></ul></li>
+<li>칠면조: <span class="bl" tabindex="0"><strong>닭보다 더욱 심함</strong></span><ul><li>편측 또는 양측성 부비강염, <span class="bl" tabindex="0"><strong>안와하동 종대</strong></span>, 결막염</li>
+<li>뇌척수증 유사 증상 → 8~16주령 칠면조 <span class="bl" tabindex="0"><strong>사경 및 후궁반장</strong></span></li></ul></li>
+<li>육안병변<ul><li>비강, 부비동, 기관, 기관지, 기낭 → 점막 충혈, 카타르성 삼출액 저류</li>
+<li>점액성 치즈양 삼출물 부비강염 → 닭보다 칠면조 두드러짐</li>
+<li>복합감염: 치즈양 삼출물성 기낭염, 섬유소성 심낭염, 간주위염 → 높은 폐사율, 도체오염</li></ul></li>
+<li>조직병변<ul><li>호흡기 점막 비대·부종 → <span class="bl" tabindex="0"><strong>섬모탈락, 림프구·형질세포 침윤</strong></span></li>
+<li>림프구 여포 과형성</li>
+<li>산란계 수란관염 → 난관점막 비후, 림프구 침윤</li></ul>
+</li></ul>
+<p class="src">출처: p.13–14</p>
+<h3>MG 감염증 — 진단, 예방과 치료</h3>
+<ul><li>시료: 안와하동, 기관, 폐, 기낭</li>
+<li>배양: 10~15% 말 or 돼지 혈청 첨가 배지, 4~7일 마다 blind passage / PCR 널리 이용</li>
+<li>혈청검사<ul><li><span class="bl" tabindex="0"><strong>SPA</strong></span>: IgM 항체 검출, 감염 7~10일 후 양성 → 초기검사<ul><li>MS 감염계군 or 오일백신 접종계군 → 비특이 반응</li></ul></li>
+<li>ELISA: 상용화 키트, 혈청모니터링에 광범위 사용</li>
+<li><span class="bl" tabindex="0"><strong>HI</strong></span>: SPA·ELISA 위양성 시 재확인 → 특이도↑, 민감도↓, 시간 많이 소요</li></ul></li>
+<li>감별: NDV, IBV, E. coli / LPAI, aMPV, ILT, Coryza, Fowl cholera, ORT</li>
+<li>차단방역: <span class="bl" tabindex="0"><strong>청정 종계군 유지</strong></span>, (원)종계 정기모니터링 → 감염 종계 도태, 감염 부화란 폐기</li>
+<li>백신(주로 종계, 산란계)<ul><li>생백신 <span class="bl" tabindex="0"><strong>F, ts-11, 6/85</strong></span> → 주로 점안접종<ul><li>F주: 병원성 칠면조↑, 닭↓ → 보균계 위험</li>
+<li>ts-11, 6/85: 비병원성주로 안전, F주보다 약한 방어능</li></ul></li>
+<li>불활화백신: 피하·근육접종, 병원성 회귀위험 X</li>
+<li>FP-MG 재조합백신: 최근 상용화</li></ul></li>
+<li>치료<ul><li>β-lactam계(Penicillins, Cephalosporins) 내성</li>
+<li>감수성: Macrolides계, Pleuromutilins계, Tetracyclines계, Fluoroquinolones계 → 특히 <span class="bl" tabindex="0"><strong>Tylosin</strong></span>, Tetracyclines계</li></ul>
+</li></ul>
+<p class="src">출처: p.15–16</p>
+<h3>MS 감염증 — 원인체와 역학</h3>
+<ul><li>준임상형 상부 호흡기 감염 → NDV, IBV 복합감염 시 기낭염</li>
+<li>전신 감염 → 닭·칠면조 <span class="bl" tabindex="0"><strong>삼출성 활막염(exudative synovitis)</strong></span>, 건활막염(tendovaginitis), 활액낭염(bursitis)</li>
+<li>역사: 1954년 전염성 활막염으로 최초 보고, 1964년 명명, 1984년 국내 최초 보고</li>
+<li>원인체: 직경 0.3~0.5 μm, 집락 원형·유두상 중심부, <span class="bl" tabindex="0"><strong>MG와 달리 NAD 필요</strong></span></li>
+<li>숙주: 주로 닭, 칠면조 (이외 오리, 거위, 뿔닭, 비둘기, 메추리, 꿩 등 다양한 야생조류)</li>
+<li>발생<ul><li>1970년 이후 <span class="bl" tabindex="0"><strong>활막염보다 호흡기질환 빈번</strong></span>, 대부분 뚜렷한 임상증상 없음 → 주로 다일령 사육 농장</li>
+<li>급성형: 닭 4~16주령, 칠면조 10~24주령 → 이후 전 일령 만성형 지속</li></ul></li>
+<li>전파<ul><li>수평: 비말, 깃털, 먼지 → <span class="bl" tabindex="0"><strong>MG보다 전파속도 빠름</strong></span>, 종생 보균체 가능</li>
+<li>수직감염 중요: 산란기 중 감염 <span class="bl" tabindex="0"><strong>4~6주 후 난계대전파 최고치</strong></span></li></ul></li>
+<li>잠복기: 접촉감염 1~21일, 수직감염 6일령 병아리 발생(비교적 짧음)</li>
+<li>이병률·폐사율<ul><li>닭: 전염성 활막염 이병율 2~75%(일반적으로 5~15%), 호흡기 감염 90~100% 가능(거의 무증상), 폐사율 보통 1% 미만·최대 10% 내외</li>
+<li>칠면조: 이병율 1~20%로 낮음, 짓밟힘·Cannibalism 많으면 폐사율 상승</li></ul>
+</li></ul>
+<div class="tw"><table><thead><tr><th>임상증상</th><th>MG</th><th>MS</th><th>E. coli</th></tr></thead><tbody>
+<tr><td>호흡기증상(기낭염 등)</td><td>+++</td><td>+</td><td>+++</td></tr>
+<tr><td>산란저하</td><td>++</td><td>+</td><td>++</td></tr>
+<tr><td>난각이상</td><td>+</td><td>++</td><td>+/-</td></tr>
+<tr><td>관절이상</td><td>+/-</td><td>++</td><td>+</td></tr>
+<tr><td>폐사증가</td><td>++</td><td>+</td><td>+++</td></tr>
+</tbody></table></div>
+<p class="src">출처: p.19–23</p>
+<h3>MS 감염증 — 임상증상과 병변</h3>
+<ul><li>닭 전염성 활막염<ul><li>초기: 창백한 볏, 파행, 성장지연</li>
+<li><span class="bl" tabindex="0"><strong>관절주위 부종, 흉부 수포(breast blisters)</strong></span> → 주로 비관절, 발바닥 종창</li>
+<li>회복 느리며 장기간 지속</li></ul></li>
+<li>닭 호흡기 증상: 약한 수포음~무증상<ul><li>실험감염 종계: 감염 1주일 후부터 산란율 감소 → 2주 후 18% 감소 → 약 4주 후 정상 회복</li>
+<li><span class="bl" tabindex="0"><strong>난각첨부 이상란(egg shell apex abnormality)</strong></span> → 산란수의 약 2~3%</li></ul></li>
+<li>칠면조: 파행이 가장 주요 증상, 부비강염 등 호흡기 증상은 일반적으로 관찰되지 않음</li>
+<li>육안병변<ul><li>초기: 관절, 건초 등 윤활막, 흉골부위 → <span class="bl" tabindex="0"><strong>점액성 크림색·회색 삼출물</strong></span></li>
+<li>경과: 점액성 → 건락성 삼출물, 주위 근육 염증 확장</li>
+<li>간, 비장, 신장 → 종대, 반점, 창백</li>
+<li>상부 호흡기계 육안병변 관찰 X → 일부 기낭염</li></ul></li>
+<li>조직병변<ul><li>관절강: 윤활막 과형성, 림프구·MØ·섬유소 침윤</li>
+<li>연골표면: 변색, 얇아지며 움푹 패임</li>
+<li>기낭: 부종, 모세관 증식, 이염색백혈구·괴사물 침윤</li></ul>
+</li></ul>
+<p class="src">출처: p.24–25</p>
+<h3>MS 감염증 — 진단, 예방과 치료</h3>
+<ul><li>시료: 관절, 건초, 흉골, 상부기도, 기낭 등 병변부위</li>
+<li>배양: 10~15% 돼지 혈청 첨가 배지 + <span class="bl" tabindex="0"><strong>NAD 추가</strong></span> / PCR 널리 이용</li>
+<li>혈청검사: SPA, ELISA, HI (MG와 같은 구성)<ul><li>SPA → MG 감염계군 or 오일백신 접종계군에서 비특이 반응</li></ul></li>
+<li>감별<ul><li>활막염·관절염·건초염: <span class="bl" tabindex="0"><strong>Reovirus</strong></span>, S. aureus, E. coli, Pasteurella, Salmonella</li>
+<li>호흡기질환: MG, LPAI, aMPV, ILT, Coryza, Fowl cholera, ORT</li></ul></li>
+<li>차단방역: 청정 종계군 유지 (MG와 동일)</li>
+<li>백신<ul><li>생백신 <span class="bl" tabindex="0"><strong>MS-H주</strong></span>: 주로 점안접종 → 3~4주 후 방어능 → 40주 이상 지속, 난각 이상란 저감<ul><li>국내, 호주 등 허가 / 미국 보류 중</li></ul></li>
+<li>불활화백신: 거의 사용 X</li></ul></li>
+<li>치료<ul><li>내성: β-lactam계(penicillins, cephalosporins), 이외 <span class="bl" tabindex="0"><strong>erythromycin</strong></span></li>
+<li>감수성: chlortetracycline, spectinomycin, spiromycin, tiamulin, tilmicosin, tylosin 등</li>
+<li>종란오염방지: Tylosin 침지, tylosin/gentamycin 접종, 열처리</li></ul>
+</li></ul>
+<p class="src">출처: p.26–27</p>
+<h3>확인 필요</h3>
+<ul><li>Mycoplasma 직경: 공통 특성 슬라이드 0.2~0.5μm(p.4), MS 슬라이드 0.3~0.5 μm(p.21)</li>
+<li>p.4 "세포벽 없음 ▷ 원핵생물 vs 진핵생물" — 무엇을 대비한 것인지 화면만으로 불명확</li>
+<li>p.19 MS 숙주영역 목록에 "비둘기"가 두 번 적혀 있음</li>
+<li>p.27 "MS-H주 ▷ 안전성, 효능 입증 상용화(?)" — 물음표가 화면 표기 그대로임</li>
+<li>"이병률/이병율", "부화률" 등 표기가 슬라이드마다 섞여 있음</li></ul>
+</section>
+<section id="s6"><h2><span>21장 Clostridial diseases (클로스트리디움질병)</span></h2>
+<ul><li>원본: 261109-21장 클로스트리디움질병.pdf · 39쪽 · <code>AVIAN-FIN-2026-CH21</code></li></ul>
+<h3>개요와 4종 구분</h3>
+<ul><li>Clostridium: <span class="bl" tabindex="0"><strong>그람양성, 혐기성, 아포형성 간균</strong></span> → 환경 생존성 강해 근절 어려움</li>
+<li>감염경로(공통): 흙, 먼지, 분변, 깔짚, 사료, 물, 폐사체 등 환경 오염물</li></ul>
+<div class="tw"><table><thead><tr><th>질병</th><th>원인체</th><th>숙주</th><th>특징</th></tr></thead><tbody>
+<tr><td>Botulism(보툴리즘)</td><td>C. botulinum</td><td>닭, 칠면조, 오리, 거위, 야생조류, 포유류, 사람</td><td>신경독 → 말초신경 마비, Limberneck</td></tr>
+<tr><td>Ulcerative enteritis(궤양성장염; UE)</td><td>C. colinum</td><td>처음 메추리 보고, 주로 어린 닭·칠면조·자고 등</td><td>궤양성 장염, 콕시듐 등 타 질병이 유발 요인</td></tr>
+<tr><td>Necrotic enteritis(괴사성장염; NE)</td><td>C. perfringens type A &amp; C</td><td>주로 어린 닭, 칠면조 (인체 식중독 유발)</td><td>소장점막괴사, 갑작스런 발병, 높은 폐사율</td></tr>
+<tr><td>Gangrenous dermatitis(괴저성피부염; GD)</td><td>C. perfringens A &amp; C, C. septicum + S. aureus</td><td>주로 닭, 칠면조</td><td>가슴·날개·대퇴 괴저성 피부염·봉와직염, 악성부종</td></tr>
+</tbody></table></div>
+<p class="src">출처: p.1–2</p>
+<h3>Botulism (보툴리즘)</h3>
+<ul><li>별칭: <span class="bl" tabindex="0"><strong>Limberneck, Western duck sickness</strong></span></li>
+<li>C. botulinum의 균체 외독소(신경독) <span class="bl" tabindex="0"><strong>섭취</strong></span> → 마비성 급성 신경성 질병, 주로 <span class="bl" tabindex="0"><strong>C형 독소</strong></span></li>
+<li>원인체<ul><li>그람양성간균, 혐기성, 아포형성, 4~7 x 1~1.2 μm</li>
+<li>균체 자체는 비병원성 → 자가분해로 독소 작용</li>
+<li>항원성 8종류: A, B, C-α/-β, D, E, F, G → 조류 독성 A, B, C, E형</li>
+<li>C형: 가장 흔함, 기니픽 MLD 0.00012 mg/kg, 열 안정적</li>
+<li>기전: 말초신경 말단 세포막 결합 → <span class="bl" tabindex="0"><strong>아세틸콜린 방출 억제</strong></span> → 근육마비</li>
+<li>35~37℃ 독소생산 가장 활발, pH 4.7~5.6 증식 가능</li>
+<li>0.1% 차아염소산나트륨 → 포자 5분 이내 사멸</li></ul></li>
+<li>역학<ul><li>대다수 조류 발생 (대머리 독수리 저항성), 사람 포함 대다수 포유류</li>
+<li>설치류 감수성↑ → 독소 분류·검출 실험동물</li>
+<li>독소 함유 사체 먹은 구더기, 무척추동물 → 중독 가능</li>
+<li><span class="bl" tabindex="0"><strong>여름철 다발</strong></span>, 양계장 발생 거의 없음, 오리에서 매우 중요</li>
+<li>이환율·폐사율 접종량 비례, 육계 심한 경우 40% 폐사</li>
+<li>독소 생성 주요 부위 <span class="bl" tabindex="0"><strong>맹장</strong></span> vs 독소 흡수 주요 부위 <span class="bl" tabindex="0"><strong>소장상부</strong></span></li></ul></li>
+<li>임상증상<ul><li>근육마비: 다리, 날개, 목, 눈꺼풀 → 수 시간~수일 내</li>
+<li>Limberneck: 목을 앞으로 길게 내밀고 있는 상태 지속</li>
+<li>육계: 다량의 요산염 함유 설사</li>
+<li>직접적인 폐사 원인 → <span class="bl" tabindex="0"><strong>심장 및 호흡 부전</strong></span></li></ul></li>
+<li>병변: <span class="bl" tabindex="0"><strong>육안 및 조직 병변 거의 없음</strong></span>, 부검 시 상부소화기관 내 구더기, 변질사료</li>
+<li>진단<ul><li>균분리는 크게 도움 X (자연계 흔한 균, 정상 닭 소화관에도 존재)</li>
+<li>사체 조직 내 독소검출 → 확진 X, 보조적 수단</li>
+<li><span class="bl" tabindex="0"><strong>확진: 직접 이환 닭 C형 독소검출</strong></span> (혈청, 맹장, 근위 세척액)</li>
+<li><span class="bl" tabindex="0"><strong>마우스 접종</strong></span>: 의심혈청 vs 의심혈청 + 항독소혈청 → 48hr 이내 증상 발현 vs 비발현</li>
+<li>감별: 닭 MD, 오리 Fowl Cholera, 납중독, 칠면조 Monensin 중독</li></ul></li>
+<li>예방과 치료<ul><li>사체 즉시 제거(이환계, 폐사계, 쥐, 곤충, 벌레)</li>
+<li>구연산 등 산성화 음수, Se·Vitamin A, D, E 공급</li>
+<li>발생계사 소독: 차아염소산칼슘, 포르말린, 요오드</li>
+<li>항생제: bacitracin, streptomycin, chlorotetracycline / 항혈청 → 타조 등 동물원 조류</li></ul>
+</li></ul>
+<p class="src">출처: p.5–11</p>
+<h3>Ulcerative enteritis (궤양성장염; UE)</h3>
+<ul><li><span class="bl" tabindex="0"><strong>C. colinum</strong></span>에 의한 급성 질병 → 장관 궤양, 급격한 폐사율 증가</li>
+<li>역사: 1907년 미국 메추리농장 처음 보고 → quail disease, 당시 C. perfringens로 오인</li>
+<li>원인체<ul><li>그람양성간균, 혐기성, 아포형성, 3~4 x 1 μm</li>
+<li>일반배지 배양 X, 계대배양 시 균독력 빠르게 상실</li>
+<li>최적 한천배지: 0.2% Glucose, 0.5% Yeast extract, 8% Horse plasma 함유 Tryptose-Phosphate agar, 35~42℃ 24~48hr</li>
+<li>집락: filamentous margin, 반투명 흰색 원형 1~2 mm</li>
+<li>저항성 매우 강함: octanol, chloroform 저항성 / YS 배양물 -20℃ 16년간, 70℃ 3hr, 80℃ 1hr, 100℃ 3분간 생존</li></ul></li>
+<li>역학<ul><li><span class="bl" tabindex="0"><strong>메추리 감수성 가장 높음</strong></span></li>
+<li>어린 일령: 닭/메추리 4~12주, 칠면조 3~8주 다발 (메추리는 성숙개체도 발생)</li>
+<li>닭: 콕시듐증, CIA, IBD, 스트레스 → 발생 증가, 특히 <span class="bl" tabindex="0"><strong>E. brunetti, E. necatrix 감염</strong></span>이 주요인</li>
+<li>메추리 실험감염: 급성형 1~3일 이내 폐사, 감염 5~14일 후 폐사율 가장 높음</li>
+<li>자연감염 회복개체 → 재감염 저항성 vs 항생제 치료개체 → 재감염 매우 민감</li>
+<li>전파: 오염된 분변, 사료, 물, 깔짚 / 토양 포자 반영구적 생존 / 파리, 회복개체</li></ul></li>
+<li>임상증상<ul><li>급성감염 → 무증상 폐사</li>
+<li>무기력, 심한 우울, 깃털 거칠어짐, 메추리 흰색 수양성 설사</li>
+<li>어린 일령 폐사율: <span class="bl" tabindex="0"><strong>메추리 수일 이내 거의 100% vs 닭 2~10%</strong></span></li></ul></li>
+<li>병변<ul><li>소장 출혈, 맹장 포함 <span class="bl" tabindex="0"><strong>장 전반 궤양 및 유착</strong></span></li>
+<li>궤양: 둥글거나 렌즈상, 심하면 복막 침투 → 복막염</li>
+<li>간: 황색 또는 검은색 큰 괴사소 / 비장: 비대, 출혈</li></ul></li>
+<li>진단<ul><li>C. colinum 분리 → 장관보다 <span class="bl" tabindex="0"><strong>간, 비장에 다수 존재</strong></span></li>
+<li>AGP 혈청진단 → C. perfringens type A &amp; C 교차반응 주의, IFA 병용 → 100% 진단 가능</li>
+<li>감별<ul><li>콕시듐증: 충란검사, 치료약제 상이 → 감별 매우 중요</li>
+<li>괴사성장염: 장내 병변 차이 미약 → 원인체·임상증상으로 감별</li>
+<li>흑두병(Histomoniasis): 맹장 치즈모양 손상, 간 병변 다양한 크기 괴사반점</li></ul></li></ul></li>
+<li>예방과 치료<ul><li>계사 청결, 밀사금지, 회복된 개체 격리사육</li>
+<li>메추리: streptomycin, bacitracin 사료/음수 투여</li>
+<li>이외 furazolidone, chlortetracycline, penicillin, ampicillin, tylosin</li></ul>
+</li></ul>
+<p class="src">출처: p.14–20</p>
+<h3>Necrotic enteritis (괴사성장염; NE)</h3>
+<ul><li><span class="bl" tabindex="0"><strong>C. perfringens type A &amp; C</strong></span> 감염 + 외독소 → 어린 닭·칠면조, 갑작스러운 발병, 높은 폐사율, <span class="bl" tabindex="0"><strong>소장 점막 괴사</strong></span></li>
+<li>사람: type A 설사, type C 괴사성장염</li>
+<li>원인체(CP균)<ul><li>일반적으로 숙주 장 내 공생, 17종 이상 외독소 생산</li>
+<li>alpha(α), beta(β), epsilon(ε), Iota(ι) 생산 여부 → A, B, C, D, E형</li>
+<li><span class="bl" tabindex="0"><strong>CPA(α) 독소</strong></span>: 모든 독소유형 공통 분비, NE 유발 요인</li>
+<li>CPB(β) 독소: α 독소와 함께 장점막 괴사</li>
+<li><span class="bl" tabindex="0"><strong>NetB</strong></span>: 최근 보고된 novel toxin, 닭 병원성 CP균주 중 약 25% 내외</li>
+<li>장염 이외 괴저성피부염(GD), 근위손상(gizzard erosion) 유발</li></ul>
+</li></ul>
+<div class="tw"><table><thead><tr><th>Toxinotype</th><th>α</th><th>β</th><th>ε</th><th>ι</th></tr></thead><tbody>
+<tr><td>A</td><td>+</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>B</td><td>+</td><td>+</td><td>+</td><td>-</td></tr>
+<tr><td>C</td><td>+</td><td>+</td><td>-</td><td>-</td></tr>
+<tr><td>D</td><td>+</td><td>-</td><td>+</td><td>-</td></tr>
+<tr><td>E</td><td>+</td><td>-</td><td>-</td><td>+</td></tr>
+</tbody></table></div>
+<ul><li>역학<ul><li>닭 2주~6개월령, 주로 <span class="bl" tabindex="0"><strong>2~5주령</strong></span> / 칠면조 7~12주령 (회충증, 콕시듐증 병발)</li>
+<li>장내세균총 변화, IBD 등 면역억압 시 발생</li>
+<li>CP균 대장·맹장 증식 → 소장 이동 후 독소생산</li>
+<li>깔짚 재사용 or 깔짚 5~10cm 상부만 부분 교체 → 감염 증가</li>
+<li>파리 → 기계적 매개체</li></ul></li>
+<li>임상증상: 심한 우울, 식욕부진, 설사, 탈수, 거친 우모<ul><li>심급성: 무증상 1~2hr 이내 폐사, 폐사율 10~50%</li></ul></li>
+<li>병변<ul><li>소장 국한, <span class="bl" tabindex="0"><strong>주로 공장, 회장</strong></span> / 장내 가스 충만</li>
+<li><span class="bl" tabindex="0"><strong>'Turkish towel' 점막</strong></span>: 황색 or 녹색 막 → 디프테리아성 막</li>
+<li>간 비대·회백색 괴사소, 담낭·담관 확장</li>
+<li>조직: 광범위한 소장 융모 괴사, 괴사 부위 그람양성 CP간균</li>
+<li>콕시듐(E. brunetti or E. maxima) 혼합감염 → 단독보다 ~25% 이상 높은 폐사율</li>
+<li>발효 잘되는 탄수화물 또는 고단백질 사료 → NE 유발 용이</li></ul></li>
+<li>진단<ul><li>장내용물 등 → Blood agar 도말, 혐기배양 / sandwich ELISA / PCR 기반 독소유형 검출</li>
+<li>감별: 궤양성장염(원위소장부, 맹장, 간 병변) vs NE(공장, 회장) / 콕시듐증은 동시진단 필요</li></ul></li>
+<li>예방과 치료<ul><li>계사 청결, 밀사금지, 소독철저(아포 제거)</li>
+<li><span class="bl" tabindex="0"><strong>α toxin 백신</strong></span>: 종계접종 → 모체이행항체 약 3주간 유지 (육계 NE 2~3주령 다발)</li>
+<li>penicillin 사료첨가, streptomycin 음수첨가</li></ul>
+</li></ul>
+<p class="src">출처: p.23–30</p>
+<h3>Gangrenous dermatitis (괴저성피부염; GD)</h3>
+<ul><li>별칭: 악성부종(malignant edema), 봉와직염(cellulitis)</li>
+<li>원인체: C. perfringens type A &amp; C, <span class="bl" tabindex="0"><strong>C. septicum</strong></span>, S. aureus<ul><li>주로 GD 원인체는 C. septicum, CP균 중복감염·S. aureus 복합감염 시 악화</li>
+<li>C. septicum 4종류 독소: alpha(α), beta(β), gamma(γ), delta(δ)</li>
+<li>C. septicum 집락: Blood agar 37℃ 24~48hr, 윤기있는 회색 1~5 mm, <span class="bl" tabindex="0"><strong>β-용혈성</strong></span> (C. perfringens 집락은 부드럽고 원형)</li></ul></li>
+<li>역학<ul><li>닭, 칠면조 가장 감수성↑ / <span class="bl" tabindex="0"><strong>육계 4~8주령, 산란계 6~20주령</strong></span> 다발</li>
+<li>발생요인: 깔짚불량, 음수불량, 환기불량 → 계사내 습도 증가</li>
+<li><span class="bl" tabindex="0"><strong>IBD, CIA, RE, Reo, FAdV 등 면역억제질병</strong></span> 이환 닭 빈발 → 1~60% 폐사율</li>
+<li>상처, 카니발리즘 → 침입균 혈류 따라 전신순환 → 패혈증, 중독증, 폐사 (창상감염 시 수 시간 사이 발병)</li></ul></li>
+<li>임상증상<ul><li>갑자기 발병, 우울, 보행성 운동실조, 식욕부진, 고온</li>
+<li>날개, 가슴, 복부, 대퇴부 → 붉은 빛 종창, 괴저, 피하조직 봉와직염</li>
+<li>괴저성 피부: 털 빠지고 삼출액, 가스로 부풀어 오름 → <span class="bl" tabindex="0"><strong>압박 시 염발음</strong></span></li>
+<li>꼬리, 날개 깃털 feather pulp → 혈액 차 있음, 부러지기 쉬움</li></ul></li>
+<li>병변: 피하조직 내 기종·종창, 하층근육 충출혈·괴사 / 신장, 심장, 간 종창 / 간 산재성 응고성 괴사</li>
+<li>진단<ul><li>전형적 병변 + 병원균 분리·동정 확진(병변부 혐기배양), 괴사부위 도말·염색·검경, PCR</li>
+<li>감별: 대장균·포도상구균 피부염, 편평상피세포암종, 영양결핍성피부염, 진균성피부염(Candida, Aspergillus), 물리적 외상</li></ul></li>
+<li>예방과 치료<ul><li>환기 철저, 계사바닥 건조, pH 낮게 유지</li>
+<li>상처 입은 개체 즉시 격리, 구충 철저</li>
+<li>음수첨가: chlorotetracycline, oxytetracycline, erythromycin, penicillin, copper sulfate</li>
+<li>사료첨가: chlorotetracycline, furoxone</li>
+<li>2차감염 빈발 → 항생제 치료만 불가 → 면역억제성질병 백신접종 권장</li></ul>
+</li></ul>
+<p class="src">출처: p.33–39</p>
+<h3>확인 필요</h3>
+<ul><li>p.21 간지 번호가 "20-3. 괴사성장염"으로 적혀 있음 (p.1 표지는 21-3)</li>
+<li>원인체 철자가 쪽마다 다름: "C. Boltulinum"/"C. boltulinum"(p.5–7, 10), "C. perfrigens"(p.33), "C. perfingens"(p.34)</li>
+<li>대머리 독수리: "감염 저항성"(p.5) / "감수성X"(p.8)</li>
+<li>NE 임상증상의 "원인균 외독소 이외 내독소 생산 ▷ 식품잔류"(p.23) — 화면 표기 그대로 옮김</li>
+<li>p.17 "항생체 치료개체" — 화면 표기 그대로(정리본에는 항생제로 적음)</li>
+<li>p.36 "폐혈증"과 "패혈증"이 같은 쪽에 함께 쓰임</li></ul>
+</section>
+<section id="s7"><h2><span>22장 Staphylococcosis (포도상구균감염증)</span></h2>
+<ul><li>원본: 261110-22장 포도상구균감염증.pdf · 10쪽 · <code>AVIAN-FIN-2026-CH22</code></li></ul>
+<h3>원인체와 역학</h3>
+<ul><li>S. aureus(황색포도상구균) 감염 → 가금류 <span class="bl" tabindex="0"><strong>기회감염성 질병</strong></span>, 임상증상은 감염부위에 따라 다양</li>
+<li>원인체: S. aureus, S. epidermidis 등</li>
+<li>숙주: 닭, 오리, 메추리, 칠면조 등 모든 조류, 사람 → 식중독, MRSA</li>
+<li>역사: 1957년 국내 첫 발생 기록, 과거 일명 '빠다리병'(배터리 케이지 철사에 찔린 병아리에서 유래)</li>
+<li>분류·형태<ul><li>Staphylococcaceae과 → Staphylococcus속 → 45종, 24아종</li>
+<li>그람양성구균, 호기성·통성혐기성, 포도송이 모양</li></ul></li>
+<li>S. aureus 배양<ul><li>37℃ 18~24hr, <span class="bl" tabindex="0"><strong>5% sheep blood agar</strong></span></li>
+<li>집락: 황백색·황색, 활면(smooth) 1~3 mm 원형, <span class="bl" tabindex="0"><strong>β-용혈성</strong></span></li>
+<li>coagulase(+), catalase(+), glucose/mannitol/gelatinase 분해효소(+)</li>
+<li><span class="bl" tabindex="0"><strong>coagulase(+) 양성균 → 가금류 병원성</strong></span> / S. aureus 제외 대부분 coagulase(-) → 대부분 비병원성</li></ul></li>
+<li>유전학적 분류: Biotyping, Phagetyping, PFGE, MLST → <span class="bl" tabindex="0"><strong>MLST type ST5</strong></span>가 가금 S. aureus와 연관성 높음</li>
+<li>외부환경, 소독제, 열 저항성 비교적 강함</li>
+<li>대다수 균종은 피부, 점막 정상세균총</li>
+<li>잠복기 매우 짧음: 정맥 내 실험감염 48~72hr 이내 증상 (기관 내·에어로졸 감염은 쉽게 재현 안됨)</li>
+<li>감염 성립 조건<ul><li>피부 <span class="bl" tabindex="0"><strong>창상</strong></span>, 염증 등 점막손상 → 자연적 방어막 손상</li>
+<li>골수염 등 감염부위의 <span class="bl" tabindex="0"><strong>혈행성 전이</strong></span></li>
+<li>1일령 병아리 부리자르기, 백신주사접종 등 인위적 창상</li>
+<li><span class="bl" tabindex="0"><strong>갓 부화 병아리 배꼽염</strong></span></li></ul></li>
+<li>면역체계 손상 시 다발<ul><li>닭 IBD, CIA 발병 → S. aureus에 의한 괴저성피부염(GD)</li>
+<li>칠면조 출혈성장염(HE) 감염 2주 후 → 간에서 S. aureus 분리율 상승</li></ul>
+</li></ul>
+<p class="src">출처: p.3–6</p>
+<h3>임상증상과 병변</h3>
+<ul><li>이환율·폐사율: 특정 시기에 집단적으로 높게 발생하지 않는 특징</li>
+<li>발증 초기: 다리 절고, 깃털 거칠며, 날개 늘어뜨림 → 열, 관절통증으로 보행 기피<ul><li>무릎관절, 용골(keel bone) 부분의 흉낭 심한 부종 → 엎드려 있음</li></ul></li>
+<li>발증 후기: 패혈증(균혈증)으로 폐사 → 더운 지역 빈발</li></ul>
+<div class="tw"><table><thead><tr><th>빈발 일령</th><th>발생 부위</th><th>질병 또는 병변</th><th>결과</th></tr></thead><tbody>
+<tr><td>전 일령</td><td>혈액 및 전신</td><td>전신성 괴사</td><td>균혈증에 의한 폐사</td></tr>
+<tr><td>어린 병아리</td><td>난황</td><td>배꼽염</td><td>폐사</td></tr>
+<tr><td>병아리</td><td>피부</td><td>괴저성 피부염</td><td>폐사</td></tr>
+<tr><td>성계</td><td>다리</td><td>bumblefoot</td><td>운동 기피, 파행</td></tr>
+<tr><td>주로 노계</td><td>뼈</td><td>골수염</td><td>운동 기피, 파행</td></tr>
+<tr><td>주로 노계</td><td>관절</td><td>관절염, 관절활막염</td><td>운동 기피, 파행</td></tr>
+</tbody></table></div>
+<ul><li>골수염: 골수 황색병변, 골절 용이 → 지골(발가락), 대퇴골 부위 빈발</li>
+<li>관절염, 관절주위염, 관절활막염: <span class="bl" tabindex="0"><strong>가장 흔한 병변</strong></span> → 부종, 염증성 삼출물<ul><li>패혈증 진행 → 간, 폐, 비장, 신장 괴사, 맥관계 충혈</li></ul></li>
+<li>괴저성피부염(GD): 날개, 가슴, 복부, 대퇴 병변부 압박 시 염발음 (C. septicum 등 가스생산)<ul><li>MD, IBD, CIA 복합감염 → 날개 끝 병변, 푸른색 변색</li></ul></li>
+<li>난황염·배꼽염(제대염): 부화 직후 수일 내 폐사 급증 주원인 → 흑갈색의 종대된 난황</li>
+<li>발바닥 부종(bumble foot): 주로 중추/성계</li>
+<li>조직소견: 괴사병변 부위 그람양성 S. aureus 균체 집락, 주위 이형백혈구 침윤</li></ul>
+<p class="src">출처: p.3, p.7–8</p>
+<h3>진단과 감별</h3>
+<ul><li>기본: 관절, 난황 등 병변부 원인균 분리·동정 → Blood agar 1차 분리</li>
+<li>피부병변: 비병원성 <span class="bl" tabindex="0"><strong>S. epidermidis</strong></span>와 감별 → 집락 색깔 없고, 비용혈성, D-mannitol 분해 X</li>
+<li>혈청학적 진단: 이용되지 않음</li>
+<li>관절염 감별: Reovirus, MS, E. coli, SG, P. multocida<ul><li>세균성 관절염 → 화농성의 짙은 농양</li>
+<li>바이러스성 관절염 → 상대적 맑고 낮은 점도액</li>
+<li>MS 관절염 → 중간 정도 형태</li></ul>
+</li></ul>
+<p class="src">출처: p.9</p>
+<h3>예방과 치료</h3>
+<ul><li>계사 내 창상 유발 물체 제거(날카로운 금속, 가시, 철사)</li>
+<li>깔짚관리, 부화기 위생관리, 어린 병아리 질병관리</li>
+<li>MD, IBD, CIA 등 면역억제질병 감염 예방 → 발병 감소</li>
+<li>백신: 능동 및 수동면역 모두 효과 없음<ul><li>불활화백신 효과 X, 사용 X / 비병원성 생균백신 일부 방어효과 → 연구 더 필요</li></ul></li>
+<li>치료: penicillin, streptomycin, tetracycline 등<ul><li>초기 사용 효과 좋음 vs 말기 거의 효과 없음</li>
+<li>야외 내성균 분포율 높음 → <span class="bl" tabindex="0"><strong>반드시 항생제감수성검사</strong></span></li></ul>
+</li></ul>
+<p class="src">출처: p.10</p>
+<h3>확인 필요</h3>
+<ul><li>p.7 표: "주로 노계" 행 아래 관절 행의 빈발 일령 칸이 비어 있고, 결과 칸은 병합되어 있음 → 정리본 표는 병합 칸을 위 행 값으로 채워 적음</li>
+<li>p.7 표는 bumblefoot 빈발 일령을 "성계", p.3·p.8은 "중추/성계"로 적음</li>
+<li>p.8 사진 캡션 "발자닥 감염" — 화면 표기 그대로</li></ul>
+</section>
+<section id="s8"><h2><span>23장 Avian tuberculosis (조류결핵)</span></h2>
+<ul><li>원본: 261110-23장 조류결핵.pdf · 9쪽 · <code>AVIAN-FIN-2026-CH23</code></li></ul>
+<h3>원인체와 역학</h3>
+<ul><li>Avian tuberculosis = Avian mycobacteriosis: <span class="bl" tabindex="0"><strong>Mycobacterium avium</strong></span>에 의한 <span class="bl" tabindex="0"><strong>만성 소모성 세균성 질병</strong></span></li>
+<li>역사: 1884년 닭에서 최초 보고 / 국내 1961년 이후 발병 보고 없다가 2011년 강원도 지역 발생</li>
+<li>원인체<ul><li>M. avium 3가지 아종: subsp. avium / paratuberculosis / silvaticum</li>
+<li><span class="bl" tabindex="0"><strong>항산성(acid-fast), 항알콜성</strong></span> 그람양성간균</li>
+<li>M. avium subsp. avium: 주로 가금류 발생, 혈청형 1, 2, 3형 (균체 표면 glycopeptidolipids 항원성 차이)</li>
+<li>Bird type: IS901, IS1245, IS1311 유전자형 양성 → 분리주 97.8% IS901 양성(병원성 관련)</li>
+<li>배양: 24~45℃ 증식 가능, <span class="bl" tabindex="0"><strong>39~45℃</strong></span> 가장 잘 증식, 증식속도 느림(3~4주간 내외)</li>
+<li>외부환경, 소독제, 항생제 저항성 강함 / <span class="bl" tabindex="0"><strong>이온계 계면활성제 감수성</strong></span></li></ul></li>
+<li>숙주<ul><li>모든 종류 조류 감염 가능</li>
+<li>가금류 감수성: <span class="bl" tabindex="0"><strong>닭/오리/거위↑, 칠면조↓</strong></span></li>
+<li>높은 연령 다발 → 감염기회 증가, 긴 잠복기</li>
+<li>돼지, 밍크, 토끼 등 포유류 감염 → 주로 국소적 병변</li>
+<li><span class="bl" tabindex="0"><strong>인수공통전염병</strong></span>: 건강한 사람↓, 주로 AIDS 환자↑</li></ul></li>
+<li>발생: 전 세계(주로 북반구), 주로 관리 미흡한 노계군</li>
+<li>전파<ul><li><span class="bl" tabindex="0"><strong>수직전파 X</strong></span></li>
+<li>수평전파: 주로 분변 통해 배출 → 분변 오염 환경, 특히 토양, 오물</li>
+<li>토양 4년 이상, 폐사체 27개월 생존 가능</li></ul>
+</li></ul>
+<p class="src">출처: p.3–6</p>
+<h3>임상증상과 병변</h3>
+<ul><li>식욕 정상, but 체중 점진적 손실 → <span class="bl" tabindex="0"><strong>심한 가슴근육 위축, 용골(keel bone) 부각</strong></span></li>
+<li>거친 깃털</li>
+<li>볏, 육수, 귓볼: 종종 창백, 얇고 건조 / 가끔 푸른빛 → 간 손상에 의한 황달지표</li>
+<li>뼈(골수), 관절 결핵병변 → <span class="bl" tabindex="0"><strong>편측성 파행</strong></span> 및 마비</li>
+<li>외관상 건강개체: 간, 비장 결핵결절 → 심한 종대, 파열 → 내부출혈 <span class="bl" tabindex="0"><strong>급사</strong></span></li>
+<li>병변: 수 Cm 회색빛 <span class="bl" tabindex="0"><strong>육아종성 결절</strong></span><ul><li>주로 <span class="bl" tabindex="0"><strong>간, 비장, 장, 골수</strong></span> (이외 심장, 난소, 정소, 피부 드물게)</li>
+<li>야생조류 → 폐에도 결절형성 가능</li>
+<li>결절병소: 1~2 mm 두께 섬유막 + 노란색 치즈모양 건락괴사 (작은 병변부는 섬유막 거의 없음)</li></ul>
+</li></ul>
+<p class="src">출처: p.3, p.7</p>
+<h3>진단과 감별</h3>
+<ul><li>신생병변, 골수 내 병변 → 결핵균 매우 많음 → 진단 용이</li>
+<li>부검: 육아종성 결절병변 → 세균도말, <span class="bl" tabindex="0"><strong>항산성·항알콜성 염색</strong></span></li>
+<li>간, 비장 조직검사 / 결핵균 적을 경우 병아리 접종 / PCR</li>
+<li><span class="bl" tabindex="0"><strong>튜버클린검사</strong></span><ul><li>한쪽 <span class="bl" tabindex="0"><strong>육수</strong></span>에 0.05~0.1 mL M. avium 정제 tuberculin 접종 → 반대편 육수와 비교</li>
+<li><span class="bl" tabindex="0"><strong>48시간 후</strong></span> 미접종부위 비해 접종부위 <span class="bl" tabindex="0"><strong>2배 이상 종창 → 양성</strong></span></li>
+<li>정확도 약 80%, 극히 감염 초기 또는 감염 후기 → 면역력 소실로 양성반응 X</li></ul></li>
+<li>혈청검사<ul><li>ELISA: 위양성↑, 튜버클린검사 비해 민감도↓ → 거의 사용 X</li>
+<li>HA/HI: 더욱 효과적, 유용하게 활용</li></ul></li>
+<li>감별(육아종성 결절병변 유발 질병): 추백리, 가금티푸스, 아스퍼질러스증, 마렉병, 백혈병<ul><li>조류결핵 → 결절부위 항산성염색으로 쉽게 확진</li></ul>
+</li></ul>
+<p class="src">출처: p.8</p>
+<h3>예방과 치료</h3>
+<ul><li>백신 및 치료제 거의 사용하지 않음 → 차단방역에 비해 비경제적</li>
+<li>위생적 사양관리(특히 노령), 야생조류 접촉 차단</li>
+<li>M. avium 상재 농장: 이온성 계면활성제 소독, <span class="bl" tabindex="0"><strong>All-in·All-out</strong></span></li></ul>
+<p class="src">출처: p.9</p>
+<h3>확인 필요</h3>
+<ul><li>p.5 "항알콜성(alcohol-fat)" — 화면 표기 그대로</li>
+<li>p.3 급사 설명은 "장, 간, 비장 결핵결절", p.7은 "간, 비장 결핵결절"로 적음</li>
+<li>계면활성제 표기: "이온계"(p.5) / "이온성"(p.9)</li></ul>
+</section>
+<section id="s9"><h2><span>24장 ORT infection (ORT감염증)</span></h2>
+<ul><li>원본: 261110-24장 ORT감염증.pdf · 11쪽 · <code>AVIAN-FIN-2026-CH24</code></li></ul>
+<h3>원인체와 역학</h3>
+<ul><li>정의: 기낭염, 폐렴, 흉막염 등 <span class="bl" tabindex="0"><strong>주로 호흡기 병변</strong></span> 유발 / 전 일령 발육부진, 산란 저하, 증체율 저하, 폐사, 도계불량율 증가</li>
+<li>원인체: <span class="bl" tabindex="0"><strong>Ornithobacterium rhinotracheale (ORT)</strong></span><ul><li>과거 Pasteurella 또는 Kingella 감염증 일종으로 알려짐</li>
+<li>1981년 독일: 콧물, 안면부종, 기낭염 증상의 5주령 칠면조에서 분리 / 1993년 균 특성 확인</li>
+<li>인체 영향 보고된 바 없음</li></ul></li>
+<li>분류·형태: Flavobacteriaceae과, 그람음성 <span class="bl" tabindex="0"><strong>다형태성 간균</strong></span>, 운동성 X, 포자형성 X<ul><li>한천배지 0.6~5 x 0.2~0.9 μm / 액체배지 15 μm 길이까지</li>
+<li>항원적 연관성↑: 오리 Riemerella anatipestifer균, 오리·거위 Coenonia anatina균</li></ul></li>
+<li>배양: 37℃, 24~48hr, 호기·혐기 모두 증식<ul><li>5~10% sheep blood agar 특히 잘 증식 / Tryptose Soy agar, Chocolate agar 증식 가능</li>
+<li><span class="bl" tabindex="0"><strong>MacConkey agar, Endo agar, Gassner agar 증식 X</strong></span></li>
+<li>선택배지: Pasteurella broth 혹은 Todd Hewitt broth</li>
+<li>집락: 최초 배양 시 1~3 mm 다양한 크기 → 2차 배양 시 균일 / 회색~회백색 원형, 일반적으로 <span class="bl" tabindex="0"><strong>비용혈성</strong></span></li></ul></li>
+<li>저항성 낮음: 0.5% 포름알데하이드 등 알데히드계 용액, 0.5% 포름산, 글리옥실산 용액 15분 이내 사멸<ul><li>37℃ 1일, 22℃ 6일, 4℃ 40일, -12℃ 150일간 생존 / 42℃ 1일 이내 사멸</li></ul></li>
+<li>혈청형: 현재까지 <span class="bl" tabindex="0"><strong>18종(A~R)</strong></span> / 주로 <span class="bl" tabindex="0"><strong>A형</strong></span> (닭 97%, 칠면조 61%)<ul><li>혈청형별 숙주 특이성 없음</li>
+<li>체액성 면역이 방어에 결정적 역할</li>
+<li>닭 분리주 유전학적 다양성 낮음 → 야생조류로부터 비교적 최근 가금 전파 추정</li></ul></li>
+<li>병원성 평가 CELA(Chicken Embryo Lethality Assay): 11일령 부화란/AC/500 CFU 접종 후 계태아 폐사율<ul><li>비병원성 10~20% / 중병원성 21~60% / 고병원성 60% 이상</li>
+<li>병원성은 특정 혈청형과 무관, 분리주에 따라 다양</li></ul></li>
+<li>숙주: 닭, 오리, 메추리, 거위, 칠면조, 타조, 갈매기, 꿩, 비둘기 등 다양한 조류<ul><li>모든 일령 닭 감수성, <span class="bl" tabindex="0"><strong>성계에서 병원성↑</strong></span></li>
+<li>전 세계 발생, <span class="bl" tabindex="0"><strong>겨울철 다발</strong></span></li></ul></li>
+<li>잠복기: 다른 세균 비해 상대적으로 짧음<ul><li>5주령 닭 실험접종: 2일 후 호흡기 감염 → 4일 후 증상</li>
+<li>22주령 칠면조 실험접종: 24hr 후 침울, 기침, 사료섭취 감소</li></ul></li>
+<li>전파: 비말(aerosol), 오염 물에 의한 직간접 <span class="bl" tabindex="0"><strong>수평전파</strong></span> / <span class="bl" tabindex="0"><strong>수직전파 X</strong></span><ul><li>난소, 수란관, 부화란, 부화 중 폐사 계태아에서 균 분리 → 수직감염 가능성 추정(?)</li>
+<li>종계 실험접종: 종란 ORT균 미분리</li></ul>
+</li></ul>
+<p class="src">출처: p.3–7</p>
+<h3>임상증상과 병변</h3>
+<ul><li>증상 다양: 무증상~폐사<ul><li>피해정도 요인: 비위생적 환경, 환기불량, 밀집사육, 깔짚불량, 암모니아 가스 농도</li>
+<li>NDV, IBV, aMPV, E. coli, Mycoplasma 등 혼합감염 → 임상증상↑, 폐사율↑</li></ul></li>
+<li>육계: 주로 <span class="bl" tabindex="0"><strong>3~6주령</strong></span> 다발 / 침울, 사료섭취량 감소, 증체량 감소, 콧물, 재채기<ul><li>안면부종 시 폐사율 <span class="bl" tabindex="0"><strong>2~10%</strong></span></li>
+<li><span class="bl" tabindex="0"><strong>뇌내감염</strong></span> 시 급격한 폐사, 폐사율 <span class="bl" tabindex="0"><strong>20%</strong></span></li></ul></li>
+<li>육용종계: 산란피크 또는 산란기간 중 발현<ul><li>사료섭취량 감소, 가벼운 호흡기 증상, 산란 저하, 난각질 저하, 계란 크기 감소, 폐사 증가</li>
+<li>수정율, 부화율 영향 X</li></ul></li>
+<li>산란계: 산란 저하, 기형란 증가, 폐사율↑</li>
+<li>노령 가금류(닭, 칠면조 등): 뇌내감염에 따른 <span class="bl" tabindex="0"><strong>신경증상</strong></span></li>
+<li>육안병변<ul><li>육용계: 기낭염, 폐렴, 늑막염, 두개골 피하부종<ul><li><span class="bl" tabindex="0"><strong>복부기낭에 거품 섞인 흰색 혹은 황색 삼출물</strong></span></li>
+<li>두개골: 골염, 골수염, 뇌염 동반 피하부종</li></ul></li>
+<li>칠면조: 기낭염, 간포막염, 심낭염, 폐렴, 복막염, 두개골 피하부종</li></ul></li>
+<li>조직병변: 주로 기낭, 폐, 흉막<ul><li>폐: 울혈, 방기관지 장액성 삼출물, 일부 괴사, 균락형성, 모세혈관 확장</li>
+<li>기낭, 흉막: 섬유소 침착, 위호산구 침윤, 섬유화로 두꺼워짐</li></ul>
+</li></ul>
+<p class="src">출처: p.3, p.8–9</p>
+<h3>진단과 감별</h3>
+<ul><li>시료: 기관, 폐, 기낭, 안와하동, 비강, 난소, 수란관</li>
+<li>배양: 다른 일반세균 비해 <span class="bl" tabindex="0"><strong>증식 느림</strong></span> → 분리 실패 가능성↑</li>
+<li>PCR, IFA, IHC로 균체 확인</li>
+<li>혈청검사: 보조적 진단 수단(계군 감염여부 모니터링, 혈청형 동정)<ul><li>SPA: 주로 IgM 검출 → 감염 <span class="bl" tabindex="0"><strong>2주 이내</strong></span> 검사 시 정확도 높음 / 혈청형 특이 항체만 검출하는 한계</li>
+<li>ELISA<ul><li>Boiled extract antigen: 혈청형 특이 항체 검출</li>
+<li>SDS 추출 균체 <span class="bl" tabindex="0"><strong>OMP 항원</strong></span>: 혈청형 무관 교차반응 → 대부분 ORT균 항체 검출</li>
+<li>시판 ELISA 키트 이용 가능</li></ul></li></ul></li>
+<li>감별: 임상증상·병변만으로 다른 호흡기질병과 감별 매우 어려움 → 반드시 원인체 분리·동정 및 혈청검사<ul><li>대장균증, 가금콜레라, 전염성코라이자</li></ul>
+</li></ul>
+<p class="src">출처: p.10</p>
+<h3>예방과 치료</h3>
+<ul><li>차단방역: 전염력↑ / 농장 내 유입 시 철저한 소독, all-in all-out</li>
+<li>백신: 방어력은 주로 항체 관련 체액성 면역능<ul><li>불활화백신: 피하/근육접종, 혈청형 특이 면역, 이종 혈청형 교차방어 X</li>
+<li>생균백신: 음수접종, 부분적 교차방어 가능 → <span class="bl" tabindex="0"><strong>LK 접종방식 권장</strong></span></li>
+<li>종계 불활화백신 접종 시: 모체이행항체로 <span class="bl" tabindex="0"><strong>3~4주령</strong></span>까지 야외감염 방어 가능</li>
+<li>국내: 발생 피해 실태 불명, <span class="bl" tabindex="0"><strong>현재까지 허가된 시판백신 없음</strong></span></li></ul></li>
+<li>치료: 균주별 다양한 항생제 내성 → 항생제 치료 매우 어려움<ul><li>ampicillin, tetracycline, enrofloxacin, gentamycin 주로 사용</li>
+<li>반드시 항생제감수성검사 실시</li></ul>
+</li></ul>
+<p class="src">출처: p.11</p>
+<h3>확인 필요</h3>
+<ul><li>p.5 속명이 "Ornithobacteria속(genus)"으로 표기됨</li>
+<li>p.6 "다좌위효소전기영동(multilocus enzyme electrophoresis; PFGE)"로 표기됨</li>
+<li>p.6 CELA 기준이 "중병원성 21~60%, 고병원성 60% 이상"으로 60%가 겹침</li>
+<li>p.7 숙주 목록에 칠면조가 두 번 적힘</li>
+<li>p.3 "흉막염", p.9 육안병변은 "늑막염", 조직병변은 "흉막"으로 표기</li>
+<li>p.3 "증체율 감소", p.8 "증체량 감소" / p.3 뇌내감염 폐사율 "약 20%", p.8 "20%"</li>
+<li>p.9 폐 조직병변에 "위호중구"와 "위호산구"가 함께 쓰임</li>
+<li>p.7 "수직감염 가능성 추정(?)", p.11 "다수 야외농가 백신 미사용(?)"은 물음표가 붙은 표기 그대로</li></ul>
+</section>
+<section id="s10"><h2><span>25장 Aspergillosis (아스퍼질러스증)</span></h2>
+<ul><li>원본: 261110-25장 아스퍼질러스증.pdf · 11쪽 · <code>AVIAN-FIN-2026-CH25</code></li></ul>
+<h3>원인체와 역학</h3>
+<ul><li>정의: 약 600종 이상의 <em>Aspergillus</em> spp. 감염, 국소 또는 전신 감염<ul><li>국소감염(주로): <span class="bl" tabindex="0"><strong>air sac(기낭), lung(폐)에 노란색 결절</strong></span></li>
+<li>전신감염(간혹): 눈, 귀, 피부, 관절, 내부장기 → 피부염, 난황염, 안염, 뇌염</li>
+<li>부화 직후 발생 → <span class="bl" tabindex="0"><strong>brooder pneumonia(부화기 폐렴)</strong></span></li>
+<li>다른 이름: mycotic pneumonia(곰팡이성 폐렴), pneumomycosis(폐진균증), bronchomycosis(기관지진균증)</li></ul></li>
+<li>원인체: 주로 <span class="bl" tabindex="0"><strong><em>A. fumigatus</em></strong></span> (가금류, 특히 닭·칠면조)<ul><li>드물게 <em>A. terreus, A. glaucus, A. nidulans, A. niger, A. amstelodami, A. nigrescens,</em> <span class="bl" tabindex="0"><strong><em>A. flavus</em></strong></span></li></ul></li>
+<li>배양: SDA(Sabouraud dextrose agar), 25~37℃(세균보다 낮은 온도, 보통 실온)<ul><li>집락: 7일 이내 3~4 cm, 초기 흰색 → 후기 청녹색</li>
+<li>균사(hyphae)에 <span class="bl" tabindex="0"><strong>격막/마디(septum)</strong></span> → 진균 동정에 유용</li></ul></li>
+<li>염색: 구조 파악 → Methylene blue, Lactophenol cotton blue / 조직 내 확인 → <span class="bl" tabindex="0"><strong>PAS, GMS</strong></span></li>
+<li>저항성: 일반 소독제에 저항성 → 농장은 주로 페놀계통 사용</li>
+<li>독소: <em>A. flavus</em> → aflatoxin → aflatoxicosis<ul><li><span class="bl" tabindex="0"><strong>B1</strong></span>: 가장 강력한 독성, 특히 <span class="bl" tabindex="0"><strong>오리 감수성↑</strong></span></li>
+<li>만성 진행 → 간 포함 여러 장기 종양</li></ul></li>
+<li>숙주: 모든 일령의 가금류, 애완조류, 야생조류, 포유류, 사람(특히 AIDS 등 면역억제환자)<ul><li>감수성: 야생조류↓, 가금류↑ (닭·칠면조 어린 일령의 폐에 다발)</li>
+<li>급성: 어린 병아리 <span class="bl" tabindex="0"><strong>집단발병</strong></span>, 이병률(~50%)·폐사율 매우 높음</li>
+<li>만성: 성계 <span class="bl" tabindex="0"><strong>개체발병</strong></span>, 이병률·폐사율 낮음<ul><li>방목하는 성숙 칠면조 → 집단폐사 가능</li></ul></li>
+<li>포유류의 <em>A. fumigatus</em> 질병: 소 진균성유산, 말 장내진균증</li></ul></li>
+<li>전파: <span class="bl" tabindex="0"><strong>감염개체에 의한 수평전파 X</strong></span> → 다량의 aspergillus에 환경적으로 노출될 때 발생<ul><li>인수공통전염병 X (슬라이드 표기)</li>
+<li>스트레스, 열악한 사양관리, IBD 등 면역억제 → 더 쉽게 발생</li></ul></li>
+<li>역사: 1863년 능에(Siberian bustad)에서 <em>A. fumigatus</em> 처음 분리, Aspergillosis 병명 부여<ul><li>국내: 주로 부화장 오염에 의한 어린 병아리 발생 → 부화장 설비 현대화로 급감</li>
+<li>깔짚용 목재부스러기(버섯 재배 목재) 소독 부적절 시 발생</li></ul>
+</li></ul>
+<p class="src">출처: p.3–6</p>
+<h3>임상증상과 병변</h3>
+<ul><li>호흡기: 호흡곤란 → 폐렴 형태, 목을 위로 길게 빼고 입을 벌린 노력성 호흡</li>
+<li>호흡기 외: 졸림, 식욕부진, 여윔, 갈증, 설사<ul><li>식도점막 감염 → 연하곤란</li>
+<li>뇌 등 신경계 감염 → <span class="bl" tabindex="0"><strong>torticollis(사경)·평형감각 이상</strong></span></li>
+<li>성계: 거의 폐사 없이 산란율↓</li></ul></li>
+<li>발현기전: <em>A. fumigatus</em> 분생자(conidia) 직경 <span class="bl" tabindex="0"><strong>3 μm</strong></span><ul><li>폐: 흡입 → 기도 내 축적 → 기관지 따라 이동 → 폐 평활근 세포 부착 → 분생자 증식, 염증</li>
+<li>기낭: 1hr 내 부착 → 기낭막 안쪽 이동</li>
+<li>이염색백혈구로 염증 시작, 단백분해효소로 조직괴사 → 폐 연화</li>
+<li>일반적으로 호흡기계 국한, 간혹 혈행성 전신 진행</li></ul></li>
+<li>육안병변<ul><li><em>A. fumigatus</em>: 기낭·폐에 <span class="bl" tabindex="0"><strong>노란색 결절성 육아종(1~5 mm)</strong></span><ul><li>좁쌀모양 노란색 반점(기낭) + 젤라틴모양 폐 부종 → 기낭 비후·불투명 → 노란색 결절(최소 감염 후 <span class="bl" tabindex="0"><strong>72hr</strong></span>)</li>
+<li>폐: 결절, 본래의 선홍색 탈색</li>
+<li>간혹 신장·간·비장 결절</li></ul></li>
+<li><em>A. flavus</em>: <span class="bl" tabindex="0"><strong>기관점막 노란색 건락성 플러그</strong></span></li>
+<li>삼출물: 건락성, 젤라틴성, 화농성 등 감염부위별 다양</li>
+<li>뇌: <span class="bl" tabindex="0"><strong>결절 형성 X</strong></span>, 염증성 괴사 → 소뇌·대뇌 중심부 흰색, 주변부 노란색 괴사소</li></ul></li>
+<li>조직병변<ul><li>기낭염·폐렴: 결절성 육아종 — 내부 괴사조직 + 염증성 삼출물, 주위 거대식세포·림프구 침윤<ul><li>괴사조직 내 균사 → PAS or GMS, 두껍지 않은 부위 → H&amp;E</li></ul></li>
+<li>뇌: 육아종 미형성, 중앙부 괴사, 거대식세포 침윤</li>
+<li>기관점막: 육아종으로 기관폐쇄 가능, 점막괴사</li></ul>
+</li></ul>
+<p class="src">출처: p.3, p.7–9</p>
+<h3>진단과 감별</h3>
+<ul><li>분리·동정: 기낭·폐의 건락성 결절 채취 → SDA, 주로 <span class="bl" tabindex="0"><strong>27℃, 37℃</strong></span> 2가지로 배양 → 균체 현미경검사</li>
+<li>혈청검사: 비특이반응 많아 <span class="bl" tabindex="0"><strong>의미 X</strong></span></li>
+<li>조직검사: <span class="bl" tabindex="0"><strong>가장 현실적이고 정확한 진단법</strong></span><ul><li>균사: 대나무 마디 or 곁가지 형성</li>
+<li>PAS/GMS → 분생자, 균사 쉽게 관찰</li></ul></li>
+<li>감별 (확진은 반드시 원인체 분리·동정)</li></ul>
+<div class="tw"><table><thead><tr><th>상황</th><th>감별 대상</th></tr></thead><tbody>
+<tr><td>노력성 호흡</td><td>IB, ILT — 병변이 주로 기관 → 이상 호흡기음 들림 / Aspergillosis는 병변이 주로 폐 → 이상 호흡기음 없이 호흡곤란만</td></tr>
+<tr><td>기관점막 건락성 플러그</td><td>ILT, IB, 습성계두 (조직학적 감별)</td></tr>
+<tr><td>어린 일령 갑작스런 폐사·호흡곤란</td><td>난계대질병 SP, FAdV</td></tr>
+<tr><td>어린 병아리 기낭·폐 결절</td><td>대장균, 살모넬라의 유사 결절</td></tr>
+</tbody></table></div>
+<p class="src">출처: p.7–8, p.10</p>
+<h3>예방과 치료</h3>
+<ul><li>치료: <span class="bl" tabindex="0"><strong>효과적 치료법 X</strong></span> → 계군 치료는 비용 면에서 비효율적, 치료보다 예방</li>
+<li>부화장: 온·습도가 병원체·곰팡이 증식에 좋은 조건<ul><li>발증 병아리는 특별한 치료법 X → <span class="bl" tabindex="0"><strong>도태</strong></span>가 최선, 환경오염 최소화</li></ul></li>
+<li>농장<ul><li>배수시설: 빗물 등이 고이지 않게</li>
+<li>사료빈·사료통·급수기와 그 주변: 매일 세척, 주기적 소독</li>
+<li>깔짚: 버섯재배목재는 철저히 소독 후 일정 기간 지나 반입, 깔짚·사료의 곰팡이 냄새 등 품질 확인</li>
+<li>면역억제질병 예방: IBD, CIA, MD, RE</li></ul>
+</li></ul>
+<p class="src">출처: p.11</p>
+<h3>확인 필요</h3>
+<ul><li>p.3 원인체 목록은 "A. galucus", p.5는 "A. glaucus"로 표기가 다름</li>
+<li>p.6·p.8 "A. fumigutus", p.8 "A. falvus", p.7 "Asperogillosis", p.4 "Siberian bustad"로 적혀 있음(화면 표기)</li>
+<li>p.8 기관점막 병변: 한글은 "플러그", 영문은 "yellow caseous plaques"</li>
+<li>p.8 삼출물 "화농성(mucosal)" 표기</li>
+<li>p.10과 p.11 모두 제목 번호가 "7."(목차에서는 예방 및 치료가 08)</li></ul>
+</section>
+<section id="s11"><h2><span>26장 Candidiasis (칸디다증)</span></h2>
+<ul><li>원본: 261110-26장 칸디다증.pdf · 9쪽 · <code>AVIAN-FIN-2026-CH26</code></li></ul>
+<h3>원인체와 역학</h3>
+<ul><li>정의: 균사체를 형성하는 *Candida*속 효모 감염에 의한 곰팡이성 질병<ul><li>주로 구강, 식도, <span class="bl" tabindex="0"><strong>crop(소낭)</strong></span>, 선위 등 <span class="bl" tabindex="0"><strong>상부소화기관에 괴사와 위막 형성</strong></span></li></ul></li>
+<li>원인체: 주로 <span class="bl" tabindex="0"><strong><em>Candida albicans</em></strong></span>, 간혹 <em>C. parapsilosis</em> (2종만 발병)<ul><li>건강한 육계 소낭에서도 분리 → 약 95% 내외가 <em>C. albicans</em></li></ul></li>
+<li>배양: 37℃ 24~48hr, SDA, PDA(potato dextrose agar)<ul><li>집락: 백색조 크림모양, 3.5~5.5 μm 난원형 <span class="bl" tabindex="0"><strong>발아(budding) 중 효모</strong></span></li>
+<li>송아지 혈청(calf serum) 첨가 배양 → <span class="bl" tabindex="0"><strong>germ tube 형성</strong></span></li></ul></li>
+<li>발병양식: 병원체 감염에 의한 발생은 미미 → <span class="bl" tabindex="0"><strong>숙주 방어능력 저하 또는 정상미생물총 변화로 과증식</strong></span><ul><li>발생요인: 부적절한 위생관리, 과밀사육, 영양소 결핍, 면역능력 저하, 장기간 항생제 치료(<span class="bl" tabindex="0"><strong>균교대증</strong></span>)</li></ul></li>
+<li>숙주: 닭, 오리, 칠면조, 거위, 비둘기, 호로조(guinea fowl), 꿩, 메추리 등 조류, 포유류(사람 포함)</li>
+<li>발생: 전 세계, <span class="bl" tabindex="0"><strong>산발적</strong></span><ul><li>6주령 칠면조 → 40% 폐사 보고</li>
+<li>60일령 닭 → 20% 폐사 보고</li></ul></li>
+<li>역사: 1939년 전후 moniliasis(모닐리아증, <em>Monilia albicans</em>)로 명명 → 이후 candidiasis로 변경</li></ul>
+<p class="src">출처: p.3–6</p>
+<h3>임상증상과 병변</h3>
+<ul><li>임상증상(닭): 특이 증상 뚜렷하지 않음<ul><li>활력 없음, 증체율 저하, 깃털 거칠어짐 → 2차감염 시 심해짐</li>
+<li>호흡기·소화기 증상 등 이상 증상 X</li>
+<li>어린 닭이 성계보다 심함 → 일령 증가하면서 쉽게 회복</li></ul></li>
+<li>육안병변<ul><li>주로 <span class="bl" tabindex="0"><strong>소낭</strong></span>: 점막 비후, 괴사, <span class="bl" tabindex="0"><strong>흰색 위막</strong></span> → 위막은 점막과 쉽게 박리, 종종 구강·식도에도 발생</li>
+<li>심하면 선위: 점막 위막 형성·박리, 종대, 반들반들한 장막면, 출혈, 괴사성 삼출물</li>
+<li>피부·벼슬: 18개월령 산란계 피부형 칸디다증 → 약 70% 깃털 빠짐, 피부염 사례 보고</li></ul></li>
+<li>조직병변: <span class="bl" tabindex="0"><strong>균사형(mycelial form) + 효모형(yeast form)</strong></span> 함께 관찰<ul><li>효모: 난원형, 직경 3~6 μm</li>
+<li>균사: 3~5 μm, hyphae와 pseudohyphae 혼재<ul><li>hyphae: 같은 방향으로 뻗음, 마디(septa)</li>
+<li>pseudohyphae: 길쭉한 효모 유사모양이 사슬로 연결</li></ul></li>
+<li>PAS 염색 → 조직 내 Candida 형태 관찰</li></ul>
+</li></ul>
+<p class="src">출처: p.3, p.7</p>
+<h3>진단</h3>
+<ul><li>부검: 식도, 소낭 등의 흰색 위막</li>
+<li>배양: <span class="bl" tabindex="0"><strong>50μg 클로람페니콜 첨가 SDA</strong></span>, 37℃<ul><li>병변부 1차 배양에서 효모균이 <span class="bl" tabindex="0"><strong>고농도로 증식될 경우에 한해</strong></span> 칸디다증으로 진단</li>
+<li>정상 조직에서도 <em>C. albicans</em> 분리 가능 → 주의</li></ul></li>
+<li>병변부 검경: pseudohyphae, 발아 중인 효모</li>
+<li>신선한 배양액: 3.5×5.5 μm 발아 중인 난원형 효모</li>
+<li>오래된 배양액: hyphae, 간혹 세포벽 비후된 구형의 <span class="bl" tabindex="0"><strong>chlamydospore</strong></span><ul><li>Cornmeal-Tween 80 agar 등에서 더 잘 관찰</li></ul>
+</li></ul>
+<p class="src">출처: p.8</p>
+<h3>예방과 치료</h3>
+<ul><li>예방: 발생요인(위생관리, 과밀사육, 영양소 결핍, 면역능력 저하, 지속적인 항생제 치료) 제거</li>
+<li>치료: <span class="bl" tabindex="0"><strong>nystatin, laurylsulfate</strong></span> 등 항곰팡이 약제 → 어느 정도 효과<ul><li>발증개체: 사료소비 감소, <span class="bl" tabindex="0"><strong>음수량 증가</strong></span> → 사료첨가보다 <span class="bl" tabindex="0"><strong>음수첨가</strong></span>가 더 효과적</li>
+<li>닭: nystatin 62.6~250 mg/L + laurylsulfate 7.8~25mg/L, 5일간</li>
+<li>황산동(CuSO4) 음수투여도 유용</li></ul>
+</li></ul>
+<p class="src">출처: p.9</p>
+<h3>확인 필요</h3>
+<ul><li>p.5는 "캔디다증", 다른 쪽은 "칸디다증"으로 표기</li>
+<li>p.5 "C. brumptti", p.9 "cooper sulfate" 표기(화면 그대로)</li>
+<li>p.8 클로람페니콜 "50μg"의 기준 부피 단위는 슬라이드에 없음</li></ul>
+</section>
+<section id="s12"><h2><span>오리질병 — 개관 (오리 산업·품종·전파경로)</span></h2>
+<ul><li>원본: 251124-오리질병 및 기생충질병.pdf · 106쪽 · <code>AVIAN-FIN-2025-DUCK</code></li></ul>
+<h3>국내 가금질병 전파경로와 HPAI</h3>
+<ul><li>Wild water fowl(야생 물새): 국내 가금질병의 <span class="bl" tabindex="0"><strong>주요 유입원</strong></span> / Domestic duck(오리): <span class="bl" tabindex="0"><strong>주요 전파원</strong></span><ul><li>물새 → 오리 화살표에만 있는 항목: DEV, DucV, AstV, R.A</li>
+<li>오리 ↔ 닭 화살표에만 있는 항목: Coccidium</li></ul></li>
+<li>국내 H5 HPAI 유행 10차('03/04 ~ '22/23)<ul><li>H5N1: 1~4차(clade 2.5 → 2.2 → 2.3.2 → 2.3.2.1), 9·10차(2.3.4.4B)</li>
+<li>H5N8: 5차 '14-16(2.3.4.4A, 농장 393), 8차 '20/21(2.3.4.4B, 농장 109)</li>
+<li>6차 '16/17: H5N6/H5N8(2.3.4.4C/2.3.4.4B), 농장 <span class="bl" tabindex="0"><strong>419</strong></span>(최다)</li>
+<li>7차 '17/18: H5N6(2.3.4.4B), 농장 22</li></ul>
+</li></ul>
+<p class="src">출처: p.2–4</p>
+<h3>오리 산업과 품종</h3>
+<ul><li>세계 오리 생산: Asia <span class="bl" tabindex="0"><strong>89%</strong></span>, Europe 7%, Africa 2%, North America 1%, South America 1% / Korea: 아시아 12위(Asian 0.8%, World 0.7%)</li>
+<li>국내(2023): 오리 사육 6,538,393수·370가구, 도압실적 53백만수, 오리 총생산액 1,714.0(10억원, 축산 대비 7.1%)</li>
+<li>생산 주기: 오리 부화 <span class="bl" tabindex="0"><strong>28일</strong></span>·육용오리 사육 약 <span class="bl" tabindex="0"><strong>45일</strong></span> / 닭 부화 21일·육계 사육 약 30일 (종오리·종계 사육 6개월 이상)</li>
+<li>계열화: 도압수수의 약 95% / 도계수수의 약 90%</li>
+<li>품종<ul><li>난용종: Indian Runner(150~200개/연), Khaki Campbell(200~300개/연)</li>
+<li>육용종: Rouen(프랑스, 가장 오래된 품종), Aylesbury(영국), Muscovy(남미, 사향압이 조상, 1대 잡종은 번식능력 없음)</li>
+<li>난육겸용종: Pekin(중국, 대군사육에 적합, 150~160개/연), Orpington(영국, 교잡종)</li></ul>
+</li></ul>
+<p class="src">출처: p.5–10</p>
+</section>
+<section id="s13"><h2><span>오리질병 — Duck viral hepatitis (오리 바이러스성 간염)</span></h2>
+<ul><li>원본: 251124-오리질병 및 기생충질병.pdf · 106쪽 · <code>AVIAN-FIN-2025-DUCK</code></li></ul>
+<h3>원인체와 역학</h3>
+<ul><li><span class="bl" tabindex="0"><strong>제2종 법정전염병</strong></span>, DH</li>
+<li>원인체: Picornaviridae, Avihepatovirus, ssRNA, <span class="bl" tabindex="0"><strong>외피막 X</strong></span>, 직경 약 20~40 nm, <span class="bl" tabindex="0"><strong>환경저항성 강함</strong></span><ul><li>DHV-1(DHAV): type 1(genotype A, 국내외), type 2(genotype B, 대만에서만), type 3(genotype C, 국내외)</li>
+<li>DHV-2(DAstV-1), DHV-3(DAstV-2): Astroviridae</li>
+<li>VP1: 항원성결정인자, 중화항체 유도 / 3D: 보존성 높아 진단 표적부위</li>
+<li>국내: 1형보다 <span class="bl" tabindex="0"><strong>3형</strong></span> 우세(2009 자료 1형 1건 2%, 3형 46건 98%)</li></ul></li>
+<li>저항성: ether·chloroform, pH3, trypsin, 2% lysol, 0.037% formaldehyde 등에 저항<ul><li>부화기 최소 10주 이상, 습한 분변 37일 이상 / 37℃ 21일, 4℃ 2년 이상, -20℃ 9년 이상</li>
+<li>불활화: <span class="bl" tabindex="0"><strong>5% 페놀</strong></span>, 1% 포르말린 2시간(15~20℃), 2% 가성소다 2시간 이내, 2% 차아염소산 칼슘 3시간 이내, 56℃ 30분</li></ul></li>
+<li>증식: 계태아·오리태아, CEL·DEL·DEK 세포 / 요막강 접종 → 전신출혈, 전신수종, 간병변, 폐사<ul><li>계태아 20회 이상 계대 → 어린 오리에서 병원성 상실</li></ul></li>
+<li>숙주: 자연감염 <span class="bl" tabindex="0"><strong>3주령 이하 어린 오리</strong></span> / 성숙한 오리는 증상 없이 경과<ul><li>실험감염: 어린 닭, 거위, 칠면조, 꿩, 메추라기 등 → 어린 닭·Muscovy 폐사 X, 어린 꿩·거위 높은 폐사율</li></ul></li>
+<li>전파: 수평전파(호흡기·구강, 오염된 분변) / <span class="bl" tabindex="0"><strong>난계대전파 X</strong></span> / 야생조류·갈색쥐의 기계적 전파 가능<ul><li>체내 35일 이상 생존, 회복 오리는 분변으로 8주 이상 배출</li></ul></li>
+<li>잠복기: 24시간 이내 증상 → <span class="bl" tabindex="0"><strong>3~4일 내</strong></span> 거의 모든 폐사(급성형)</li></ul>
+<p class="src">출처: p.12–18</p>
+<h3>임상증상과 병변</h3>
+<ul><li>무리에서 떨어져 웅크림, 눈을 약간 감음 → 경련, 발을 차는 신경증상 → <span class="bl" tabindex="0"><strong>후궁반장</strong></span>으로 폐사(증상 후 수 시간 내)</li>
+<li>이병률 100%, 폐사율은 일령별<ul><li>1주령 미만: <span class="bl" tabindex="0"><strong>95% 이상</strong></span> / 1~3주령: 50% 이하 / 4~5주령: 경미</li></ul></li>
+<li>육안병변: <span class="bl" tabindex="0"><strong>간 종대, 점상·반상 출혈</strong></span>, 창백한 표면색 / 비장 종대·반상 출혈 / 신장 종대·혈관 울혈</li>
+<li>조직병변: 간세포 괴사, 출혈, 담관상피세포 증식, 염증세포 침윤<ul><li>1형: 급성, <span class="bl" tabindex="0"><strong>간세포 괴사</strong></span> / 3형: 비교적 만성, <span class="bl" tabindex="0"><strong>담관상피세포 증식</strong></span> 광범위</li></ul></li>
+<li>면역: 중화항체 IgM·IgG, 백신 접종 후 4일째부터 형성·45일간 높게 유지 / 모체이행항체는 난황으로 전달(IgG)</li></ul>
+<p class="src">출처: p.12, p.19–23</p>
+<h3>진단과 감별</h3>
+<ul><li>분리: 1~7일령 새끼오리 피하·근육 접종 / 간 유제액 → 8~10일령 계태아 또는 10~14일령 오리태아 요막강<ul><li>폐사: 계태아 3~5일, 오리태아 1~3일 → 요막액 RT-PCR / DEL 세포, FA</li></ul></li>
+<li>혈청검사: VN → 진단보다는 백신 항체 역가 측정 등 역학조사용</li>
+<li>감별<ul><li>Salmonellosis, Aflatoxicosis: 급성 폐사 양상 유사</li>
+<li>Aflatoxicosis: 담관 비대, 경련, 후궁반장 유사 → DH는 간의 점상·반상 출혈로 감별</li>
+<li>상승작용: <em>Chlamydia psittaci</em>, 인플루엔자 바이러스</li></ul>
+</li></ul>
+<p class="src">출처: p.24–25</p>
+<h3>예방과 치료</h3>
+<ul><li>생후~4~5주령 엄격한 분리 사육(현실적으로 어려움)</li>
+<li>종오리 면역 → 후대 어린 오리 항체 / 어린 오리 생백신 → 능동면역 / 고역가 혈청·난황 주입 → 수동면역</li>
+<li>국내: 계태아 순화 1형 백신으로 피해 감소 → 3형 출현으로 예방 어려움<ul><li>시판 1형 단일생백신: -196℃ 액체질소, IM(1일령), 3형 교차방어능 낮음</li>
+<li>신규 1&amp;3형 혼합생백신: 동결건조, 4℃ 냉장 36개월, 1형·3형 동시 방어(90% ≤), 2018년 품목허가</li></ul>
+</li></ul>
+<p class="src">출처: p.26–28</p>
+<h3>확인 필요</h3>
+<ul><li>원인체 속명 표기: p.12 "Aviheptovirus", p.13 "avihepatovirus"</li>
+<li>자연감염 숙주: p.12는 어린 오리(거위는 실험감염), p.17은 "어린 오리와 거위(3주령이하)"</li>
+<li>1주령 폐사율 표현: p.12·p.17 "1주령 이하 95%", p.20 "1주령 미만 95% 이상"</li></ul>
+</section>
+<section id="s14"><h2><span>오리질병 — Riemerella anatipestifer infection (오리 리메렐라 감염증)</span></h2>
+<ul><li>원본: 251124-오리질병 및 기생충질병.pdf · 106쪽 · <code>AVIAN-FIN-2025-DUCK</code></li></ul>
+<h3>원인체와 역학</h3>
+<ul><li>오리·거위·칠면조 등 가금류와 야생조류의 세균성 전염병, <span class="bl" tabindex="0"><strong>패혈증</strong></span>이 특징 / 과거 이름 "집오리패혈증"</li>
+<li>원인체: <em>Riemerella anatipestifer</em> (Flavobacteriaceae) — 그람음성 간균, <span class="bl" tabindex="0"><strong>아포 X</strong></span>, 비운동성, 양단염색성, 협막(India ink)<ul><li>배양: blood agar, chocolate agar, Trypticase soy agar / 5% CO2, 37℃ 48~72시간 / 4℃·55℃ 증식 X</li>
+<li><span class="bl" tabindex="0"><strong>MacConkey agar 증식 X</strong></span>, 대부분 용혈 X</li>
+<li>Oxidase·catalase 등 생산, H2S·Indol 생산 X</li>
+<li>집락: 혈액한천 24~48시간, 1~2 mm, 투명·볼록·옅은 회색 → 시간 지나면 점조성</li></ul></li>
+<li>혈청형: <span class="bl" tabindex="0"><strong>21종</strong></span>(AGP로 구분), 혈청형별 병원성 차이 → CELA(계태아치사시험법)로 병원성 확인<ul><li>세계 고병원성: 1·2·5·7형 / 국내 주 유행: <span class="bl" tabindex="0"><strong>1형, 7형</strong></span></li></ul></li>
+<li>감수성 항생제: penicillin, lincomycin, ampicillin, enrofloxacin, ceftiofur 등 / <span class="bl" tabindex="0"><strong>저항성: kanamycin, polymyxin B, gentamicin</strong></span></li>
+<li>역사: 1932년 미국 New York주 첫 보고 / 국내 1993년 전남 강진 육용오리 농장</li>
+<li>숙주: 오리·거위 등 물새류, 꿩, 칠면조 감수성↑ / 닭·토끼·쥐는 실험감염에도 증상 X<ul><li>1~8주령 오리, 특히 <span class="bl" tabindex="0"><strong>5주령 미만</strong></span> 감수성 매우 높음 → 증상 후 1~2일 내 폐사</li></ul></li>
+<li>전파: 호흡기(기침, 재채기), <span class="bl" tabindex="0"><strong>발바닥 창상감염</strong></span>(깔짚·분변) / 무증상 오리 인후두 점막에서도 분리 / 칠면조는 절족동물 매개 가능</li>
+<li>잠복기: 자연감염 2~5일, 실험감염 8시간~2일</li></ul>
+<p class="src">출처: p.30, p.32–38, p.43–44</p>
+<h3>임상증상과 병변</h3>
+<ul><li>침울, 보행이상·파행 → 옆으로 쓰러짐 → 폐사</li>
+<li><span class="bl" tabindex="0"><strong>신경증상</strong></span>(머리 흔듦, 뒤로 뻗침, 다리 차기), <span class="bl" tabindex="0"><strong>호흡곤란</strong></span>, 화농성·점액성 눈물·콧물, <span class="bl" tabindex="0"><strong>녹색설사</strong></span></li>
+<li>폐사율 5~75%(보통 30% 전후), 이병률 &gt; 폐사율</li>
+<li>육안병변: 장막에 <span class="bl" tabindex="0"><strong>섬유소성 삼출물</strong></span> — 심외막·간·기낭에 포막<ul><li>섬유소성 뇌막염, 비장 종대·marbling, 복수, 소장 출혈</li>
+<li>종오리: 건락성 수란관염 / 만성: 관절염, 괴사성 피부염, 피하 노란색 삼출물</li></ul></li>
+<li>조직병변: 심근육괴사·심낭염, 간 공포화·간문맥 주위 염증, 섬유소성 뇌수막염, F낭·비장 림프구 소실·괴사</li>
+<li>면역: 회복 오리는 재감염 저항 / 종오리 유래 수동면역 2~3주</li></ul>
+<p class="src">출처: p.31, p.39–42</p>
+<h3>진단과 감별</h3>
+<ul><li>분리: 급성기에 뇌, 심장 혈액, 폐, 간, 기낭, 골수, 삼출성 병소 → 혈액한천 또는 Trypticase soy agar</li>
+<li>동정: 생화학적 성상, 그람염색, PCR / 혈청형 동정: <span class="bl" tabindex="0"><strong>AGP</strong></span>(가장 널리), 슬라이드응집검사</li>
+<li>혈청검사(ELISA, AGP, IFA): 혈청형이 다양해 유용하지 않음</li>
+<li>감별</li></ul>
+<div class="tw"><table><thead><tr><th>감별 대상</th><th>감별점</th></tr></thead><tbody>
+<tr><td>Colibacillosis</td><td>신경증상 X, 간·심장 포막 병변은 매우 유사 → MacConkey agar 증식 여부</td></tr>
+<tr><td>Salmonellosis</td><td>간 괴사반점, MacConkey agar 증식</td></tr>
+<tr><td>Streptococcosis</td><td>그람양성구균</td></tr>
+<tr><td>Fowl cholera</td><td>감별 대상으로만 열거</td></tr>
+<tr><td>칠면조 Chlamydiosis</td><td>체중감소, 콧물, 호흡곤란, 녹색설사 유사 → 병원체 분리 동정</td></tr>
+</tbody></table></div>
+<p class="src">출처: p.43–46</p>
+<h3>예방과 치료</h3>
+<ul><li>혈청형 다양 + 이종 혈청형간 <span class="bl" tabindex="0"><strong>교차방어율 낮음</strong></span> → 예방 어려움 / 국내 유행주 불활화백신</li>
+<li>미국·캐나다: 1·2·5형 혼합 생균백신·불활화백신, 생균백신은 1일령에 분무 또는 음수</li>
+<li>종오리 접종 → 모체이행항체로 생후 2~3주령까지 예방</li>
+<li>환기(온도·습도), 깔짚 관리, 위생적 음수·사료</li>
+<li>항생제: penicillin, lincomycin, ampicillin / aminoglycoside(gentamicin, kanamycin) 저항성</li>
+<li>국내 신규백신: 1형·2형 생균백신(음수 접종), 2019</li></ul>
+<p class="src">출처: p.47–51</p>
+<h3>확인 필요</h3>
+<ul><li>p.46 칠면조 Chlamydiosis의 병원체를 "리케치아(Rickettsia)"로 표기</li>
+<li>감수성 일령 표현: p.30·p.39 "5주령 이하", p.37 "5주령 미만"</li>
+<li>p.30 "간주의염증", p.31 "간포막염", p.40 포막 형성으로 표기가 다름</li></ul>
+</section>
+<section id="s15"><h2><span>오리질병 — Duck virus enteritis (오리 바이러스성 장염)</span></h2>
+<ul><li>원본: 251124-오리질병 및 기생충질병.pdf · 106쪽 · <code>AVIAN-FIN-2025-DUCK</code></li></ul>
+<h3>원인체와 역학</h3>
+<ul><li>물새류에 다발하는 herpesvirus성 급성·만성 전염병, <span class="bl" tabindex="0"><strong>duck plague(오리페스트)</strong></span>, <span class="bl" tabindex="0"><strong>제2종 법정전염병</strong></span></li>
+<li>원인체: Duck enteritis virus(DEV) — Herpesviridae, Alphaherpesvirinae, <span class="bl" tabindex="0"><strong>Anatid herpesvirus 1</strong></span><ul><li>dsDNA, <span class="bl" tabindex="0"><strong>외피막 O</strong></span>, 약 150~300 nm, 혈구비응집성·혈구비흡착성</li>
+<li>병원성이 다른 야외주가 있으나 <span class="bl" tabindex="0"><strong>혈청학적으로 동일</strong></span></li>
+<li>39.5~41.5℃ 배양, 식도·소화기관 점막에서 주로 증식(F낭, 흉선, 비장, 간에서도), 상피세포·대식세포 → 범장기친화성</li>
+<li>ether·chloroform 감수성 / 가열, 건조, 극도의 pH에 불활화</li></ul></li>
+<li>숙주: 기러기목 48종 — 오리, 거위, 백조 / <span class="bl" tabindex="0"><strong>7일령부터 모든 연령</strong></span> / 다른 조류종·포유동물·사람 감염 보고 X</li>
+<li>발생: 1923년 네덜란드 집오리에서 처음 보고 / 8·9월 한여름 제외 연중 발생, 3~6월 발병률 약 86%</li>
+<li>전파: 감염조류 접촉, 오염된 물(섭식·음수·수영)·분변 / 흡혈곤충 가능성 / 수직감염은 실험감염 종오리의 종란·오리병아리에서 증명</li>
+<li>잠복기: 3~7일 → 증상 후 1~5일 내 폐사, <span class="bl" tabindex="0"><strong>성숙한 오리에서 더 심각</strong></span></li>
+<li>피해: 폐사율 평균 60~80%, 산란율 저하 25~40%, 면역억제</li></ul>
+<p class="src">출처: p.53–58, p.66</p>
+<h3>임상증상과 병변</h3>
+<ul><li>원기소실, 식욕부진, 극도의 갈증, 유연, 운동실조, 후궁반장</li>
+<li><span class="bl" tabindex="0"><strong>빛에 과민</strong></span> → 어두운 곳을 찾음, 우모역립, 눈 반쯤 감음, 콧물</li>
+<li>날개 늘어뜨림, 수양성·<span class="bl" tabindex="0"><strong>출혈성 설사</strong></span>, 기립불능 / 강제로 움직이면 머리·목·몸통 진전</li>
+<li>산란저하 / 만성: 발육불량, 등쪽 피부 발적·탈모, 복수 → 펭귄 자세</li>
+<li>폐사한 성숙 수컷: <span class="bl" tabindex="0"><strong>페니스 노출</strong></span></li>
+<li>육안병변: 혈관 장애(DIC), 제반 장기 출혈·괴사, 소화관점막 발진, 림프조직 병변<ul><li>간 출혈, 혀 밑 발진(궤양), 식도·총배설강 점막의 <span class="bl" tabindex="0"><strong>띠 모양 괴사</strong></span>, 체강 내 혈액 저류, 비장 위축, 심장 지방직 점상출혈, 흉선 출혈·위축, F낭 출혈</li>
+<li>만성: 소장 내 황백색 위막 → 원주상 플라그</li></ul></li>
+<li>조직병변: 초기 병변은 혈관벽(작은 혈관, 정맥, 모세혈관) / intestinal annular band 림프조직 출혈, 총배설강 림프구 고갈, 실질장기 출혈·국소 괴사</li></ul>
+<p class="src">출처: p.53, p.59–63</p>
+<h3>진단과 감별</h3>
+<ul><li>분리: 간, 비장, F낭, 신장 유제액 등 → 1일령 감수성 오리, 9~14일령 오리배아 CAM / DEF·DEL·DEK 세포 / 계태아는 감수성 낮음</li>
+<li>동정: PCR, LAT, VN / 혈청검사: VN, ELISA, PHA</li>
+<li>감별: Riemerella 감염증, DH, 가금 콜레라, 괴사성장염, 콕시듐증 (야생조류: 계두, AI)</li></ul>
+<div class="tw"><table><thead><tr><th>감별 대상</th><th>감별점</th></tr></thead><tbody>
+<tr><td>AI</td><td>설사, 고열, 웅크림, 산란율 저하 유사 → DVE는 <span class="bl" tabindex="0"><strong>호흡기 증상·청색증 X</strong></span></td></tr>
+<tr><td>Riemerella 감염증</td><td>후궁반장, 우모역립, 녹색설사, 비즙 유사 → DVE는 간 출혈·백색반점, 총배설강 괴사 / Riemerella는 간·심장 포막</td></tr>
+</tbody></table></div>
+<p class="src">출처: p.64–65</p>
+<h3>예방과 치료</h3>
+<ul><li>발병 후 치료는 의미 X → 예방</li>
+<li>외국: CEF세포 순화생백신, 발생 확인 후 투여도 효과</li>
+<li>주로 <span class="bl" tabindex="0"><strong>종오리</strong></span>에 접종, 2주령 이상 피하·근육, 매년 재접종 → 접종 오리는 바이러스 배설 X</li>
+<li>야생오리·유래 불분명 오리와 동거 금지, 산란기인 봄철 방역 주의</li></ul>
+<p class="src">출처: p.66</p>
+<h3>확인 필요</h3>
+<ul><li>폐사율: p.53 "평균 60~80%", p.60 "1~3주령에서 50% 이하가 많으나 때로는 100%"</li>
+<li>p.53 감염경로는 "직접전파"만 적혀 있고 p.58에 간접접촉·수직감염이 추가로 나옴</li>
+<li>p.54 미국 지명 "Kake Andes", p.53 "혀밑 괴양"(화면 표기)</li></ul>
+</section>
+<section id="s16"><h2><span>기생충질병 — Avian coccidiosis (닭 콕시듐증)</span></h2>
+<ul><li>원본: 251124-오리질병 및 기생충질병.pdf · 106쪽 · <code>AVIAN-FIN-2025-DUCK</code></li></ul>
+<h3>원인체와 생활사</h3>
+<ul><li>원인체: <em>Eimeria</em> 속 원충(Apicomplexa), 9종 — 그중 7종 발생빈도 높음<ul><li>심한 병변: <em>E. tenella, E. brunetti, E. necatrix</em> / 중등도: <em>E. maxima, E. acervulina</em> / 경도: <em>E. mitis, E. praecox</em></li></ul></li>
+<li><span class="bl" tabindex="0"><strong>소장과 대장의 상피세포 내</strong></span> 침입·증식 → 장염, 영양섭취장애, 탈수, 설사, 혈변</li>
+<li>Sporulated oocyst(포자형성 오오시스트): sporocyst 4개 × sporozoite 2개 = sporozoite <span class="bl" tabindex="0"><strong>8개</strong></span></li>
+<li>생활사: 무성생식(schizogony=merogony) → 유성생식(gametogony) → 포자생식(sporogony, 체외)<ul><li>섭취 → sporozoite 방출 → schizont → merozoite → 재감염 반복 → macro/microgametocyte → zygote → oocyst → 분변 배설 → 포자형성</li>
+<li>포자형성 오오시스트 1개 → 약 10만 개로 증식</li></ul></li>
+<li>저항성: 오오시스트 벽 2중, 외막은 <span class="bl" tabindex="0"><strong>소독제에 강한 저항성</strong></span><ul><li>포자 미형성 오오시스트: 자연 상태 약 1개월 / 포자형성 오오시스트: 5℃ 최대 2년</li>
+<li>55℃ 이상 또는 냉동 → 빠르게 사멸, 100℃ 1분 이내, 75℃ 3분 이내</li></ul></li>
+<li><span class="bl" tabindex="0"><strong>숙주 특이성 매우 강함(닭에서만)</strong></span>, 면역원성 강함, <span class="bl" tabindex="0"><strong>종 특이성</strong></span> → 다른 종에는 감수성</li>
+<li>포자형성 유도: 2~4% 중크롬산칼륨(K2Cr2O7), 25~28℃, 약 72시간 → 5℃ 보관</li></ul>
+<p class="src">출처: p.68–76, p.81–82</p>
+<h3>종별 특징</h3>
+<div class="tw"><table><thead><tr><th>종</th><th>기생부위</th><th>조직 침투성</th><th>병변·분변</th><th>병원성</th></tr></thead><tbody>
+<tr><td><em>E. tenella</em></td><td><span class="bl" tabindex="0"><strong>맹장</strong></span></td><td>점막하층</td><td>출혈, 선혈변</td><td>강함</td></tr>
+<tr><td><em>E. necatrix</em></td><td>소장중하부</td><td>점막하층</td><td>출혈, 점액혈변</td><td>강함</td></tr>
+<tr><td><em>E. brunetti</em></td><td>소장하부, 직장</td><td>점막하층</td><td>점상출혈, 점액혈변</td><td>강함</td></tr>
+<tr><td><em>E. maxima</em></td><td>소장 중부</td><td>고유층</td><td>백색반점, 점액설사</td><td>중간</td></tr>
+<tr><td><em>E. acervulina</em></td><td>십이지장, 소장상부</td><td>상피세포</td><td>백색반점·점상출혈, 점액수양성 설사</td><td>중간</td></tr>
+<tr><td><em>E. mitis</em></td><td>소장하부</td><td>고유층</td><td>점액설사</td><td>약함</td></tr>
+<tr><td><em>E. praecox</em></td><td>소장상부</td><td>상피세포</td><td>백색반점, 점액설사</td><td>약함</td></tr>
+</tbody></table></div>
+<ul><li><em>E. mivati, E. hagani</em>: 병원성 약함, 국내유행 X</li>
+<li>오오시스트 크기: <em>E. maxima</em> 30.5 × 20.7 ㎛(표에서 가장 큼) / *E. mitis*만 구형</li>
+<li>급성: 주로 <em>E. tenella, E. necatrix</em> — 혈액 섞인 심한 설사(감염 후 48시간 이내), 빈혈, 폐사</li>
+<li>만성: 병원성 약한 종 — 1~2일 수양성 설사 → 연변, 육아변(오렌지빛 변), 성장지연, 산란저하</li></ul>
+<p class="src">출처: p.77–80</p>
+<h3>역학·임상증상·병변</h3>
+<ul><li>국내 감염률 78.7%(2008년 조사), <span class="bl" tabindex="0"><strong>여러 종 동시 감염</strong></span>(농가 평균 3.4종류), <em>E. acervulina</em> 검출 빈도 최고</li>
+<li>숙주: 닭에 국한, 어린 병아리 피해 큼 / 성계는 상시감염으로 면역, 동일 종 재감염에 저항성</li>
+<li>전파: 오오시스트 <span class="bl" tabindex="0"><strong>구강 섭취</strong></span> / 먼지, 옷·장화·차량·도구 / 야생 조류, 개, 고양이, 쥐, 곤충</li>
+<li>잠복기 약 5일, 감염 후 6~10일에 다량의 오오시스트 배출</li>
+<li>임상증상: 영양섭취장애, 탈수, 점액성 설사, 장염, 혈변, 이차질병 감수성↑ / 머리·목 움츠리고 졺, 꺼칠한 우모, 빈혈<ul><li>육계(브로일러) 피해 큼 / 산란계: 폐사 거의 없고 산란 저하</li></ul></li>
+<li>병변: 주로 장관에 국한 — 충혈, 출혈, 괴사, 장점막 탈락, 장관 비후, 호중구 침윤<ul><li><em>E. tenella</em> 맹장출혈 / <em>E. necatrix</em> 소장중부출혈 / <em>E. acervulina</em> 백색반점</li></ul></li>
+<li>면역: <span class="bl" tabindex="0"><strong>세포성 면역</strong></span>이 중요(T lymphocyte, 대식세포, 자연살해세포), 체액성 면역은 부분적</li></ul>
+<p class="src">출처: p.83–86</p>
+<h3>진단과 감별</h3>
+<ul><li>분변 → 2~4% 중크롬산칼륨, 25℃ 배양(포자형성)</li>
+<li>포화식염수(33% NaCl) <span class="bl" tabindex="0"><strong>부유법</strong></span> → 오오시스트 현미경 관찰 / DNA 추출 → 종특이 PCR</li>
+<li>순수분리법: 분변 단계 희석 → 오오시스트 하나를 닭에 감염</li>
+<li>혈청학적 검사: 표준화 X → 판단 어려움</li>
+<li>감별: Necrotic enteritis(괴사성 장염)</li></ul>
+<div class="tw"><table><thead><tr><th>구분</th><th>콕시듐증</th><th>괴사성장염</th></tr></thead><tbody>
+<tr><td>원인체</td><td><em>Eimeria</em> 원충</td><td><em>Clostridium perfringens</em></td></tr>
+<tr><td>장관내 존재</td><td>항상 존재하지 않음</td><td>장내 정상세균</td></tr>
+<tr><td>발병요인</td><td>충란섭취시</td><td>장관점막 손상시</td></tr>
+<tr><td>분변</td><td>혈변, 점액, 수양성설사</td><td>검붉고 수양성 설사</td></tr>
+<tr><td>병변부위</td><td>소장, 대장</td><td>소장</td></tr>
+<tr><td>간병변</td><td>없음</td><td>간 색깔 변화</td></tr>
+</tbody></table></div>
+<p class="src">출처: p.87–88</p>
+<h3>예방과 치료</h3>
+<ul><li>소독 및 위생적인 농장 경영</li>
+<li>항콕시듐제: 설파제(sulfaquinoxaline, sulfadimethoxine), 합성콕시듐제(amprolium, clopidol 등), ionophores(lasalocid, monensin, salinomycin 등)</li>
+<li>백신: <span class="bl" tabindex="0"><strong>생독(약독화) 백신</strong></span> 유용, 사독(불활화)백신은 효과 미비 / 병아리 구강 또는 18일령 종란 접종<ul><li><em>E. acervulina, E. maxima, E. tenella</em> 혼합이 추세 / *E. maxima*는 strain이 다양해 2종류를 넣기도 함</li></ul>
+</li></ul>
+<p class="src">출처: p.70, p.81, p.89</p>
+<h3>확인 필요</h3>
+<ul><li><em>E. maxima</em> 기생부위: p.78 "소장 중부", p.79 "소장" / 조직 침투성 p.77 "고유판", p.78 "고유층"</li>
+<li>p.78 병발양상 줄("강급성"/"만성")은 글자가 작아 판독 불확실</li>
+<li>p.80 "E. acervuline", p.81 "Eimera", p.89 "dicrazuril"과 "diclazuril"이 함께 나옴(화면 표기)</li></ul>
+</section>
+<section id="s17"><h2><span>기생충질병 — Histomoniasis (히스토모나스증, 흑두병)</span></h2>
+<ul><li>원본: 251124-오리질병 및 기생충질병.pdf · 106쪽 · <code>AVIAN-FIN-2025-DUCK</code></li></ul>
+<h3>원인체와 역학</h3>
+<ul><li>순계류(닭, 칠면조)의 <span class="bl" tabindex="0"><strong>맹장과 간</strong></span>에 기생 → infectious hepatoenteritis(전염성 장간염) / 벼슬·육수 퇴색, 청색증 → black head disease(흑두병)</li>
+<li>원인체: <em>Histomonas meleagridis</em>, 무성생식(이분법)<ul><li>내강형(lumen form): 감염초기 맹장강, 6~11 um, <span class="bl" tabindex="0"><strong>편모 1개</strong></span></li>
+<li>조직형(tissue form): 편모 X — 침입기(8~17 um, 위족·아메바운동), 성장기(12~21 um), 내구기(오래된 병소, 호산성)</li>
+<li>소독제, 건조상태에서 쉽게 사멸</li></ul></li>
+<li>숙주: 칠면조와 닭 / 닭은 유병률·사망률이 칠면조보다 낮음 / 인수공통전염병 아님</li>
+<li><span class="bl" tabindex="0"><strong>칠면조: 급성형 / 닭: 만성형</strong></span></li>
+<li>이동: 맹장벽 침투 → 혈류 → 간</li>
+<li>중간숙주: <span class="bl" tabindex="0"><strong>닭 맹장충(<em>Heterakis gallinarum</em>)</strong></span> / 지렁이: accessory 숙주(맹장충 유충이 지렁이에서 발달)<ul><li>감염경로: 원충 섭식 / 감염된 맹장충알 섭식 / 감염된 맹장충알을 섭식한 지렁이 섭식</li>
+<li>파리, 메뚜기, 쥐며느리, 귀뚜라미 등 곤충에 의한 전파</li></ul>
+</li></ul>
+<p class="src">출처: p.91–94</p>
+<h3>임상증상과 병변</h3>
+<ul><li>칠면조: <span class="bl" tabindex="0"><strong>폐사율 80~100%</strong></span>, 노란색 변, 웅크림, 머리부분 청색증, 감염 후 6~12일 경과하며 체중소실</li>
+<li>닭: 칠면조보다 덜함, 혈변 배설 → 콕시듐증과 감별 필요, 말기에 유황색 변</li>
+<li>병변: 주로 맹장, 간 (비장, 담낭, 췌장, 신장에서도)<ul><li>초기: 맹장 종대, 맹장벽 비후, 궤양, 치즈양 삼출물</li>
+<li>전형: 간의 불규칙 원형(직경 <span class="bl" tabindex="0"><strong>1~2 cm</strong></span>) <span class="bl" tabindex="0"><strong>괴사반</strong></span></li></ul>
+</li></ul>
+<p class="src">출처: p.91, p.95</p>
+<h3>진단과 예방·치료</h3>
+<ul><li>진단: 간과 맹장의 육안 병변 / 조직검사 원충검출, PAS 염색 / small-subunit RNA PCR</li>
+<li>감별: Salmonellosis, Coccidiosis, Aspergillosis (맹장·간 병변)</li>
+<li>항원충제: nithiazide, tridazole, furazolidone, ronidazole, aminonitrothiazole</li>
+<li><span class="bl" tabindex="0"><strong>맹장충과 지렁이 구충</strong></span>이 예방 효과 큼 / 닭을 사용했던 계사에 칠면조 사육 X</li>
+<li>유용한 백신 아직 없음</li></ul>
+<p class="src">출처: p.96</p>
+<h3>확인 필요</h3>
+<ul><li>p.92·p.94 "H. meleagridias"와 "meleagridis" 표기 혼용</li>
+<li>p.93 곤충에 의한 전파를 "직접전파"로 표기</li>
+<li>p.91 역사: "1985년 칠면조에서 처음 발견됨"(화면 표기 그대로)</li></ul>
+</section>
+<section id="s18"><h2><span>기생충질병 — Leucocytozoonosis (류코사이토준병)</span></h2>
+<ul><li>원본: 251124-오리질병 및 기생충질병.pdf · 106쪽 · <code>AVIAN-FIN-2025-DUCK</code></li></ul>
+<h3>원인체와 생활사</h3>
+<ul><li>원충성 전염병, 야생조류와 오리·닭·칠면조 등 가금</li>
+<li>말초혈액에 merozoite 기생 → parasitemia, 적혈구 감소 → <span class="bl" tabindex="0"><strong>심한 빈혈, 각혈</strong></span>, 갑작스런 폐사</li>
+<li>원인체: <em>Leucocytozoon</em>, 두 가지 숙주 필요<ul><li>무성생식(schizogony)·유성생식(gametogony): 조류의 조직·혈구세포 / 포자기(sporogony): 중간숙주인 <span class="bl" tabindex="0"><strong>흡혈곤충</strong></span>(침샘에 존재, 흡혈 시 감염)</li></ul></li>
+<li>중간숙주: 흑파리(blackflies, <em>Simulium</em>), 등에모기(midges, <em>Culicoides</em>)</li></ul>
+<div class="tw"><table><thead><tr><th>종</th><th>숙주</th><th>매개체·분포</th><th>특징</th></tr></thead><tbody>
+<tr><td><em>L. caulleryi</em></td><td><span class="bl" tabindex="0"><strong>닭</strong></span></td><td>등에모기 / 동남아시아, 일본(여름철), 미국, 우리나라</td><td>유성생식체 둥근 형태, 적혈구·림프구에서 발견, 말초혈액에 감염 후 14일째</td></tr>
+<tr><td><em>L. simondi</em></td><td><span class="bl" tabindex="0"><strong>오리, 거위</strong></span></td><td>흑파리(포자형성 3~4일) / 미국, 캐나다, 유럽, 베트남</td><td>hepatic schizont 45 um, merozoite는 적혈구·아적혈구에서 생식세포로 발달</td></tr>
+<tr><td><em>L. smithi</em></td><td><span class="bl" tabindex="0"><strong>칠면조</strong></span></td><td>흑파리 / 북미, 유럽</td><td>유성생식체 20~22 um로 길어짐, 림프구에서만 발견</td></tr>
+</tbody></table></div>
+<ul><li><em>L. simondi</em> 생활사: sporozoite → 간에서 무성생식 → merozoite → 대식세포·내피세포(거대시존트) / 적혈구·백혈구(gametocyte) → 흡혈곤충 장에서 수정, ookinete → oocyst → sporozoite가 침샘으로</li></ul>
+<p class="src">출처: p.98–103</p>
+<h3>임상증상과 병변</h3>
+<ul><li><em>L. caulleryi</em>(닭): 벼슬 창백(빈혈), 활기 소실, 복강·폐·간·신장 출혈 / 산란계 <span class="bl" tabindex="0"><strong>산란 정지·연란</strong></span>, 폐사계는 <span class="bl" tabindex="0"><strong>각혈</strong></span>하며 폐사</li>
+<li><em>L. simondi</em>(오리): 급성 / 새끼 오리 활기·식욕 소실, 폐 모세혈관 폐쇄 → 호흡부전 / 어미는 만성</li>
+<li><em>L. smithi</em>(칠면조): 어린 칠면조에서 빠른 경과·빈혈, 헐떡이다 혼수상태로 폐사</li>
+<li>병변: 닭 전신장기 점상출혈, 폐·신장 현저한 출혈 / 조직: 소혈관·모세혈관 전색·압박 → 울혈, 수종, 파열성 출혈</li></ul>
+<p class="src">출처: p.98, p.104</p>
+<h3>진단과 예방·치료</h3>
+<ul><li>말초혈액, 폐·비장·골수·간 도말 → <span class="bl" tabindex="0"><strong>Giemsa 염색</strong></span> → 유성생식체 관찰</li>
+<li>혈청검사: 한천겔침강반응 / 간접 형광항체법, ELISA, Latex 응집 반응</li>
+<li>예방: 중간숙주인 <span class="bl" tabindex="0"><strong>흡혈곤충 방제</strong></span><ul><li><em>L. caulleryi</em> 재조합 R7 백신(oil-adjuvanted rR7): 실험실·농장 감염 실험에서 효과</li></ul></li>
+<li>치료: 항생제 치료는 제한적<ul><li>Pyrimethamine(1 ppm), sulfadimethoxine(10 ppm): 예방적 효과 / 산란·출하 시 투여는 공중보건상 주의</li></ul>
+</li></ul>
+<p class="src">출처: p.105</p>
+<h3>확인 필요</h3>
+<ul><li>속명 표기: 표지·p.99 "Leucocytozoon", 종명에서는 "Leukocytozoon" / p.99 "Heamospororina목 Apicomplex문"</li>
+<li>p.100 <em>L. simondi</em> 생활사 설명에서 매개체를 "쇠파리"로 표기(p.102는 흑파리), "Gamegocyte" 표기</li>
+<li>p.101 <em>L. caulleryi</em> 무성생식 장기 목록에 폐·비장·흉선이 두 번 나옴</li>
+<li>p.105 "혈청학적 중간숙주인 흡혈곤충" 문구</li></ul>
+</section>
+<section id="s19"><h2><span>관련 자료</span></h2>
+<ul><li>조류질병학 목차 · 본과 3-2 기말</li>
+<li>중간 강의 통합정리 — 1–15장 바이러스성 질병.</li></ul>
+</section>
+
+<footer>강의 자료를 바탕으로 정리한 공부용 자료 · 미확인 항목은 「확인 필요」 절 참고</footer>
+</main>
+</div>
+<button class="rvb" id="rvb" type="button"></button>
+<script>
+(function(){
+  var all=document.querySelectorAll('.bl'),btn=document.getElementById('rvb');
+  function sync(){var on=document.querySelectorAll('.bl.on').length;
+    btn.textContent=(on===all.length?'전체 가리기':'전체 보기')+' ('+on+'/'+all.length+')';}
+  document.addEventListener('click',function(e){var b=e.target.closest('.bl');if(b){b.classList.toggle('on');sync();}});
+  document.addEventListener('keydown',function(e){var b=e.target.closest&&e.target.closest('.bl');
+    if(b&&(e.key==='Enter'||e.key===' ')){e.preventDefault();b.classList.toggle('on');sync();}});
+  btn.addEventListener('click',function(){var show=document.querySelectorAll('.bl.on').length!==all.length;
+    all.forEach(function(b){b.classList.toggle('on',show);});sync();});
+  sync();
+})();
+</script>
+</body>
+</html>

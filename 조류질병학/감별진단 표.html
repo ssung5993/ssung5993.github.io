@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>조류질병학 - 감별진단 표 (전 범위)</title>
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --ink:#1c2330; --sub:#5b6677; --line:#e3e7ee;
+  --accent:#1f6feb; --accent-soft:#eaf2ff; --key-bg:#fff8e1; --key-line:#f2c94c;
+  --case-bg:#f3f8f5; --case-line:#3fa37a; --th:#f1f4f9; --mark:#ffe58a; --strong:#b3261e;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#12151b; --card:#1b2029; --ink:#e6e9ef; --sub:#9aa6b8; --line:#2c3441;
+    --accent:#6ea8ff; --accent-soft:#1d2a40; --key-bg:#2b2616; --key-line:#c9a227;
+    --case-bg:#17241f; --case-line:#3fa37a; --th:#232a36; --mark:#6b5a12; --strong:#ff8a80;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  font-size:16px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;max-width:1120px;margin:0 auto;padding:24px 16px 80px}
+nav{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 12px}
+nav .nt{font-weight:700;font-size:14px;color:var(--sub);padding:2px 6px 8px}
+
+nav a{display:flex;gap:8px;padding:6px 8px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;line-height:1.4}
+nav a:hover{background:var(--accent-soft)}
+nav a .n{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums;min-width:1.6em}
+header h1{font-size:26px;line-height:1.35;margin:4px 0 12px}
+.meta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 18px;color:var(--sub);font-size:14.5px}
+.meta ul{margin:0;padding-left:18px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 22px 18px;margin-top:22px;scroll-margin-top:12px}
+h2{display:flex;align-items:baseline;gap:10px;font-size:21px;line-height:1.4;margin:16px 0 10px;padding-bottom:10px;border-bottom:2px solid var(--line)}
+h2 .n{flex:none;background:var(--accent);color:#fff;border-radius:8px;padding:1px 9px;font-size:15px;font-variant-numeric:tabular-nums}
+h3{font-size:16.5px;margin:22px 0 6px;padding-left:10px;border-left:4px solid var(--accent)}
+ul{margin:6px 0;padding-left:22px}
+li{margin:3px 0}
+li>ul{margin:2px 0}
+
+
+strong{color:var(--strong);font-weight:700}
+mark{background:var(--mark);color:inherit;padding:0 3px;border-radius:3px}
+code{background:var(--th);padding:1px 5px;border-radius:5px;font-size:.92em}
+.key{background:var(--key-bg);border-left:5px solid var(--key-line);border-radius:10px;padding:10px 14px;margin:12px 0 4px;font-size:15.5px}
+.key strong{color:inherit}
+.key .tag{display:inline-block;font-weight:800;margin-right:6px}
+.case{background:var(--case-bg);border:1px solid var(--line);border-left:5px solid var(--case-line);border-radius:10px;padding:2px 16px 10px;margin:18px 0 6px}
+.case h3{border-left:0;padding-left:0;margin-top:12px}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:var(--th);font-weight:700;white-space:nowrap}
+table.lab{width:auto;min-width:320px}
+table.lab td:nth-child(n+2){font-variant-numeric:tabular-nums;white-space:nowrap}
+table.lab td:first-child{font-weight:600}
+.part{margin-top:40px;scroll-margin-top:12px}.part:first-child{margin-top:8px}
+.part h1.pt{font-size:23px;line-height:1.35;margin:0 0 10px;padding:4px 0 4px 14px;border-left:7px solid var(--accent)}
+nav a.pl{display:block;font-weight:700;color:var(--accent);margin-top:10px;padding-top:10px;border-top:1px solid var(--line);border-radius:0}
+nav .nl>a.pl:first-child{margin-top:0;padding-top:6px;border-top:0}
+img.ph{display:block;max-width:100%;height:auto;border-radius:8px;margin:8px 0}
+td img.ph{margin:6px 0}
+td:first-child strong{color:inherit}
+tr.ah td{background:var(--th);font-weight:700}
+td>details{min-width:260px}
+details>summary{cursor:pointer;color:var(--accent);font-weight:700}
+.rvb{position:fixed;right:16px;bottom:16px;z-index:9;border:0;border-radius:999px;padding:11px 18px;background:var(--accent);color:#fff;font:inherit;font-size:14.5px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.src{color:var(--sub);font-size:13px;margin:16px 0 0;padding-top:10px;border-top:1px dashed var(--line)}
+footer{color:var(--sub);font-size:13px;margin-top:26px;text-align:center}
+@media (max-width:860px){
+  .wrap{grid-template-columns:1fr;gap:14px;padding:14px 12px 60px}
+  nav{position:sticky;top:0;z-index:5;max-height:none;border-radius:0 0 12px 12px;padding:8px 10px;margin:0 -12px}
+  nav .nt{display:none}
+  nav .nl{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  nav a{flex:none;border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px;white-space:nowrap}
+  section{scroll-margin-top:56px}
+  section{padding:4px 14px 14px}
+  header h1{font-size:22px}
+  h2{font-size:19px}
+}
+
+@media print{
+  body{background:#fff;font-size:11.5pt}
+  nav,.rvb{display:none}
+  .wrap{display:block;max-width:none;padding:0}
+  section{border:0;padding:0;margin-top:18pt}
+  .case,.key,table,tr{break-inside:avoid}
+  h2,h3{break-after:avoid}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="nt">목차</div>
+<div class="nl">
+<a href="#s1"><span class="n">&middot;</span><span>1. 호흡기 증상</span></a>
+<a href="#s2"><span class="n">&middot;</span><span>2. 급성 패혈증·급격한 폐사</span></a>
+<a href="#s3"><span class="n">&middot;</span><span>3. 장관 병변·설사</span></a>
+<a href="#s4"><span class="n">&middot;</span><span>4. 관절염·파행</span></a>
+<a href="#s5"><span class="n">&middot;</span><span>5. 종양·면역억제 (MD vs LL vs RE)</span></a>
+<a href="#s6"><span class="n">&middot;</span><span>6. 육아종성 결절병변</span></a>
+<a href="#s7"><span class="n">&middot;</span><span>7. 신경증상</span></a>
+<a href="#s8"><span class="n">&middot;</span><span>8. 산란 저하·난질 이상</span></a>
+<a href="#s9"><span class="n">&middot;</span><span>9. F낭·신장 병변</span></a>
+<a href="#s10"><span class="n">&middot;</span><span>10. 피부 병변</span></a>
+<a href="#s11"><span class="n">&middot;</span><span>11. 안면부종·상부호흡기 만성염증 (전염성 코라이자 기준)</span></a>
+<a href="#s12"><span class="n">&middot;</span><span>12. 오리 질병</span></a>
+<a href="#s13"><span class="n">&middot;</span><span>13. 심낭수종 (FAdV 기준)</span></a>
+<a href="#s14"><span class="n">&middot;</span><span>확인 필요</span></a>
+<a href="#s15"><span class="n">&middot;</span><span>관련 노트</span></a>
+
+</div></nav>
+<main>
+<header><h1>조류질병학 - 감별진단 표 (전 범위)</h1>
+<div class="meta">
+<ul>
+<li>범위: 총론·1–26장과 오리질병·기생충질병. 근거는 위 Vault 노트의 '감별' 항목뿐이며, 강의 자료에 감별 대상으로 적힌 조합만 묶었다.</li>
+<li>묶는 기준은 <strong>강의가 실제로 감별하라고 적은 조합</strong>이다. 증상이 비슷해 보여도 강의에 감별 언급이 없으면 넣지 않았다.</li>
+<li>각 표의 '감별점'은 강의에 적힌 구분 근거다. 강의에 구분 근거 없이 대상 이름만 나열된 경우 '열거만'으로 표시했다.</li>
+</ul>
+
+</div></header>
+<section id="s1"><h2><span>1. 호흡기 증상</span></h2>
+<h3>1-1. 상부호흡기 — 기관 병변·개구호흡</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>ILT</td><td>피 섞인 <strong>점액성 혈담</strong>, 후두·기관 삼출물과 출혈 / 조직: 합포체(syncytia)와 <strong>핵내 봉입체</strong></td></tr>
+<tr><td>ND</td><td>선위·소장 출혈 및 신경증상 동반 / ILT보다 전파력 빠르고 폐사율 50~80%</td></tr>
+<tr><td>AI</td><td>ILT보다 전파력 빠르고 폐사율 50~80%, 신경증상 동반</td></tr>
+<tr><td>FAdV 감염증</td><td>감별 대상으로 열거만</td></tr>
+<tr><td>습성 계두(점막형)</td><td>구강·식도·기관 점막의 황색 병변과 위막 / 조직: <strong>세포질 내</strong> Bollinger body</td></tr>
+</tbody></table></div>
+<ul><li>근거: ILT · 「4장 ILT」 p.16</li>
+<li>봉입체 위치 대비(ILT 핵내 vs FP 세포질)는 「6장 계두」 p.14</li></ul>
+<h3>1-2. 노력성 호흡·이상 호흡기음</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>Aspergillosis</td><td>병변이 주로 <strong>폐</strong> → <strong>이상 호흡기음 없이</strong> 호흡곤란만</td></tr>
+<tr><td>IB</td><td>병변이 주로 기관 → 이상 호흡기음 들림</td></tr>
+<tr><td>ILT</td><td>병변이 주로 기관 → 이상 호흡기음 들림</td></tr>
+</tbody></table></div>
+<ul><li>근거: 25장 아스퍼질러스증 · 「25장」 p.10</li></ul>
+<h3>1-3. 기관점막 건락성 플러그</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>Aspergillosis (<em>A. flavus</em>)</td><td>기관점막 노란색 건락성 플러그 → <strong>조직학적 감별</strong></td></tr>
+<tr><td>ILT</td><td>조직학적 감별</td></tr>
+<tr><td>IB</td><td>조직학적 감별</td></tr>
+<tr><td>습성 계두</td><td>조직학적 감별</td></tr>
+</tbody></table></div>
+<ul><li>근거: 「25장 아스퍼질러스증」 p.10</li></ul>
+<h3>1-4. 만성 호흡기질환 (MG·MS 기준)</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>MG 감염증</td><td>닭 CRD / 칠면조 감염성 부비강염 · 대부분 4주령 이후</td></tr>
+<tr><td>MS 감염증</td><td>1970년 이후 활막염보다 호흡기질환이 빈번</td></tr>
+<tr><td>NDV · IBV · E. coli</td><td>MG 감별 대상으로 열거</td></tr>
+<tr><td>LPAI · aMPV · ILT · Coryza · Fowl cholera · ORT</td><td>MG·MS 공통 감별 대상으로 열거</td></tr>
+</tbody></table></div>
+<ul><li>근거: 20장 · 「20장」 p.15–16 · p.26–27</li></ul>
+<h3>1-5. aMPV 감별</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>aMPV</td><td>강의 강조: <strong>닭에서는 MG와, 칠면조에서는 coryza와</strong> 임상증상이 유사</td></tr>
+<tr><td>ND · IB · LPAI · <em>M. gallisepticum</em> · coryza</td><td>감별 대상으로 열거</td></tr>
+</tbody></table></div>
+<ul><li>근거: 「2장 aMPV」 p.16</li></ul>
+<h3>1-6. ORT 감염증</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>ORT 감염증</td><td>임상증상·병변만으로 감별 <strong>매우 어려움</strong> → 반드시 원인체 분리·동정 및 혈청검사</td></tr>
+<tr><td>대장균증 · 가금콜레라 · 전염성코라이자</td><td>감별 대상으로 열거</td></tr>
+</tbody></table></div>
+<ul><li>근거: 「24장 ORT감염증」 p.10</li></ul>
+<h3>1-7. IB 기준 — 호흡기 증상만으로 감별 곤란</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>IB</td><td>4주령 이하 감염 시 수란관 손상 → <strong>false layer</strong> / 신장형은 신장염과 요산 침착</td></tr>
+<tr><td>ND</td><td><strong>선위·소장 출혈 및 신경증상</strong></td></tr>
+<tr><td>급성 ILT</td><td><strong>개구호흡·기관 출혈 및 위막</strong></td></tr>
+<tr><td>EDS</td><td>산란 저하와 난질 이상</td></tr>
+</tbody></table></div>
+<ul><li>근거: 3장 IB · 「3장 IB」 p.19 · p.22</li></ul>
+<h3>1-8. LPAI 기준</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>LPAI</td><td>기침·콧물·호흡기음, 산란율 저하, 우모역립·침울·설사 / <strong>폐사율 5% 이하</strong></td></tr>
+<tr><td>ND · aMPV · IB · 마이코플라즈마</td><td>감별 대상으로 열거</td></tr>
+<tr><td>기타 호흡기 질병</td><td>감별 대상으로 열거</td></tr>
+</tbody></table></div>
+<ul><li>근거: 중간 범위 요약본 5장 · 「5장 AI」 p.22</li></ul>
+</section>
+<section id="s2"><h2><span>2. 급성 패혈증·급격한 폐사</span></h2>
+<h3>2-1. 전신 충출혈·괴사를 보이는 급성 폐사</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>가금콜레라 (급성형)</td><td>간 도말 <strong>Wright 염색 → 양단염색 간균</strong> / <strong>MacConkey agar 증식 X</strong>, Blood agar 비용혈성</td></tr>
+<tr><td>HPAI</td><td>가금콜레라 급성형의 감별 대상</td></tr>
+<tr><td>Virulent ND</td><td>가금콜레라 급성형의 감별 대상</td></tr>
+<tr><td>열사병 · 중독 · <strong>음수 부족</strong></td><td>HPAI의 감별 대상</td></tr>
+</tbody></table></div>
+<ul><li>근거: 18장 · 「18장」 p.13 · 「5장 AI」 p.22</li></ul>
+<h3>2-2. 양단염색 간균</h3>
+<div class="tw"><table><thead><tr><th>원인균</th><th>감별점</th></tr></thead><tbody>
+<tr><td><em>Pasteurella multocida</em> (가금콜레라)</td><td>전신 패혈증 / MacConkey agar 증식 X</td></tr>
+<tr><td><em>Avibacterium paragallinarum</em> (전염성코라이자)</td><td><strong>상부호흡기에 국한된 병변</strong> / V-인자(NAD) 요구 → 위성현상</td></tr>
+<tr><td><em>Riemerella anatipestifer</em> (오리패혈증)</td><td>그람음성 간균, 협막, MacConkey agar 증식 X</td></tr>
+<tr><td>Av. gallinarum · <em>Gallibacterium anatis</em> biovar haemolytica</td><td>가금콜레라 감별 대상으로 열거만</td></tr>
+</tbody></table></div>
+<ul><li>근거: 「18장 가금콜레라」 p.13 · 「19장 코라이자」 p.6</li></ul>
+<h3>2-3. 대장균증 (전신성)</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>급성 패혈증</td><td>Fowl cholera, Fowl typhoid와 감별</td></tr>
+<tr><td>심낭염·복막염</td><td><em>Chlamydophila</em>, <em>Pasteurella</em>, <em>Streptococcus</em>, <em>Enterococcus</em>와 감별</td></tr>
+<tr><td>기낭염</td><td><em>Mycoplasma</em>, <em>Chlamydophila</em>와 감별</td></tr>
+<tr><td>관절병변</td><td>Reovirus 감염증, <em>Mycoplasma synoviae</em>와 감별</td></tr>
+</tbody></table></div>
+<ul><li>근거: 17장 · 「17장」 p.16–17</li></ul>
+<h3>2-4. 추백리·가금티푸스의 장기별 감별</h3>
+<div class="tw"><table><thead><tr><th>병변 부위</th><th>감별 대상</th></tr></thead><tbody>
+<tr><td>간·비장·내장 병변</td><td>Paratyphoid 살모넬라</td></tr>
+<tr><td>어린 일령 폐</td><td><em>Aspergillus</em></td></tr>
+<tr><td>관절</td><td>MS, <em>S. aureus</em>, <em>P. multocida</em></td></tr>
+<tr><td>심장 흰색결절</td><td>MD 종양</td></tr>
+<tr><td>간 결절</td><td><em>Yersinia pseudotuberculosis</em></td></tr>
+</tbody></table></div>
+<ul><li>근거: 16장 · 「16장」 p.19–22</li>
+<li>파라티푸스 쪽: 2주령 이하 높은 폐사 → <strong>대장균증, 살모넬라감염증</strong> 의심 / 다리질병은 Reovirus 관절염·MS·대장균증·포도상구균증과 감별 (「16장」 p.25–31)</li></ul>
+<h3>2-5. 어린 일령의 갑작스런 폐사·호흡곤란</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>Aspergillosis</td><td>기낭·폐 결절 / 확진은 반드시 원인체 분리·동정</td></tr>
+<tr><td>난계대질병 SP (추백리)</td><td>감별 대상으로 열거</td></tr>
+<tr><td>FAdV</td><td>감별 대상으로 열거</td></tr>
+</tbody></table></div>
+<ul><li>근거: 25장 · 「25장」 p.10</li></ul>
+</section>
+<section id="s3"><h2><span>3. 장관 병변·설사</span></h2>
+<h3>3-1. 장염 4종 비교 (기말 범위 요약본의 표)</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>원인체</th><th>주 병변 부위</th><th>감별 단서</th></tr></thead><tbody>
+<tr><td>Necrotic enteritis</td><td><em>C. perfringens</em> type A &amp; C</td><td><strong>공장·회장</strong></td><td>'Turkish towel' 막, 닭 2~5주령</td></tr>
+<tr><td>Ulcerative enteritis</td><td><em>C. colinum</em></td><td><strong>원위소장·맹장·간</strong></td><td>장 궤양·유착, 메추리 거의 100% 폐사</td></tr>
+<tr><td>Coccidiosis</td><td><em>Eimeria</em></td><td>소장·대장 (<em>E. tenella</em> 맹장)</td><td><strong>간병변 없음</strong>, 오오시스트 부유법</td></tr>
+<tr><td>Histomoniasis</td><td><em>H. meleagridis</em></td><td><strong>맹장·간</strong></td><td>간 1~2 cm 괴사반, 칠면조 폐사 80~100%</td></tr>
+<tr><td>Botulism</td><td><em>C. botulinum</em> 독소</td><td>육안·조직 병변 거의 없음</td><td>Limberneck, C형 독소검출</td></tr>
+</tbody></table></div>
+<ul><li>근거: 기말 범위 요약본</li></ul>
+<h3>3-2. 콕시듐증 vs 괴사성장염 (강의 표 그대로)</h3>
+<div class="tw"><table><thead><tr><th>구분</th><th>콕시듐증</th><th>괴사성장염</th></tr></thead><tbody>
+<tr><td>원인체</td><td><em>Eimeria</em> 원충</td><td><em>Clostridium perfringens</em></td></tr>
+<tr><td>장관내 존재</td><td>항상 존재하지 않음</td><td><strong>장내 정상세균</strong></td></tr>
+<tr><td>발병요인</td><td>충란 섭취 시</td><td>장관점막 손상 시</td></tr>
+<tr><td>분변</td><td>혈변, 점액, 수양성설사</td><td>검붉고 수양성 설사</td></tr>
+<tr><td>병변부위</td><td>소장, 대장</td><td>소장</td></tr>
+<tr><td>간병변</td><td><strong>없음</strong></td><td>간 색깔 변화</td></tr>
+</tbody></table></div>
+<ul><li>근거: 기생충질병 · 「오리·기생충」 p.87–88</li></ul>
+<h3>3-3. 궤양성장염(UE) 기준</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>궤양성장염</td><td>분리는 장관보다 <strong>간·비장</strong>에 균이 다수 / AGP + IFA 병용</td></tr>
+<tr><td>콕시듐증</td><td>충란검사, 치료약제 상이 → <strong>감별 매우 중요</strong></td></tr>
+<tr><td>괴사성장염</td><td>장내 병변 차이 미약 → 원인체·임상증상으로 감별</td></tr>
+<tr><td>흑두병(Histomoniasis)</td><td>맹장 치즈모양 손상, 간에 다양한 크기 괴사반점</td></tr>
+</tbody></table></div>
+<ul><li>근거: 「21장 클로스트리디움」 p.14–20</li></ul>
+<h3>3-4. 괴사성장염(NE) 기준</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>괴사성장염</td><td><strong>공장·회장</strong></td></tr>
+<tr><td>궤양성장염</td><td><strong>원위소장부·맹장·간</strong> 병변</td></tr>
+<tr><td>콕시듐증</td><td>동시진단 필요 (혼합감염 시 폐사율 ~25% 이상 상승)</td></tr>
+</tbody></table></div>
+<ul><li>근거: 「21장」 p.23–30</li></ul>
+<h3>3-5. 흑두병(히스토모나스증) 기준</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>히스토모나스증</td><td>맹장·간 병변 / 닭은 <strong>혈변 → 콕시듐증과 감별 필요</strong>, 말기 유황색 변</td></tr>
+<tr><td>Salmonellosis · Coccidiosis · Aspergillosis</td><td>맹장·간 병변으로 감별 대상</td></tr>
+</tbody></table></div>
+<ul><li>근거: 「오리·기생충」 p.96</li></ul>
+</section>
+<section id="s4"><h2><span>4. 관절염·파행</span></h2>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>포도상구균감염증</td><td><strong>세균성 → 화농성의 짙은 농양</strong></td></tr>
+<tr><td>Reovirus 감염증</td><td><strong>바이러스성 → 상대적으로 맑고 낮은 점도액</strong></td></tr>
+<tr><td>MS 감염증</td><td><strong>중간 정도 형태</strong></td></tr>
+<tr><td><em>E. coli</em> · SG · <em>P. multocida</em></td><td>관절염 감별 대상으로 열거</td></tr>
+<tr><td><em>Salmonella</em></td><td>MS 기준 감별 대상에 추가 열거</td></tr>
+</tbody></table></div>
+<ul><li>근거: 22장 · 「22장」 p.9 · 「20장」 p.26–27</li>
+<li>레오바이러스 쪽에서는 <strong>MS·포도상구균증 관절염 등 2차 세균 복합감염이 대부분</strong>이라고 적는다. (「12장 Reo」 p.15)</li></ul>
+</section>
+<section id="s5"><h2><span>5. 종양·면역억제 (MD vs LL vs RE)</span></h2>
+<div class="tw"><table><thead><tr><th>항목</th><th>MD</th><th>LL (ALS)</th><th>RE</th></tr></thead><tbody>
+<tr><td>원인체</td><td>MDV-1 (herpesvirus)</td><td>ALSV (alpharetrovirus)</td><td>REV (gammaretrovirus)</td></tr>
+<tr><td>주 발생 일령</td><td>국내 8~16주령</td><td><strong>16주령 이상</strong></td><td>어린 일령 조기노출</td></tr>
+<tr><td>전파</td><td>수평(FFE 비듬 흡입), <strong>수직 X</strong></td><td><strong>주로 난계대 수직</strong></td><td>수직·수평, 백신 오염 사례</td></tr>
+<tr><td>말초신경 병변</td><td><strong>O</strong> (좌골·익하신경 종대, 비대칭 마비)</td><td>X</td><td>말초신경 손상·다리 마비 가능</td></tr>
+<tr><td>종양세포</td><td>주로 <strong>CD4+ T세포</strong> 림프종</td><td><strong>B 림프모구</strong>(큰 세포)</td><td>F낭성 = B 림프모구, 비F낭성 = CD8+ T세포 유래</td></tr>
+<tr><td>특징 소견</td><td>gray eye, 모낭 결절, 흉선·F낭 위축</td><td>간·비장·F낭 회백색 결절, 신장 종대로 다리 마비</td><td>왜소병증후군, 흉선·F낭 위축, <strong>nakanuke</strong></td></tr>
+<tr><td>감별 메모</td><td>육안으로 LL·RE와 거의 구분 불가 → 발생일령·신경증상·조직검사·PCR 병행</td><td>RE F낭성 림프종과 <strong>조직검사로 감별 불가</strong> → 병원체 감별 필요</td><td>왜소병의 면역기관 위축은 <strong>CIA</strong>와 감별</td></tr>
+</tbody></table></div>
+<ul><li>근거: 중간 범위 요약본 표 4 · 「13장 MD」 p.26 · 「14장 ALS」 p.22 · 「15장 RE」 p.14</li>
+<li>추가: <strong>16주령 이상</strong> 닭의 결장·F낭 림프종은 주로 ALV / <strong>골수세포종은 MD가 유발하지 않음</strong> → 골수성으로 감별 가능</li></ul>
+<h3>5-1. RE의 감별 3축</h3>
+<div class="tw"><table><thead><tr><th>소견</th><th>감별 대상</th></tr></thead><tbody>
+<tr><td>왜소병의 흉선·F낭 위축</td><td><strong>CIA</strong> (빈혈 유무·발병 일령으로)</td></tr>
+<tr><td>왜소병의 다리마비</td><td><strong>MD</strong> 일과성 마비증</td></tr>
+<tr><td>F낭성 림프종 / 비F낭성 림프종</td><td>LL / MD</td></tr>
+</tbody></table></div>
+<ul><li>근거: 중간 범위 요약본 15장</li></ul>
+<h3>5-2. 면역기관 위축 (CIA 기준)</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>CIA</td><td><strong>빈혈 유무와 발병 일령</strong>으로 감별 (적혈구 용적률 27% 이하)</td></tr>
+<tr><td>유사 질환 (흉선·F낭 위축)</td><td>IBDV·REV 복합감염 시 3주령 이상에서도 증상 가능</td></tr>
+</tbody></table></div>
+<ul><li>근거: 「8장 CIA」 p.20</li></ul>
+</section>
+<section id="s6"><h2><span>6. 육아종성 결절병변</span></h2>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>조류결핵</td><td>결절부위 <strong>항산성·항알콜성 염색</strong>으로 쉽게 확진 / 간·비장·장·골수</td></tr>
+<tr><td>추백리 · 가금티푸스</td><td>감별 대상으로 열거</td></tr>
+<tr><td>아스퍼질러스증</td><td>감별 대상으로 열거 (기낭·폐 노란색 결절 / <em>A. fumigatus</em>는 결절성 육아종 <strong>1~5 mm</strong>)</td></tr>
+<tr><td>마렉병</td><td>감별 대상으로 열거</td></tr>
+<tr><td>백혈병</td><td>감별 대상으로 열거</td></tr>
+</tbody></table></div>
+<ul><li>근거: 23장 · 「23장」 p.8</li>
+<li>아스퍼질러스증 쪽: 어린 병아리 기낭·폐 결절은 <strong>대장균·살모넬라의 유사 결절</strong>과 감별 (「25장」 p.10)</li></ul>
+</section>
+<section id="s7"><h2><span>7. 신경증상</span></h2>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>ND</td><td>뇌의 <strong>혈관주위 세포침윤(perivascular cuffing)</strong> → HPAI·MD·AE와 감별</td></tr>
+<tr><td>HPAI</td><td>두경부 진전·균형 소실·사경</td></tr>
+<tr><td>마렉병</td><td>비대칭성 진행성 마비 (한쪽 다리가 앞 또는 뒤로)</td></tr>
+<tr><td>닭뇌척수염 (AE)</td><td><strong>어린 병아리의 다리마비·운동실조</strong>로 접근 / 육안병변 뚜렷하지 않아 <strong>부검으로 감별 불가</strong> → 신경세포의 <strong>central chromatolysis</strong>로 감별</td></tr>
+<tr><td>영양성 뇌연화증 · 구루병</td><td>AE 감별 대상 — 조직소견으로 쉽게 구분</td></tr>
+<tr><td>보툴리즘</td><td><strong>Limberneck</strong> / 닭은 MD와, 오리는 Fowl cholera와, 납중독·칠면조 Monensin 중독과 감별</td></tr>
+</tbody></table></div>
+<ul><li>근거: 「1장 ND」 p.21 · 「11장 AE」 p.11 · 「21장」 p.5–11</li></ul>
+</section>
+<section id="s8"><h2><span>8. 산란 저하·난질 이상</span></h2>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>EDS</td><td><strong>산란저하 + 난질저하 외 특이증상 거의 없음</strong> / 탈색란 → 연각란·무각란·소란 / 내부 장기 육안병변 거의 없음</td></tr>
+<tr><td>ND</td><td>녹색설사·호흡기·신경증상 동반</td></tr>
+<tr><td>IB</td><td>4주령 이하 감염 시 false layer / 호흡기 또는 신장 증상 동반</td></tr>
+<tr><td>LPAI</td><td>호흡기 증상, 우모역립·침울·설사 동반</td></tr>
+</tbody></table></div>
+<ul><li>근거: 중간 범위 요약본 10장 · 「10장 EDS」 p.13</li>
+<li>EDS는 난계대 감염 시 산란 개시 후 증상 전까지 항체가 검출되지 않을 수 있어 <strong>음성만으로 미감염 확정 금지</strong>, 백신접종 여부도 감별에 고려.</li></ul>
+</section>
+<section id="s9"><h2><span>9. F낭·신장 병변</span></h2>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>IBD</td><td>F낭 초기 종창 후 위축, 대퇴근·흉근 출혈 / 빠른 발병 양상</td></tr>
+<tr><td>Coccidiosis</td><td>IBD 감별 대상</td></tr>
+<tr><td>다른 원인의 nephrosis</td><td>IBD 감별 대상</td></tr>
+</tbody></table></div>
+<ul><li>근거: 「7장 IBD」 p.21 · p.25</li></ul>
+</section>
+<section id="s10"><h2><span>10. 피부 병변</span></h2>
+<h3>10-1. 괴저성피부염(GD) 기준</h3>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>괴저성피부염</td><td>날개·가슴·복부·대퇴 <strong>압박 시 염발음</strong>(가스 생산)</td></tr>
+<tr><td>대장균·포도상구균 피부염</td><td>감별 대상으로 열거</td></tr>
+<tr><td>편평상피세포암종</td><td>감별 대상으로 열거</td></tr>
+<tr><td>영양결핍성피부염</td><td>감별 대상으로 열거</td></tr>
+<tr><td>진균성피부염 (<em>Candida</em>, <em>Aspergillus</em>)</td><td>감별 대상으로 열거</td></tr>
+<tr><td>물리적 외상</td><td>감별 대상으로 열거</td></tr>
+</tbody></table></div>
+<ul><li>근거: 「21장」 p.33–39</li></ul>
+<h3>10-2. 포도상구균 피부병변의 균 감별</h3>
+<div class="tw"><table><thead><tr><th>균</th><th>감별점</th></tr></thead><tbody>
+<tr><td><em>S. aureus</em></td><td>coagulase(+), <strong>β-용혈성</strong>, 황백색·황색 집락</td></tr>
+<tr><td><em>S. epidermidis</em> (비병원성)</td><td><strong>집락 색깔 없음, 비용혈성, D-mannitol 분해 X</strong></td></tr>
+</tbody></table></div>
+<ul><li>근거: 「22장」 p.9</li></ul>
+</section>
+<section id="s11"><h2><span>11. 안면부종·상부호흡기 만성염증 (전염성 코라이자 기준)</span></h2>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>전염성 코라이자</td><td>안면부종, 안와하동 삼출물 장액성 → 점액성 → <strong>치즈모양</strong> / V-인자(NAD) 요구, 위성현상</td></tr>
+<tr><td>만성형 Fowl cholera</td><td>육수·안와하동·관절·발바닥 부종 / 국소적 황색 치즈양 화농성 염증</td></tr>
+<tr><td>FP (계두)</td><td>감별 대상으로 열거</td></tr>
+<tr><td>CRD</td><td>감별 대상으로 열거</td></tr>
+<tr><td>SHS (두부종창증후군)</td><td>감별 대상으로 열거</td></tr>
+<tr><td>비타민 A 결핍증</td><td>감별 대상으로 열거</td></tr>
+</tbody></table></div>
+<ul><li>근거: 19장 · 「19장」 p.11</li></ul>
+</section>
+<section id="s12"><h2><span>12. 오리 질병</span></h2>
+<h3>12-1. 오리 리메렐라 감염증 기준 (강의 표 그대로)</h3>
+<div class="tw"><table><thead><tr><th>감별 대상</th><th>감별점</th></tr></thead><tbody>
+<tr><td>Colibacillosis</td><td>신경증상 X, 간·심장 포막 병변은 매우 유사 → <strong>MacConkey agar 증식 여부</strong></td></tr>
+<tr><td>Salmonellosis</td><td>간 괴사반점, MacConkey agar 증식</td></tr>
+<tr><td>Streptococcosis</td><td><strong>그람양성구균</strong></td></tr>
+<tr><td>Fowl cholera</td><td>감별 대상으로만 열거</td></tr>
+<tr><td>칠면조 Chlamydiosis</td><td>체중감소·콧물·호흡곤란·녹색설사 유사 → 병원체 분리 동정</td></tr>
+</tbody></table></div>
+<ul><li>근거: 오리 리메렐라 · 「오리·기생충」 p.43–46</li></ul>
+<h3>12-2. 오리 바이러스성 장염(DVE) 기준 (강의 표 그대로)</h3>
+<div class="tw"><table><thead><tr><th>감별 대상</th><th>감별점</th></tr></thead><tbody>
+<tr><td>AI</td><td>설사·고열·웅크림·산란율 저하 유사 → DVE는 <strong>호흡기 증상·청색증 X</strong></td></tr>
+<tr><td>Riemerella 감염증</td><td>후궁반장·우모역립·녹색설사·비즙 유사 → DVE는 <strong>간 출혈·백색반점, 총배설강 괴사</strong> / Riemerella는 <strong>간·심장 포막</strong></td></tr>
+<tr><td>DH · 가금콜레라 · 괴사성장염 · 콕시듐증</td><td>감별 대상으로 열거 (야생조류에서는 계두, AI)</td></tr>
+</tbody></table></div>
+<ul><li>근거: DVE · 「오리·기생충」 p.64–65</li></ul>
+<h3>12-3. 오리 바이러스성 간염(DH) 기준</h3>
+<div class="tw"><table><thead><tr><th>감별 대상</th><th>감별점</th></tr></thead><tbody>
+<tr><td>Salmonellosis · Aflatoxicosis</td><td><strong>급성 폐사 양상이 유사</strong> (강의는 두 질병을 함께 묶어 적음)</td></tr>
+<tr><td>Aflatoxicosis</td><td>담관 비대·경련·후궁반장도 유사 → <strong>DH는 간의 점상·반상 출혈</strong>로 감별</td></tr>
+<tr><td><em>Chlamydia psittaci</em> · 인플루엔자 바이러스</td><td>감별이 아니라 <strong>상승작용</strong>으로 적혀 있음</td></tr>
+</tbody></table></div>
+<ul><li>근거: DH · 「오리·기생충」 p.24–25</li></ul>
+</section>
+<section id="s13"><h2><span>13. 심낭수종 (FAdV 기준)</span></h2>
+<div class="tw"><table><thead><tr><th>질병</th><th>감별점</th></tr></thead><tbody>
+<tr><td>HPS (심낭수종증후군)</td><td>심낭수종은 유용한 단서지만 <strong>일부 사례는 심낭수종 없이 간 괴사만</strong> 보일 수 있음</td></tr>
+<tr><td>IBH (봉입체성 간염)</td><td>간세포의 <strong>핵내 봉입체</strong></td></tr>
+</tbody></table></div>
+<ul><li>근거: 「9장 FAdV」 p.16 · p.17</li></ul>
+</section>
+<section id="s14"><h2><span>확인 필요</span></h2>
+<ul><li>'열거만'으로 표시한 항목은 강의 자료에 질병명만 나열되고 구분 근거가 적혀 있지 않다. 시험에서 구분 근거를 묻는다면 원본 슬라이드를 다시 확인해야 한다.</li>
+<li>1-4의 MG·MS 감별 목록은 두 절에 나뉘어 있고 겹치는 대상이 많다. 어느 쪽이 어느 질병의 감별 대상인지 원문에서 재확인이 필요하다.</li>
+<li>2-2의 <em>Riemerella anatipestifer</em>는 18장 가금콜레라의 감별 목록에는 없다. 양단염색성이라는 공통 성상으로 같은 표에 묶은 것이므로, 강의가 직접 감별하라고 한 조합은 아니다.</li>
+<li>7의 보툴리즘 감별(닭 MD, 오리 Fowl cholera)은 신경증상 묶음에 넣었으나, 강의는 질병별 감별 목록으로만 적고 '신경증상 감별'이라는 묶음을 제시하지는 않았다.</li>
+<li>레오바이러스감염증은 중간 통합정리에 "다른 관절 질환과 감별"로만 적혀 있어 구체적 대상은 기말 범위 MS·포도상구균 절에서 가져왔다.</li>
+<li>1-7의 IB 기준과 1-8의 LPAI 기준은 각 장의 감별 문장을 질병 기준으로 다시 묶은 것이다. 같은 조합이 1-1·1-4·8에도 대상으로 나오므로 중복해서 읽힌다.</li></ul>
+</section>
+<section id="s15"><h2><span>관련 노트</span></h2>
+<ul><li>기말 강의 통합정리</li>
+<li>중간 강의 통합정리</li>
+<li>중간 범위 요약본</li>
+<li>기말 범위 요약본</li>
+<li>족보 정답과 해설</li></ul>
+</section>
+
+<footer>강의 자료를 바탕으로 정리한 공부용 자료 · 미확인 항목은 「확인 필요」 절 참고</footer>
+</main>
+</div>
+</body>
+</html>

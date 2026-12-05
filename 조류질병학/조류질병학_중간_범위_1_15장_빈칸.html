@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>조류질병학 중간 - 강의 통합정리</title>
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --ink:#1c2330; --sub:#5b6677; --line:#e3e7ee;
+  --accent:#1f6feb; --accent-soft:#eaf2ff; --key-bg:#fff8e1; --key-line:#f2c94c;
+  --case-bg:#f3f8f5; --case-line:#3fa37a; --th:#f1f4f9; --mark:#ffe58a; --strong:#b3261e;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#12151b; --card:#1b2029; --ink:#e6e9ef; --sub:#9aa6b8; --line:#2c3441;
+    --accent:#6ea8ff; --accent-soft:#1d2a40; --key-bg:#2b2616; --key-line:#c9a227;
+    --case-bg:#17241f; --case-line:#3fa37a; --th:#232a36; --mark:#6b5a12; --strong:#ff8a80;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  font-size:16px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;max-width:1120px;margin:0 auto;padding:24px 16px 80px}
+nav{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 12px}
+nav .nt{font-weight:700;font-size:14px;color:var(--sub);padding:2px 6px 8px}
+
+nav a{display:flex;gap:8px;padding:6px 8px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;line-height:1.4}
+nav a:hover{background:var(--accent-soft)}
+nav a .n{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums;min-width:1.6em}
+header h1{font-size:26px;line-height:1.35;margin:4px 0 12px}
+.meta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 18px;color:var(--sub);font-size:14.5px}
+.meta ul{margin:0;padding-left:18px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 22px 18px;margin-top:22px;scroll-margin-top:12px}
+h2{display:flex;align-items:baseline;gap:10px;font-size:21px;line-height:1.4;margin:16px 0 10px;padding-bottom:10px;border-bottom:2px solid var(--line)}
+h2 .n{flex:none;background:var(--accent);color:#fff;border-radius:8px;padding:1px 9px;font-size:15px;font-variant-numeric:tabular-nums}
+h3{font-size:16.5px;margin:22px 0 6px;padding-left:10px;border-left:4px solid var(--accent)}
+ul{margin:6px 0;padding-left:22px}
+li{margin:3px 0}
+li>ul{margin:2px 0}
+
+
+strong{color:var(--strong);font-weight:700}
+mark{background:var(--mark);color:inherit;padding:0 3px;border-radius:3px}
+code{background:var(--th);padding:1px 5px;border-radius:5px;font-size:.92em}
+.key{background:var(--key-bg);border-left:5px solid var(--key-line);border-radius:10px;padding:10px 14px;margin:12px 0 4px;font-size:15.5px}
+.key strong{color:inherit}
+.key .tag{display:inline-block;font-weight:800;margin-right:6px}
+.case{background:var(--case-bg);border:1px solid var(--line);border-left:5px solid var(--case-line);border-radius:10px;padding:2px 16px 10px;margin:18px 0 6px}
+.case h3{border-left:0;padding-left:0;margin-top:12px}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:var(--th);font-weight:700;white-space:nowrap}
+table.lab{width:auto;min-width:320px}
+table.lab td:nth-child(n+2){font-variant-numeric:tabular-nums;white-space:nowrap}
+table.lab td:first-child{font-weight:600}
+.part{margin-top:40px;scroll-margin-top:12px}.part:first-child{margin-top:8px}
+.part h1.pt{font-size:23px;line-height:1.35;margin:0 0 10px;padding:4px 0 4px 14px;border-left:7px solid var(--accent)}
+nav a.pl{display:block;font-weight:700;color:var(--accent);margin-top:10px;padding-top:10px;border-top:1px solid var(--line);border-radius:0}
+nav .nl>a.pl:first-child{margin-top:0;padding-top:6px;border-top:0}
+img.ph{display:block;max-width:100%;height:auto;border-radius:8px;margin:8px 0}
+td img.ph{margin:6px 0}
+td:first-child strong{color:inherit}
+tr.ah td{background:var(--th);font-weight:700}
+td>details{min-width:260px}
+details>summary{cursor:pointer;color:var(--accent);font-weight:700}
+.rvb{position:fixed;right:16px;bottom:16px;z-index:9;border:0;border-radius:999px;padding:11px 18px;background:var(--accent);color:#fff;font:inherit;font-size:14.5px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.src{color:var(--sub);font-size:13px;margin:16px 0 0;padding-top:10px;border-top:1px dashed var(--line)}
+footer{color:var(--sub);font-size:13px;margin-top:26px;text-align:center}
+@media (max-width:860px){
+  .wrap{grid-template-columns:1fr;gap:14px;padding:14px 12px 60px}
+  nav{position:sticky;top:0;z-index:5;max-height:none;border-radius:0 0 12px 12px;padding:8px 10px;margin:0 -12px}
+  nav .nt{display:none}
+  nav .nl{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  nav a{flex:none;border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px;white-space:nowrap}
+  section{scroll-margin-top:56px}
+  section{padding:4px 14px 14px}
+  header h1{font-size:22px}
+  h2{font-size:19px}
+}
+
+@media print{
+  body{background:#fff;font-size:11.5pt}
+  nav,.rvb{display:none}
+  .wrap{display:block;max-width:none;padding:0}
+  section{border:0;padding:0;margin-top:18pt}
+  .case,.key,table,tr{break-inside:avoid}
+  h2,h3{break-after:avoid}
+}
+
+:root{--blank:#dfe5ee}
+@media (prefers-color-scheme: dark){:root{--blank:#2e3746}}
+.bl{cursor:pointer;color:transparent;background:var(--blank);box-shadow:inset 0 -2px 0 var(--accent);border-radius:4px;padding:0 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone;-webkit-tap-highlight-color:transparent;transition:background .15s,color .15s;user-select:none;-webkit-user-select:none}
+.bl *{color:inherit!important;background:transparent!important}
+.bl.on{color:var(--strong);background:var(--accent-soft);box-shadow:none;user-select:auto;-webkit-user-select:auto}
+.bl.on mark{background:var(--mark)!important}
+.bl:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="nt">목차</div>
+<div class="nl">
+<a href="#s1"><span class="n">&middot;</span><span>1. Newcastle disease (ND)</span></a>
+<a href="#s2"><span class="n">&middot;</span><span>2. Avian metapneumovirus infection (aMPV)</span></a>
+<a href="#s3"><span class="n">&middot;</span><span>3. Infectious bronchitis (IB)</span></a>
+<a href="#s4"><span class="n">&middot;</span><span>4. Infectious laryngotracheitis (ILT)</span></a>
+<a href="#s5"><span class="n">&middot;</span><span>5. Avian influenza (AI)</span></a>
+<a href="#s6"><span class="n">&middot;</span><span>6. Fowl pox (FP, 계두)</span></a>
+<a href="#s7"><span class="n">&middot;</span><span>7. Infectious bursal disease (IBD, 전염성 F낭병)</span></a>
+<a href="#s8"><span class="n">&middot;</span><span>8. Chicken infectious anemia (CIA, 닭전염성빈혈)</span></a>
+<a href="#s9"><span class="n">&middot;</span><span>9. Avian adenovirus infection (FAdV, 조류아데노바이러스감염증)</span></a>
+<a href="#s10"><span class="n">&middot;</span><span>10. Egg drop syndrome (EDS, 산란저하증후군)</span></a>
+<a href="#s11"><span class="n">&middot;</span><span>구별 키워드</span></a>
+<a href="#s12"><span class="n">&middot;</span><span>11장 Avian encephalomyelitis (AE, 닭뇌척수염)</span></a>
+<a href="#s13"><span class="n">&middot;</span><span>12장 Avian reovirus infection (조류 레오바이러스감염증)</span></a>
+<a href="#s14"><span class="n">&middot;</span><span>13장 Marek disease (MD, 마렉병)</span></a>
+<a href="#s15"><span class="n">&middot;</span><span>14장 Avian leukosis/sarcoma (ALS, 조류백혈병·육종)</span></a>
+<a href="#s16"><span class="n">&middot;</span><span>15장 Reticuloendotheliosis (RE, 세망내피증)</span></a>
+
+</div></nav>
+<main>
+<header><h1>조류질병학 중간 - 강의 통합정리</h1>
+<div class="meta">
+<ul>
+<li><b>빈칸</b>을 누르면 정답이 보이고, 다시 누르면 가려짐. 오른쪽 아래 버튼으로 전체 보기/가리기.</li>
+<li>범위: 본과 3-2 중간 · 제공 강의 1–15장.</li>
+<li>PDF 페이지는 파일의 첫 페이지부터 계산. 각 장의 원본과 파일 정보: 강의 자료 목록.</li>
+<li>임상증상·병변·감별·예방을 중심으로 정리. 강의의 모든 표와 세부 항목을 옮긴 완전한 정리본은 아님; 원문에서 추가 확인.</li>
+</ul>
+
+</div></header>
+<section id="s1"><h2><span>1. Newcastle disease (ND)</span></h2>
+<ul><li>병원성·숙주에 따라 증상이 다양함.</li>
+<li>고병원성형: <span class="bl" tabindex="0">녹색 설사</span>, 산란 저하·기형란, 호흡기 증상 및 폐사. 회복 개체에서 <span class="bl" tabindex="0">사경(torticollis)</span> 등 신경증상 관찰 가능. (강의 p.15)</li>
+<li>VVND(아시아형): <span class="bl" tabindex="0">선위–근위 경계부 출혈</span>, 소장 점막 출혈 및 진갈색 단추 모양 궤양(<span class="bl" tabindex="0">button ulcer</span>). 신경증상 개체에서 뇌의 <span class="bl" tabindex="0">혈관주위 세포침윤(perivascular cuffing)</span>, 신경아교세포증, 신경괴사. 병변만으로 확진하지 않음. (강의 p.16)</li>
+<li>감별: 급격한 폐사는 HPAI 등과, 뇌의 혈관주위 세포침윤은 <span class="bl" tabindex="0">HPAI·Marek disease·avian encephalomyelitis</span> 등과 감별. (강의 p.21)</li>
+<li>예방: 차단방역과 예방접종. (강의 p.22)</li></ul>
+</section>
+<section id="s2"><h2><span>2. Avian metapneumovirus infection (aMPV)</span></h2>
+<ul><li>칠면조: 특히 <span class="bl" tabindex="0">3–10주령</span>에 감수성 높음. 어린 개체는 기침·콧물·결막염·안와하동 주변 종창·<span class="bl" tabindex="0">하악부종</span>. 성계는 기침·머리 흔들기. 단독 감염의 폐사율은 낮거나 없음; 2차 세균 감염 시 피해 증가 가능. (강의 p.11)</li>
+<li>산란 중 감염: 산란율·난질·부화율 저하. (강의 p.11)</li>
+<li>닭: 무증상 또는 칠면조보다 가벼운 상부호흡기 증상. 복합감염과 환경요인 시 <span class="bl" tabindex="0">swollen head syndrome</span>: 두부·안와하동 부종, 두부 피하의 젤라틴성 또는 화농성 부종. (강의 p.12)</li>
+<li>감별: ND·IB·LPAI·Mycoplasma gallisepticum·coryza 등. 강의에서 닭의 <span class="bl" tabindex="0">MG</span>, 칠면조의 <span class="bl" tabindex="0">coryza</span>와 임상증상이 유사하다고 강조. (강의 p.16)</li>
+<li>예방: 위생·사양관리와 2차 감염 예방, 예방접종. (강의 p.17)</li></ul>
+</section>
+<section id="s3"><h2><span>3. Infectious bronchitis (IB)</span></h2>
+<ul><li>어린 닭 호흡기형: 기침·재채기·헐떡거림·<span class="bl" tabindex="0">기관 수포음</span>·콧물; 2차 감염 시 악화 가능. (강의 p.14)</li>
+<li>신장형: 호흡기 증상 회복 후 다시 침울, 우모역립·음수 증가·설사. <span class="bl" tabindex="0">신장염과 요산 침착</span>. (강의 p.14)</li>
+<li>산란 관련 병변: <span class="bl" tabindex="0">4주령 이하</span> 감염 → 수란관 손상·위축 → 회복 후 외관상 정상이어도 산란하지 못하는 <span class="bl" tabindex="0">false layer</span> 가능. 산란 중 감염 → 산란율·난질 저하, <span class="bl" tabindex="0">탈색란·연각란·기형란·물알</span> 등. (강의 p.15)</li>
+<li>감별: 호흡기 증상만으로 감별 곤란. ND의 선위·소장 출혈 및 신경증상, 급성 ILT의 <span class="bl" tabindex="0">개구호흡·기관 출혈 및 위막</span>과 비교. EDS에서도 산란 저하와 난질 이상이 관찰됨. (강의 p.19 · 강의 p.22)</li>
+<li>예방: 위생·차단방역 및 백신. (강의 p.23 · 강의 p.25)</li></ul>
+</section>
+<section id="s4"><h2><span>4. Infectious laryngotracheitis (ILT)</span></h2>
+<ul><li>모든 연령의 닭이 감수성 있으나 임상증상은 주로 <span class="bl" tabindex="0">성계</span>에서 관찰. (강의 p.10)</li>
+<li>호흡곤란·개구호흡·기침·수포음, 목을 길게 뻗음. <span class="bl" tabindex="0"><mark>피 섞인 점액성 혈담</mark></span>이 특징. 만성형은 안면부종·결막염·눈물·콧물·산란 저하. (강의 p.13)</li>
+<li>후두·기관의 삼출물과 출혈, 심하면 혈괴 및 괴사조직으로 기도 폐쇄. 조직: 호흡기/결막 상피의 <span class="bl" tabindex="0">합포체(syncytia)</span>, <span class="bl" tabindex="0">핵내봉입체</span>. (강의 p.14)</li>
+<li>감별: <span class="bl" tabindex="0">ND·AI·FAdV 감염증·습성 계두</span>. 혈담과 기관 병변이 ILT 의심 단서이며 검사 결과를 함께 고려. (강의 p.16)</li>
+<li>예방: 차단방역 및 예방접종. (강의 p.17)</li></ul>
+</section>
+<section id="s5"><h2><span>5. Avian influenza (AI)</span></h2>
+<ul><li>임상증상은 병원성, 숙주 종류·연령·면역상태 등에 따라 달라짐. (강의 p.18)</li>
+<li>LPAI: 기침·콧물·호흡기음, 산란율 저하, 우모역립·침울·식욕저하·설사. 폐사율은 낮은 편이나 2차·복합감염 시 증가 가능. (강의 p.18)</li>
+<li>HPAI: <span class="bl" tabindex="0">전조 없이 급사</span>하거나 심한 침울·섭식 및 음수 감소·산란 저하. 두경부 진전·균형 소실·사경 등 신경증상 가능. (강의 p.18)</li>
+<li>HPAI 병변: <span class="bl" tabindex="0">두경부 피하부종 및 청색증</span>, <span class="bl" tabindex="0">육관·육수의 출혈·괴사</span>; 장막·점막 출혈, 여러 내부 장기의 괴사. (강의 p.19)</li>
+<li>감별: HPAI는 <span class="bl" tabindex="0">고병원성 ND·가금콜레라·열사병</span>·중독·음수 부족 등; LPAI는 ND·aMPV·IB·마이코플라즈마 및 기타 호흡기 질병 등. (강의 p.22)</li>
+<li>예방: 농장 단위 차단방역과 위생관리. (강의 p.23)</li></ul>
+</section>
+<section id="s6"><h2><span>6. Fowl pox (FP, 계두)</span></h2>
+<ul><li>원인: Fowl pox virus (FPV), <span class="bl" tabindex="0"><strong>Poxviridae / Avipoxvirus</strong></span>. 닭을 비롯한 여러 가금·야생조류 감염. 외피 보유 dsDNA virus, <span class="bl" tabindex="0">세포질</span>에서 증식. (강의 p.3 · 강의 p.6 · 강의 p.7)</li>
+<li>감염: 손상된 피부, <span class="bl" tabindex="0">흡혈곤충</span>, 감염성 피부 잔해와 오염 물품 등. 예방에는 방역·위생, 매개곤충 관리 및 백신이 중요. (강의 p.10 · 강의 p.11 · 강의 p.17 · 강의 p.18)</li>
+<li><strong>Cutaneous form</strong>: 벼슬·육수·눈꺼풀·부리 주변·다리 등 <span class="bl" tabindex="0">깃털 없는 피부의 결절과 가피</span>. 대체로 폐사율 낮음. (강의 p.3 · 강의 p.12)</li>
+<li><strong>Diphtheritic form</strong>: 구강·식도·기관 점막의 <span class="bl" tabindex="0">황색 병변과 위막</span> → 호흡장애. 피부형보다 폐사율 높으며 두 형태 동시 발생 가능. (강의 p.3 · 강의 p.13)</li>
+<li>피부 병변 진행: <span class="bl" tabindex="0">nodule → papule → vesicle → pustule → crust</span>. 2차 세균감염이 없으면 수 주에 걸쳐 회복. (강의 p.12)</li>
+<li>조직: epidermis의 과형성·비대, <span class="bl" tabindex="0"><mark>세포질 내 Bollinger body</mark></span>. Borrel body는 <span class="bl" tabindex="0">성숙 바이러스 입자</span>. ILT는 <span class="bl" tabindex="0">핵내 봉입체</span>로 비교. (강의 p.4 · 강의 p.14 · 강의 p.16)</li></ul>
+</section>
+<section id="s7"><h2><span>7. Infectious bursal disease (IBD, 전염성 F낭병)</span></h2>
+<ul><li>원인: IBDV, <span class="bl" tabindex="0"><strong>Birnaviridae / Avibirnavirus</strong></span>. 외피 없는 <span class="bl" tabindex="0">두 분절 dsRNA</span>. 닭의 임상 감수성이 가장 높음. (강의 p.3 · 강의 p.6 · 강의 p.7 · 강의 p.15)</li>
+<li>표적: <span class="bl" tabindex="0"><strong>bursa of Fabricius(F낭)</strong></span> 및 면역조직 → 면역억제, 2차 감염, 다른 백신의 면역반응 저하. (강의 p.3 · 강의 p.17 · 강의 p.20)</li>
+<li>준임상형: F낭이 미성숙한 <span class="bl" tabindex="0"><strong>2주령 이하</strong></span> 감염 → 뚜렷한 폐사·임상증상은 적으나 면역능 저하가 중요. (강의 p.17)</li>
+<li>임상형: 주로 <span class="bl" tabindex="0"><strong>2~6주령</strong></span> → 사료·음수 섭취 감소, 웅크림, 깃털 역립, 수양성 또는 백색 설사, 탈수·저체온·운동실조. <span class="bl" tabindex="0">급격히 올랐다 내려가는 폐사 곡선</span>. (강의 p.17 · 강의 p.21)</li>
+<li>F낭: <span class="bl" tabindex="0">초기 수종·충혈로 커진 뒤 위축</span>. 점막의 황백색 삼출물·출혈, <span class="bl" tabindex="0">대퇴근·흉근 출혈</span>이 단서. (강의 p.18)</li>
+<li>진단: 빠른 발병 양상, F낭 병변과 병리소견을 함께 평가하며 항원·유전자·혈청 검사를 활용. 감별: <span class="bl" tabindex="0">coccidiosis 및 다른 원인의 nephrosis</span>. (강의 p.21 · 강의 p.23 · 강의 p.25)</li>
+<li>예방: 사양·차단방역, 종계 면역 및 모체이행항체, 적절한 백신 접종 시기. (강의 p.26 · 강의 p.28)</li></ul>
+</section>
+<section id="s8"><h2><span>8. Chicken infectious anemia (CIA, 닭전염성빈혈)</span></h2>
+<ul><li>원인: CIAV, <span class="bl" tabindex="0"><strong>Anelloviridae / Gyrovirus</strong></span>; 외피 없는 <span class="bl" tabindex="0">원형 단일가닥 DNA</span>. 강의 기준 자연감염의 주 숙주는 닭. (강의 p.3 · 강의 p.5 · 강의 p.7 · 강의 p.11)</li>
+<li>주로 어린 병아리에서 조혈모세포 손상 → <span class="bl" tabindex="0"><mark>pancytopenia → aplastic anemia + 면역저하</mark></span>. 수직·수평 감염 모두 가능. (강의 p.3)</li>
+<li>임상: 창백, 침울, 체중 감소, 혈소판 감소에 따른 응고장애와 피하·근육 출혈. 2차 감염 시 <span class="bl" tabindex="0">괴저성 피부염</span> 등 동반 가능. (강의 p.13 · 강의 p.15)</li>
+<li>육안·조직 소견: <span class="bl" tabindex="0"><strong>심한 thymus 위축</strong></span>, 골수 조혈세포 감소와 지방 대체 → <span class="bl" tabindex="0">황백색 골수</span>. F낭 위축도 가능하지만 흉선보다 덜 심함. (강의 p.14)</li>
+<li><span class="bl" tabindex="0">IBDV·REV</span> 등 면역억제 질환이 함께 있으면 더 나이 든 개체에서도 임상증상이 나타날 수 있음. 진단은 빈혈, 병변, 역학과 검사 결과를 종합. (강의 p.11 · 강의 p.20)</li>
+<li>예방: 어린 일령의 감염과 난계대 감염 방지, 종계 면역 및 모체이행항체, 위생·차단방역. (강의 p.21)</li></ul>
+</section>
+<section id="s9"><h2><span>9. Avian adenovirus infection (FAdV, 조류아데노바이러스감염증)</span></h2>
+<ul><li>원인: <span class="bl" tabindex="0"><strong>Adenoviridae / Aviadenovirus</strong></span>. 외피 없는 dsDNA virus. 수직 및 수평전파 가능. 다양한 조류에 감염되며 무증상 감염도 존재. (강의 p.3 · 강의 p.6 · 강의 p.9 · 강의 p.10)</li>
+<li><strong>Inclusion body hepatitis (IBH)</strong>: 육계, 특히 어린 일령. 간 종창·탈색·유약화, 백색 괴사소와 점상/반상 출혈, 간세포의 <span class="bl" tabindex="0"><mark>핵내 봉입체</mark></span>. IBD·CIA 등 면역억제 요인이 동반되면 피해 증폭. (강의 p.11 · 강의 p.13)</li>
+<li><strong>Hydropericardium syndrome (HPS/HHS)</strong>: 강의상 <span class="bl" tabindex="0">FAdV-C 혈청형 4</span>, 주로 3~6주령 육계. 심낭의 <span class="bl" tabindex="0">투명한 황색 액체</span> 저류와 간 괴사·출혈; 폐사 직전 특이증상 없이 급사 가능. (강의 p.12 · 강의 p.13)</li>
+<li><strong>Gizzard erosion (GE)</strong>: 강의상 <span class="bl" tabindex="0">FAdV-A 혈청형 1</span>; <span class="bl" tabindex="0">근위의 미란</span>·반점·출혈성 액체, 체중 감소. (강의 p.12)</li>
+<li>감별 시 심낭수종은 유용한 단서지만 일부 HPS 사례에는 심낭수종 없이 간 괴사만 보일 수 있음. 방역과 종계 관리 중요. (강의 p.16 · 강의 p.17)</li></ul>
+</section>
+<section id="s10"><h2><span>10. Egg drop syndrome (EDS, 산란저하증후군)</span></h2>
+<ul><li>원인: EDS virus, <span class="bl" tabindex="0"><strong>Adenoviridae / Atadenovirus / Duck adenovirus type 1</strong></span>. 오리·거위 등도 관련 숙주. (강의 p.3 · 강의 p.5)</li>
+<li>전파: 종계를 통한 수직전파 후 수평전파 가능; 다른 바이러스성 질병에 비해 계군 내 전파 속도가 <span class="bl" tabindex="0">느린</span> 편. (강의 p.3 · 강의 p.8)</li>
+<li>핵심: <span class="bl" tabindex="0"><mark>산란저하 + 난질저하</mark></span> 외 다른 특이증상은 적음. <span class="bl" tabindex="0">탈색란 → 연각란·무각란·소란</span> 등; 산란 초기 감염 시 산란정점 미달 또는 지연. (강의 p.3 · 강의 p.9)</li>
+<li>야외에서는 내부 장기의 육안병변이 거의 없고, 때때로 <span class="bl" tabindex="0">난소 미성숙·수란관 위축</span>. (강의 p.10)</li>
+<li>혈청검사 등으로 평가하되, 난계대 감염 시 산란 개시 후 증상 전까지 <span class="bl" tabindex="0">항체가 검출되지 않을 수</span> 있어 음성만으로 미감염 확정 금지. (강의 p.13)</li>
+<li>예방: 종계와 사육환경 위생·차단방역, 오리·거위·야생조류 접촉 관리. (강의 p.14)</li></ul>
+</section>
+<section id="s11"><h2><span>구별 키워드</span></h2>
+<ul><li>FP: 깃털 없는 피부 가피 / 구강 위막 / <span class="bl" tabindex="0"><strong>세포질</strong></span> Bollinger body.</li>
+<li>IBD: 어린 닭 <span class="bl" tabindex="0"><strong>F낭</strong></span>의 초기 종창 후 위축, 근육 출혈, 면역억제.</li>
+<li>CIA: <span class="bl" tabindex="0"><strong>골수 황백색 지방 대체 + 심한 흉선 위축 + 빈혈</strong></span>.</li>
+<li>FAdV: <span class="bl" tabindex="0"><strong>IBH 간 핵내 봉입체</strong></span>, HPS <span class="bl" tabindex="0">심낭액 저류</span>, GE <span class="bl" tabindex="0">근위 미란</span>.</li>
+<li>EDS: 산란계의 <span class="bl" tabindex="0"><strong>탈색란·연각란·무각란 + 산란저하</strong></span>, 전신 증상 적음.</li></ul>
+</section>
+<section id="s12"><h2><span>11장 Avian encephalomyelitis (AE, 닭뇌척수염)</span></h2>
+<ul><li>원인체: <span class="bl" tabindex="0">Picornaviridae, Tremovirus</span>; 비외피성 <span class="bl" tabindex="0">(+)ssRNA</span> 바이러스. VP1은 중화항체 유도 단백질. (강의 p.3 · 강의 p.5)</li>
+<li>닭을 주숙주로 하며 칠면조·꿩·메추라기에서도 발생. 수직 및 수평 전파. (강의 p.7)</li>
+<li>산란계·종계: 산란율 일시적 <span class="bl" tabindex="0">V자형</span> 저하 <span class="bl" tabindex="0"><strong>5–10%</strong></span>, 보통 2주 이내 회복. 종계의 감염란은 난계대 전염 및 부화율 저하와 관련. (강의 p.8)</li>
+<li>수직 감염 병아리: 주로 <span class="bl" tabindex="0"><strong>1–2주령의 머리 진전, 운동실조</strong></span>, 다리 절음 및 관절로 몸을 지탱하는 모습. 보통 2–3주령 이후 감염에서는 특징적 증상이 나타나지 않음. (강의 p.8)</li>
+<li>육안 병변: 대개 뚜렷하지 않음.</li>
+<li>조직병변: 중추신경계에서 혈관주위세포침윤·신경교증식, 신경세포의 <span class="bl" tabindex="0"><strong>central chromatolysis</strong></span>. <span class="bl" tabindex="0">췌장의 림프소절 증가</span>, 선위·근위·심근 근육층 림프구 침윤. (강의 p.9)</li>
+<li>진단은 임상 양상과 조직병리를 함께 해석. 종계 예방접종과 모체 유래 보호가 예방에 중요. (강의 p.11 · 강의 p.13 · 강의 p.14)</li></ul>
+</section>
+<section id="s13"><h2><span>12장 Avian reovirus infection (조류 레오바이러스감염증)</span></h2>
+<ul><li>원인체: Reoviridae, Spinareovirinae, <span class="bl" tabindex="0">Orthoreovirus</span>, avian reovirus (ARV). 특히 어린 병아리의 <span class="bl" tabindex="0">viral arthritis·tenosynovitis</span>와 연관되며, 병원성·숙주 상태에 따라 여러 양상을 보임. (강의 p.3)</li>
+<li>닭·칠면조 등 다양한 조류 감염. 주로 수평전파하며 수직전파도 가능. 환경 저항성이 높아 농장 내 관리가 중요. (강의 p.3 · 강의 p.10 · 강의 p.11)</li>
+<li>관절염/건초염: 편측 또는 양측 <span class="bl" tabindex="0"><strong>hock joint 부종과 파행</strong></span> → 운동 기피·성장 위축. 만성화 시 관절이 굳어 움직이기 어려움. (강의 p.12)</li>
+<li>육안병변: 관절 주변 건초·인대 부종, 점상출혈과 관절낭 삼출물, <span class="bl" tabindex="0">힘줄 염증·파열</span>, 관절 연골 미란. (강의 p.13)</li>
+<li>조직병변: 급성기 염증세포 침윤·활막 증식, 만성기에 <span class="bl" tabindex="0">섬유화·관절 유착</span>. (강의 p.14)</li>
+<li>진단: 병변과 병원체 검출을 함께 평가하고 다른 관절 질환과 감별. 종계 면역과 위생 관리가 예방에 중요. (강의 p.15 · 강의 p.17)</li></ul>
+</section>
+<section id="s14"><h2><span>13장 Marek disease (MD, 마렉병)</span></h2>
+<ul><li>말초신경·피부·내장기관의 <span class="bl" tabindex="0">림프증식성 종양</span>, 면역억제 및 마비가 특징. 임상증후군에는 눈 병변, 조기사망 및 피부종양 등이 포함됨. (강의 p.3)</li>
+<li>발생에 바이러스 병원성, 닭의 유전형질·일령, 모체항체·백신, 환경 스트레스 및 다른 면역억제성 질병이 관여. 강의에서는 국내 주 발생 일령을 <span class="bl" tabindex="0"><strong>8–16주령</strong></span>으로 제시. (강의 p.13)</li>
+<li>주요 증상: <span class="bl" tabindex="0">비대칭성 진행성 마비</span> → <span class="bl" tabindex="0">한쪽 다리가 앞 또는 뒤로 뻗는 자세</span>; 날개·목의 운동장애. 미주신경 침범 시 <span class="bl" tabindex="0">소낭 확장</span> 또는 호흡곤란. 눈 병변으로 광선 반응 저하·실명 가능. (강의 p.15)</li>
+<li>신경 육안병변: <span class="bl" tabindex="0">좌골·익하신경 등의 종대</span>, <span class="bl" tabindex="0">횡문 소실</span> 및 회색·황색 변색. 내장에는 회백색 결절 또는 침윤성 림프종이 생김. 피부에서는 모낭 주변 결절, 눈에서는 동공 변형 및 <span class="bl" tabindex="0"><strong>gray eye</strong></span>. (강의 p.16)</li>
+<li>말초신경 조직: A형은 주로 <span class="bl" tabindex="0">종양성 림프구 증식</span>, B형은 작은 림프구·형질세포 침윤과 부종을 동반하는 <span class="bl" tabindex="0">염증성</span> 병변. 흉선·F낭 위축과 림프구 소실도 나타남. (강의 p.17 · 강의 p.18)</li>
+<li>진단: 임상병력·말초신경 및 장기 병변과 림프종 확인 후 관련 진단지표를 종합. <span class="bl" tabindex="0"><strong>ALV의 lymphoid leukosis, REV</strong></span>와 발생 일령·신경 증상·종양 조직으로 감별. (강의 p.21 · 강의 p.26)</li>
+<li>백신은 종양 발생 예방의 핵심이며 차단방역과 사양관리를 병행. (강의 p.27 · 강의 p.28 · 강의 p.31)</li></ul>
+</section>
+<section id="s15"><h2><span>14장 Avian leukosis/sarcoma (ALS, 조류백혈병·육종)</span></h2>
+<ul><li>원인체: Retroviridae, Orthoretrovirinae, <span class="bl" tabindex="0">Alpharetrovirus</span>, avian leukosis/sarcoma virus (ALSV). 간·비장·신장·심장·흉선·F낭 등 종양. (강의 p.3)</li>
+<li>주로 <span class="bl" tabindex="0">난계대 수직전파</span>. 부화 중 조기 수평감염도 피해를 유발할 수 있음. 종양 발생 시기·양상은 바이러스와 숙주에 따라 다름. (강의 p.3 · 강의 p.13 · 강의 p.14)</li>
+<li><strong>Lymphoid leukosis (LL)</strong>: 가장 흔한 종양 형태, 주로 <span class="bl" tabindex="0"><strong>16주령 이상</strong></span>. 간·비장·F낭 등에서 회백색의 연약한 결절성 또는 미만성 병변; <span class="bl" tabindex="0">큰 B 림프모구</span> 계통 종양세포. (강의 p.18 · 강의 p.22)</li>
+<li>임상: 식욕부진·무기력·설사·탈수·쇠약, 복부팽만 또는 빈혈. 신장 종대가 <span class="bl" tabindex="0">좌골신경을 압박</span>하면 다리 마비가 나타날 수 있음. (강의 p.15)</li>
+<li>Erythroblastosis: <span class="bl" tabindex="0">비장 종대와 심한 빈혈</span>, 근육·피하·내장의 점상출혈. Myeloblastosis: 주로 간의 미만성 종대와 <span class="bl" tabindex="0">골수 침윤</span>. Myelocytoma: 골막·연골 주변의 종양. Hemangioma: 혈액성 낭포가 파열되면 출혈. (강의 p.18 · 강의 p.19)</li>
+<li>진단: 종양 병변 및 조직검사를 중심으로 하며 MD·RE와 감별. 항원·항체 검사는 계군 모니터링에 활용. 강의에서는 효과적인 예방백신이 <span class="bl" tabindex="0">없다</span>고 설명. (강의 p.20 · 강의 p.22 · 강의 p.23)</li></ul>
+</section>
+<section id="s16"><h2><span>15장 Reticuloendotheliosis (RE, 세망내피증)</span></h2>
+<ul><li>원인체: Retroviridae, Orthoretrovirinae, <span class="bl" tabindex="0">Gammaretrovirus</span>, reticuloendotheliosis virus (REV). 자연숙주에 닭·칠면조·오리·거위·꿩·메추라기 등이 포함됨. (강의 p.3)</li>
+<li>수직·수평 전파 가능. 어린 일령의 조기 노출과 <span class="bl" tabindex="0">왜소병증후군</span>이 중요하며, 일부 수직감염 개체는 <span class="bl" tabindex="0">면역관용</span> 상태로 지속 배출함. 강의는 과거 <span class="bl" tabindex="0">오염 백신</span> 관련 발생 사례도 제시. (강의 p.3 · 강의 p.9)</li>
+<li><strong>Runt disease syndrome</strong>: 증체 저하, <span class="bl" tabindex="0">흉선·F낭 위축</span>, 체액성·세포성 면역 저하 → 2차 감염에 취약. 말초신경 손상과 다리 마비 가능. (강의 p.10 · 강의 p.11)</li>
+<li>조직·육안병변: 면역기관 위축, <span class="bl" tabindex="0">선위염</span>과 선조직 주위 출혈. 날개 깃털 중간 부위의 발육 이상은 <span class="bl" tabindex="0"><strong>nakanuke 병변</strong></span>으로 제시. (강의 p.13)</li>
+<li>종양: F낭성 림프종은 B 림프모구로 구성되어 <span class="bl" tabindex="0">ALS의 LL</span>과 유사. 비F낭성 림프종은 강의에서 <span class="bl" tabindex="0">CD8+ T세포</span> 유래 미성숙 세포로 설명. (강의 p.12)</li>
+<li>진단: 병력·병변과 분자검사 등을 종합하며, 왜소병의 면역기관 위축은 <span class="bl" tabindex="0">CIA</span>와 감별. 예방은 감염원 관리 및 차단방역 중심. (강의 p.14 · 강의 p.15)</li></ul>
+</section>
+
+<footer>강의 자료를 바탕으로 정리한 공부용 자료 · 미확인 항목은 「확인 필요」 절 참고</footer>
+</main>
+</div>
+<button class="rvb" id="rvb" type="button"></button>
+<script>
+(function(){
+  var all=document.querySelectorAll('.bl'),btn=document.getElementById('rvb');
+  function sync(){var on=document.querySelectorAll('.bl.on').length;
+    btn.textContent=(on===all.length?'전체 가리기':'전체 보기')+' ('+on+'/'+all.length+')';}
+  document.addEventListener('click',function(e){var b=e.target.closest('.bl');if(b){b.classList.toggle('on');sync();}});
+  document.addEventListener('keydown',function(e){var b=e.target.closest&&e.target.closest('.bl');
+    if(b&&(e.key==='Enter'||e.key===' ')){e.preventDefault();b.classList.toggle('on');sync();}});
+  btn.addEventListener('click',function(){var show=document.querySelectorAll('.bl.on').length!==all.length;
+    all.forEach(function(b){b.classList.toggle('on',show);});sync();});
+  sync();
+})();
+</script>
+</body>
+</html>
