@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>조류질병학 예상문제 — 병원체별 단답·서술 + 표 채우기</title>
+<style>
+@font-face{font-family:'GmarketSans';font-weight:500;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff')}
+@font-face{font-family:'GmarketSans';font-weight:700;src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff')}
+:root{--ink:#111;--red:#c62828;--navy:#1f3a68;--gray:#6b6b6b;--line:#9a9a9a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#d6d6d6;color:var(--ink);font-family:'GmarketSans','Malgun Gothic','Apple SD Gothic Neo',sans-serif;font-weight:500;font-size:13.6px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;counter-reset:pg}
+.page{position:relative;width:210mm;max-width:100%;margin:18px auto;background:#fff;padding:12mm 11mm 14mm;box-shadow:0 2px 10px rgba(0,0,0,.25);counter-increment:pg}
+.page::after{content:counter(pg);position:absolute;right:11mm;bottom:6mm;font-size:11px;color:var(--gray)}
+.title{font-size:25px;font-weight:700;margin:0 0 4px;padding-bottom:6px;border-bottom:2px solid #111}
+.title .no{color:var(--red)}
+.subt{font-size:12.8px;color:var(--gray);margin:0 0 10px}
+h2{font-size:20px;font-weight:700;margin:0 0 8px;padding-bottom:4px;border-bottom:1px solid #111;scroll-margin-top:50px}
+h2 .no{color:var(--red);margin-right:6px}
+h2 small{font-size:13px;color:var(--gray);font-weight:500;margin-left:6px}
+h3{font-size:16.5px;margin:18px 0 4px;color:var(--navy);scroll-margin-top:50px}
+h3 small{font-size:12.8px;color:var(--gray);font-weight:500;margin-left:4px}
+b,strong{color:var(--red);font-weight:700}
+.case{border-left:3px solid #111;background:#fafafa;padding:5px 10px;margin:4px 0 6px;font-size:12.8px}
+.case::before{content:'증례 ';font-weight:700;color:var(--navy)}
+.q{display:flex;gap:6px;align-items:flex-start;margin:3px 0;padding:3px 0;border-bottom:1px dotted #d4d4d4}
+.q .n{flex:none;min-width:2.1em;color:var(--red);font-weight:700;font-variant-numeric:tabular-nums}
+.q .body{flex:1}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;border-radius:3px;padding:0 5px;margin-right:4px;vertical-align:1px}
+.t-s{background:#1f3a68;color:#fff}
+.t-d{background:#c62828;color:#fff}
+.t-c{border:1px solid var(--line);color:var(--gray);background:#fff}
+.ans{display:none;margin-top:3px;padding:4px 8px;border:1.5px dashed var(--red);border-radius:5px;font-size:12.8px;background:#fff}
+.q.open .ans{display:block}
+.btn{flex:none;font:inherit;font-size:11px;font-weight:700;border:1px solid var(--red);color:var(--red);background:#fff;border-radius:4px;padding:0 7px;cursor:pointer;line-height:1.8}
+.q.open .btn{background:var(--red);color:#fff}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:11.6px;margin:6px 0 4px}
+th,td{border:1px solid var(--line);padding:4px 6px;vertical-align:top;text-align:left}
+th{background:#dee6ef;font-weight:700;white-space:nowrap}
+td:first-child{background:#f2efe8;font-weight:700;white-space:nowrap}
+.bl{display:inline-block;min-width:3.2em;padding:0 3px;border-bottom:1.5px solid var(--red);background:#fff7f7;color:transparent;cursor:pointer;border-radius:2px}
+.bl.on{color:var(--red);font-weight:700;background:#fff}
+.tdesc{font-size:12.8px;color:var(--gray);margin:2px 0}
+.gbox{border:1px solid var(--line);background:#fafafa;border-radius:6px;padding:8px 12px;margin:8px 0;font-size:12.8px}
+.bar{position:sticky;top:0;z-index:5;background:#111;color:#fff;display:flex;gap:6px;overflow-x:auto;padding:6px 8px;-webkit-overflow-scrolling:touch}
+.bar a,.bar button{flex:none;font:inherit;font-size:12px;color:#fff;text-decoration:none;border:1px solid #666;border-radius:999px;padding:2px 10px;background:transparent;cursor:pointer;white-space:nowrap}
+.bar button{border-color:var(--red);background:var(--red);font-weight:700}
+.toc{columns:2;font-size:12.8px;margin:6px 0}
+.toc a{color:var(--navy);text-decoration:none}
+.del{flex:none;font:inherit;font-size:11px;font-weight:700;border:1px solid #9a9a9a;color:#6b6b6b;background:#fff;border-radius:4px;padding:0 6px;cursor:pointer;line-height:1.8}
+.del:active{background:#111;color:#fff}
+td.dx{width:1%;background:#fff !important;padding:2px 3px;text-align:center}
+td.dx button{font:inherit;font-size:10.5px;border:1px solid #bbb;color:#888;background:#fff;border-radius:3px;cursor:pointer;padding:0 4px}
+.gone{display:none !important}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#111;color:#fff;border-radius:999px;padding:7px 8px 7px 16px;font-size:13px;display:none;gap:10px;align-items:center;z-index:20;box-shadow:0 4px 14px rgba(0,0,0,.3);max-width:92vw}
+.toast.show{display:flex}
+.toast button{font:inherit;font-size:12.5px;font-weight:700;border:0;border-radius:999px;background:#c62828;color:#fff;padding:3px 12px;cursor:pointer}
+.trash{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:30;display:none;align-items:flex-end;justify-content:center}
+.trash.show{display:flex}
+.trash .box{background:#fff;width:100%;max-width:210mm;max-height:75vh;overflow:auto;border-radius:12px 12px 0 0;padding:14px 14px 20px}
+.trash .box h4{margin:0 0 8px;font-size:16px;display:flex;justify-content:space-between;align-items:center}
+.trash .it{display:flex;gap:8px;align-items:flex-start;border-bottom:1px dotted #ccc;padding:5px 0;font-size:12.8px}
+.trash .it span{flex:1}
+.trash button{font:inherit;font-size:12px;font-weight:700;border:1px solid #111;background:#fff;border-radius:4px;padding:1px 9px;cursor:pointer;flex:none}
+.trash .row{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.trash .row button.r{border-color:#c62828;background:#c62828;color:#fff}
+@media (max-width:820px){.page{padding:14px 12px 28px;margin:8px auto}.toc{columns:1}}
+@media print{body{background:#fff}.bar,.btn,.del,td.dx,.toast{display:none}.page{box-shadow:none;margin:0;break-after:page}.ans{display:block}.bl{color:var(--red)}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <button onclick="allAns(true)">정답 전부 보기</button>
+  <button onclick="allAns(false)" style="background:#fff;color:#c62828">전부 숨기기</button>
+  <button id="trashBtn" onclick="openTrash()" style="background:#fff;color:#111;border-color:#fff">🗑 휴지통 0</button>
+  <a href="#p1">중간 문제</a><a href="#t1">중간 표</a><a href="#p2">기말 세균</a><a href="#p3">진균</a><a href="#p4">오리</a><a href="#p5">기생충</a><a href="#t2">기말 표</a><a href="#p6">종합</a>
+</div>
+
+<div class="page">
+<div class="title"><span class="no">★</span> 조류질병학 예상문제 — 병원체별</div>
+<p class="subt">중간(1–15장) + 기말(16–26장·오리·기생충) · 단답 / 서술 / 표 채우기 · 정답 근거는 네가 준 두 통합정리본</p>
+<div class="gbox">
+<span class="tag t-s">단답</span> 한 단어·한 줄 &nbsp;<span class="tag t-d">서술</span> 2~4줄 &nbsp;<span class="tag t-c">족보</span> 임상병리 족보 닭 문항 변형<br>
+문제 오른쪽 <b>정답</b> 버튼을 누르면 하나씩 열림 · <b>표 문제는 빨간 빈칸을 누르면</b> 정답이 나옴 · 위 검정 바에서 전체 열기/닫기<br>
+<b>✕</b> 를 누르면 그 문제(표는 그 행)가 바로 지워짐 → 아래 「되돌리기」나 위 <b>🗑 휴지통</b>에서 복원 · 지운 상태로 파일을 새로 받으려면 휴지통의 <b>「지운 상태로 파일 저장」</b>
+</div>
+<div id="toc" class="toc"></div>
+</div>
+
+<div id="root"></div>
+<div class="toast" id="toast"><span id="toastMsg">삭제됨</span><button onclick="undo()">되돌리기</button></div>
+<div class="trash" id="trash" onclick="if(event.target===this)closeTrash()"><div class="box">
+<h4><span>🗑 휴지통</span><button onclick="closeTrash()">닫기</button></h4>
+<div id="trashList"></div>
+<div class="row"><button class="r" onclick="restoreAll()">전부 복원</button><button onclick="saveFile()">지운 상태로 파일 저장</button></div>
+</div></div>
+
+<script>
+/* 파일에 저장된 삭제 목록 (「지운 상태로 파일 저장」 시 자동 갱신) */
+const BAKED=[];
+const SRC='<!doctype html>\n'+document.documentElement.outerHTML;
+/* ---------- 데이터: [유형, 문제, 정답]  s=단답 d=서술 c=족보변형 ---------- */
+const P = [];
+function part(id, no, title, sub){P.push({id,no,title,sub,items:[],tables:[]});}
+function D(name, kor, cs, qs){P[P.length-1].items.push({name,kor,cs,qs});}
+function T(title, desc, head, rows){P[P.length-1].tables.push({title,desc,head,rows});}
+
+/* ===================== 중간 ===================== */
+part('p1','Ⅰ','중간 — 바이러스성','1–15장');
+
+D('ND','Newcastle disease',
+"녹색 설사·산란 저하·기형란·호흡기 증상으로 폐사가 이어지고, 회복 개체는 목이 돌아가 있다. 부검 시 선위–근위 경계부 출혈과 소장의 진갈색 궤양이 보인다.",
+[
+['s',"가장 의심되는 질병과 병형(아시아형)은?","ND, <b>VVND</b>"],
+['s',"회복 개체에서 보이는 신경증상의 명칭은?","<b>사경(torticollis)</b>"],
+['s',"출혈이 생기는 위장관 부위는?","<b>선위–근위 경계부</b>, 소장 점막"],
+['s',"소장 점막의 진갈색 단추 모양 궤양을 무엇이라 하는가?","<b>button ulcer</b>"],
+['d',"신경증상 개체의 뇌에서 볼 수 있는 조직소견 3가지를 쓰시오.","<b>혈관주위 세포침윤(perivascular cuffing)</b>, <b>신경아교세포증</b>, <b>신경괴사</b>"],
+['s',"뇌의 혈관주위 세포침윤을 보일 때 감별할 질병 3가지는?","<b>HPAI, Marek disease, avian encephalomyelitis</b>"],
+['s',"급격한 폐사를 보일 때 가장 먼저 감별할 질병은?","<b>HPAI</b>"],
+['c',"ND와 추백리에서 괴사·출혈·염증이 보여 진단에 쓰는, 회장–맹장 접합부의 면역 조직은?","<b>Cecal tonsil(맹장편도)</b>"],
+['s',"병변만으로 확진할 수 있는가?","<b>없다</b>. 병변만으로 확진하지 않음"],
+['s',"예방의 두 축은?","<b>차단방역</b>과 <b>예방접종</b>"]
+]);
+
+D('aMPV','Avian metapneumovirus infection',
+"칠면조 무리에서 기침·콧물·결막염과 안와하동 주변 종창, 하악부종이 나타났다.",
+[
+['s',"칠면조에서 감수성이 특히 높은 일령은?","<b>3~10주령</b>"],
+['s',"성계 칠면조의 주요 증상 2가지는?","<b>기침, 머리 흔들기</b>"],
+['s',"단독감염 시 폐사율은? 피해가 커지는 조건은?","<b>낮거나 없음</b>. <b>2차 세균감염</b> 시 피해 증가"],
+['s',"산란 중 감염 시 영향 3가지는?","<b>산란율·난질·부화율</b> 저하"],
+['s',"닭에서 복합감염·환경요인이 겹쳐 두부·안와하동이 붓는 증후군은?","<b>Swollen head syndrome(SHS)</b>"],
+['s',"SHS에서 두부 피하 부종의 성상은?","<b>젤라틴성</b> 또는 <b>화농성</b>"],
+['d',"강의에서 임상증상이 특히 비슷하다고 강조한 질병을 닭과 칠면조로 나누어 쓰시오.","닭 = <b>Mycoplasma gallisepticum</b>, 칠면조 = <b>coryza</b>"],
+['s',"그 외 감별 대상을 3가지 이상 쓰시오.","ND, IB, LPAI (그리고 MG, coryza)"]
+]);
+
+D('IB','Infectious bronchitis',
+"어린 닭에서 기침·재채기·헐떡거림·기관 수포음이 있었다. 호흡기 증상이 나아진 뒤 일부가 다시 침울해지고 물을 많이 마시며 설사를 한다.",
+[
+['s',"호흡기 증상이 회복된 뒤 다시 나타나는 이 병형은?","<b>신장형</b>"],
+['s',"신장형의 육안 병변 2가지는?","<b>신장염, 요산 침착</b>"],
+['s',"겉보기에 정상인데 산란하지 못하는 개체를 무엇이라 하는가?","<b>false layer</b>"],
+['d',"false layer의 발생 기전을 감염 일령과 함께 서술하시오.","<b>4주령 이하</b>에 감염되면 <b>수란관이 손상·위축</b>되어, 회복 후 외관이 정상이어도 산란하지 못한다."],
+['s',"산란 중 감염 시 나오는 이상란 종류를 3가지 이상 쓰시오.","<b>탈색란, 연각란, 기형란, 물알</b>"],
+['d',"호흡기 증상만으로 IB를 감별하기 어렵다. ND, 급성 ILT와 구분하는 단서를 각각 쓰시오.","ND는 <b>선위·소장 출혈과 신경증상</b>, 급성 ILT는 <b>개구호흡·기관 출혈과 위막</b>이 있다."],
+['s',"산란 저하와 난질 이상이 IB와 겹치는 다른 바이러스 질병은?","<b>EDS</b>"]
+]);
+
+D('ILT','Infectious laryngotracheitis',
+"계사 벽에 혈흔이 흩뿌려져 있고, 닭들이 목을 길게 뻗고 입을 벌려 숨쉬며 심하게 기침한다. 기관 내강에 fibrino-necrotic exudate가 차 있다.",
+[
+['c',"진단명은?","<b>Infectious laryngotracheitis</b>"],
+['s',"특징적인 객출물은?","<b>피 섞인 점액성 혈담</b>"],
+['s',"모든 연령이 감수성이지만 임상증상이 주로 나타나는 연령은?","<b>성계</b>"],
+['s',"만성형 증상을 3가지 이상 쓰시오.","<b>안면부종, 결막염</b>, 눈물·콧물, 산란 저하"],
+['s',"심한 경우 기도가 막히는 원인은?","후두·기관의 <b>혈괴와 괴사조직</b>"],
+['c',"특징적 조직소견 2가지는?","호흡기·결막 상피의 <b>합포체(syncytia)</b>와 <b>핵내 봉입체</b>"],
+['s',"감별할 질병 4가지는?","<b>ND, AI, FAdV 감염증, 습성 계두</b>"],
+['d',"ILT와 계두의 봉입체를 위치와 이름으로 비교하시오.","ILT는 <b>핵내</b> 봉입체, 계두는 <b>세포질</b> 봉입체인 <b>Bollinger body</b>"]
+]);
+
+D('AI','Avian influenza',null,
+[
+['s',"임상증상을 좌우하는 요인 3가지 이상은?","<b>병원성</b>, 숙주 <b>종류·연령·면역상태</b>"],
+['d',"LPAI의 임상증상을 쓰고, 폐사율이 커지는 조건을 서술하시오.","기침·콧물·호흡기음, 산란율 저하, 우모역립·침울·식욕저하·설사. 폐사율은 낮은 편이지만 <b>2차·복합감염</b> 시 증가한다."],
+['s',"HPAI에서 나타날 수 있는 신경증상 3가지는?","<b>두경부 진전, 균형 소실, 사경</b>"],
+['d',"HPAI의 특징적 육안 병변을 3가지 이상 쓰시오.","두경부 <b>피하부종·청색증</b>, <b>육관·육수의 출혈·괴사</b>, 장막·점막 출혈, 여러 내부 장기의 괴사"],
+['s',"HPAI의 감별 대상을 4가지 이상 쓰시오.","<b>고병원성 ND, 가금콜레라</b>, 열사병, 중독, 음수 부족"],
+['s',"LPAI의 감별 대상을 4가지 이상 쓰시오.","ND, aMPV, IB, 마이코플라즈마 등 호흡기 질병"],
+['s',"강의에서 제시한 예방의 핵심은?","<b>농장 단위 차단방역</b>과 위생관리"]
+]);
+
+D('FP','Fowl pox (계두)',null,
+[
+['s',"원인체의 과/속은?","<b>Poxviridae / Avipoxvirus</b>"],
+['s',"유전체와 증식 위치는?","외피 보유 <b>dsDNA</b>, <b>세포질</b>에서 증식"],
+['s',"감염 경로 3가지 이상은?","<b>손상된 피부, 흡혈곤충</b>, 감염성 피부 잔해, 오염 물품"],
+['d',"두 병형의 이름과 병변 위치를 쓰고, 폐사율이 높은 쪽을 고르시오.","<b>Cutaneous form</b>: 깃털 없는 피부(벼슬·육수·눈꺼풀·부리 주변·다리)의 결절·가피. <b>Diphtheritic form</b>: 구강·식도·기관 점막의 황색 병변·위막 → 호흡장애. 폐사율은 <b>디프테리아형</b>이 높고, 두 형이 동시에 생길 수도 있다."],
+['s',"피부 병변의 진행 순서는?","nodule → papule → vesicle → pustule → <b>crust</b>"],
+['s',"표피의 조직 변화는?","epidermis의 <b>과형성·비대</b>"],
+['s',"세포질 봉입체의 이름은? 그 안의 성숙 바이러스 입자는?","<b>Bollinger body</b> / <b>Borrel body</b>"],
+['s',"예방에서 백신 외에 중요한 관리는?","<b>매개곤충 관리</b>, 방역·위생"]
+]);
+
+D('IBD','Infectious bursal disease (전염성 F낭병)',
+"4주령 육계가 사료·물을 안 먹고 웅크리며 깃털이 서 있다. 수양성·백색 설사와 탈수, 저체온, 운동실조를 보이고, 폐사가 급히 올랐다가 떨어졌다.",
+[
+['s',"원인체의 과/속은?","<b>Birnaviridae / Avibirnavirus</b>"],
+['s',"유전체 특징은?","외피 없는 <b>두 분절 dsRNA</b>"],
+['s',"주 표적 장기는?","<b>bursa of Fabricius(F낭)</b> 및 면역조직"],
+['d',"면역억제가 일으키는 결과 3가지는?","<b>면역억제</b>, <b>2차 감염</b>, <b>다른 백신의 면역반응 저하</b>"],
+['d',"2주령 이하 감염과 2~6주령 감염을 비교하시오.","<b>2주령 이하</b>: F낭이 미성숙해 <b>준임상형</b>. 폐사·증상은 적지만 면역능 저하가 문제다. <b>2~6주령</b>: <b>임상형</b>으로 증상이 뚜렷하다."],
+['s',"폐사 곡선의 특징은?","<b>급격히 올랐다가 내려감</b>"],
+['d',"F낭의 시간에 따른 변화를 서술하시오.","초기에 <b>수종·충혈로 커진 뒤 위축</b>된다. 점막에 황백색 삼출물과 출혈이 있다."],
+['s',"F낭 외에 진단 단서가 되는 출혈 부위는?","<b>대퇴근·흉근</b>"],
+['s',"감별 대상 2가지는?","<b>coccidiosis</b>, 다른 원인의 <b>nephrosis</b>"],
+['s',"예방에서 종계 관리가 중요한 이유는?","종계 면역 → <b>모체이행항체</b>, 그에 맞춘 백신 접종 시기"]
+]);
+
+D('CIA','Chicken infectious anemia (닭전염성빈혈)',
+"어린 병아리가 창백하고 침울하며 체중이 줄었다. 피하·근육에 출혈이 있고, 일부는 피부가 괴저되어 있다.",
+[
+['s',"원인체의 과/속은?","<b>Anelloviridae / Gyrovirus</b>"],
+['s',"유전체 특징은?","외피 없는 <b>원형 단일가닥 DNA</b>"],
+['d',"빈혈과 면역저하가 생기는 기전을 서술하시오.","<b>조혈모세포</b>가 손상되어 <b>pancytopenia → aplastic anemia</b>가 생기고, 면역저하가 동반된다."],
+['s',"피하·근육 출혈의 원인은?","<b>혈소판 감소</b>에 따른 응고장애"],
+['s',"골수의 육안 소견과 그 이유는?","<b>황백색</b>. 조혈세포가 줄고 <b>지방으로 대체</b>되기 때문"],
+['s',"흉선과 F낭 중 위축이 더 심한 쪽은?","<b>흉선</b>"],
+['s',"2차 감염 시 동반될 수 있는 피부 병변은?","<b>괴저성 피부염</b>"],
+['s',"전파 방식은?","<b>수직·수평 모두</b>"],
+['d',"더 나이 든 개체에서도 임상증상이 나타나는 경우는?","<b>IBDV, REV</b> 등 다른 면역억제 질환이 함께 있을 때"]
+]);
+
+D('FAdV','Avian adenovirus infection',null,
+[
+['s',"원인체의 과/속과 유전체는?","<b>Adenoviridae / Aviadenovirus</b>, 외피 없는 dsDNA"],
+['s',"IBH가 주로 생기는 닭과 일령은?","<b>육계</b>, 특히 <b>어린 일령</b>"],
+['s',"IBH 간세포의 조직소견은?","<b>핵내 봉입체</b>"],
+['s',"IBH 간의 육안 소견은?","종창·탈색·유약화, <b>백색 괴사소</b>, 점상·반상 출혈"],
+['s',"IBH 피해를 키우는 동반 요인은?","<b>IBD, CIA</b> 등 면역억제"],
+['s',"HPS의 혈청형과 주 발생 일령은?","<b>FAdV-C 혈청형 4</b>, <b>3~6주령 육계</b>"],
+['s',"HPS 심낭액의 성상은?","<b>투명한 황색</b> 액체"],
+['s',"GE의 혈청형과 병변은?","<b>FAdV-A 혈청형 1</b>, <b>근위 미란</b>·반점·출혈성 액체"],
+['d',"HPS 진단에서 주의할 점은?","심낭수종이 유용한 단서지만, <b>심낭수종 없이 간 괴사만</b> 보이는 사례도 있다."]
+]);
+
+D('EDS','Egg drop syndrome',
+"산란계가 탈색란을 낳다가 연각란·무각란·소란을 낳고 산란율이 떨어졌다. 다른 증상은 거의 없다.",
+[
+['s',"원인체의 과/속/종은?","<b>Adenoviridae / Atadenovirus / Duck adenovirus type 1</b>"],
+['s',"관련 숙주는?","<b>오리, 거위</b>"],
+['s',"다른 바이러스 질병과 비교한 계군 내 전파 속도는?","<b>느린 편</b>"],
+['s',"전파 경로는?","종계를 통한 <b>수직전파 후 수평전파</b>"],
+['s',"산란 초기에 감염되면?","<b>산란정점 미달 또는 지연</b>"],
+['s',"야외 부검 소견은?","내부 장기 육안병변이 <b>거의 없음</b>. 때때로 난소 미성숙, 수란관 위축"],
+['d',"혈청검사가 음성이어도 미감염으로 확정하면 안 되는 이유는?","<b>난계대 감염</b>된 개체는 산란을 시작해 증상이 나타나기 전까지 <b>항체가 검출되지 않을</b> 수 있다."],
+['s',"예방에서 강조한 접촉 관리 대상은?","<b>오리·거위·야생조류</b>"]
+]);
+
+D('AE','Avian encephalomyelitis (닭뇌척수염)',
+"1–2주령 병아리가 머리를 떨고 운동실조를 보이며, 다리를 절다가 관절로 몸을 지탱한다.",
+[
+['s',"원인체의 과/속과 유전체는?","<b>Picornaviridae / Tremovirus</b>, 비외피성 (+)ssRNA"],
+['s',"중화항체를 유도하는 단백질은?","<b>VP1</b>"],
+['s',"닭 외의 숙주 3가지는?","칠면조, 꿩, 메추라기"],
+['s',"종계·산란계의 산란 저하 양상과 폭은?","일시적 <b>V자형 5~10%</b> 저하, 보통 <b>2주 이내</b> 회복"],
+['s',"종계 감염란이 일으키는 문제 2가지는?","<b>난계대 전염</b>, <b>부화율 저하</b>"],
+['s',"감염 후 특징적 증상이 나타나지 않는 일령은?","보통 <b>2~3주령 이후</b> 감염"],
+['s',"육안 병변은?","대개 <b>뚜렷하지 않음</b>"],
+['s',"신경세포의 특징적 조직소견은?","<b>central chromatolysis</b>"],
+['d',"중추신경 외 조직소견 2가지를 쓰시오.","<b>췌장 림프소절 증가</b>, 선위·근위·심근 근육층의 <b>림프구 침윤</b>"],
+['s',"예방의 핵심은?","<b>종계 예방접종</b>과 모체 유래 보호"]
+]);
+
+D('Reo','Avian reovirus infection',
+"어린 육계가 한쪽 또는 양쪽 비절(hock)이 붓고 절뚝거리며 움직이지 않으려 한다.",
+[
+['s',"원인체의 과/속은?","<b>Reoviridae / Orthoreovirus</b>"],
+['s',"관련된 두 병명은?","<b>viral arthritis, tenosynovitis</b>"],
+['s',"주된 전파 방식은?","주로 <b>수평</b>, 수직도 가능"],
+['s',"농장 관리가 특히 중요한 이유는?","<b>환경 저항성이 높아서</b>"],
+['d',"관절 주변의 육안 병변을 3가지 이상 쓰시오.","건초·인대 부종, 점상출혈과 관절낭 삼출물, <b>힘줄 염증·파열</b>, 관절 연골 미란"],
+['d',"급성기와 만성기의 조직병변을 비교하시오.","급성기는 <b>염증세포 침윤·활막 증식</b>, 만성기는 <b>섬유화·관절 유착</b>"],
+['s',"만성화되면 관절은?","<b>굳어서</b> 움직이기 어려움"],
+['s',"세균성 관절염과 비교한 관절액 성상은? (기말 22장)","<b>맑고 점도가 낮다</b>"]
+]);
+
+D('MD','Marek disease (마렉병)',
+"12주령 닭이 한쪽 다리는 앞으로, 다른 다리는 뒤로 뻗은 채 엎드려 있다. 일부는 동공이 변형되고 홍채가 회색이다.",
+[
+['s',"MD의 세 가지 특징은?","말초신경·피부·내장의 <b>림프증식성 종양</b>, <b>면역억제</b>, <b>마비</b>"],
+['s',"강의에서 제시한 국내 주 발생 일령은?","<b>8~16주령</b>"],
+['d',"발생에 관여하는 요인을 4가지 이상 쓰시오.","바이러스 병원성, 닭의 <b>유전형질·일령</b>, <b>모체항체·백신</b>, 환경 스트레스, 다른 면역억제성 질병"],
+['s',"마비의 특징은?","<b>비대칭성 진행성</b> 마비"],
+['s',"미주신경이 침범되면?","<b>소낭 확장</b> 또는 호흡곤란"],
+['s',"눈 병변의 이름과 결과는?","<b>gray eye</b>(동공 변형), 광선 반응 저하·실명"],
+['d',"말초신경의 육안 소견을 서술하시오.","좌골·익하신경이 <b>종대</b>되고 <b>횡문이 소실</b>되며 회색·황색으로 변색된다."],
+['s',"피부 병변은?","<b>모낭 주변 결절</b>"],
+['d',"말초신경 병변의 A형과 B형을 구분하시오.","<b>A형</b>은 종양성 림프구 증식, <b>B형</b>은 작은 림프구·형질세포 침윤과 부종을 동반한 염증성 병변"],
+['s',"감별할 두 레트로바이러스 질병은?","ALV의 <b>lymphoid leukosis</b>, <b>REV</b>"],
+['s',"예방의 핵심은?","<b>백신</b>(차단방역·사양관리 병행)"]
+]);
+
+D('ALS','Avian leukosis/sarcoma',null,
+[
+['s',"원인체의 과/속은?","<b>Retroviridae / Alpharetrovirus</b>"],
+['s',"주된 전파 방식은?","<b>난계대 수직전파</b>(부화 중 조기 수평감염도 피해)"],
+['s',"가장 흔한 종양 형태와 발생 일령은?","<b>Lymphoid leukosis</b>, <b>16주령 이상</b>"],
+['s',"LL 종양세포의 계통은?","큰 <b>B 림프모구</b>"],
+['s',"LL 종양이 잘 생기는 장기 3곳은?","<b>간, 비장, F낭</b>"],
+['d',"LL에서 다리 마비가 생기는 기전은?","<b>신장 종대</b>가 <b>좌골신경을 압박</b>해서"],
+['d',"Erythroblastosis, Myeloblastosis, Myelocytoma, Hemangioma의 특징을 한 줄씩 쓰시오.","Erythroblastosis: <b>비장 종대·심한 빈혈</b>, 점상출혈 / Myeloblastosis: <b>간의 미만성 종대</b>·골수 침윤 / Myelocytoma: <b>골막·연골 주변</b> 종양 / Hemangioma: <b>혈액성 낭포</b>가 터져 출혈"],
+['s',"항원·항체 검사의 주 용도는?","<b>계군 모니터링</b>"],
+['s',"백신 현황은?","강의상 <b>효과적인 예방백신이 없다</b>"]
+]);
+
+D('RE','Reticuloendotheliosis (세망내피증)',null,
+[
+['s',"원인체의 과/속은?","<b>Retroviridae / Gammaretrovirus</b>"],
+['s',"자연숙주를 4가지 이상 쓰시오.","닭, 칠면조, 오리, 거위, 꿩, 메추라기"],
+['s',"일부 수직감염 개체가 바이러스를 계속 배출하는 이유는?","<b>면역관용</b> 상태"],
+['s',"강의에 소개된 과거 발생 원인은?","<b>오염된 백신</b>"],
+['s',"어린 일령 감염 시 나타나는 증후군은?","<b>Runt disease syndrome</b>(왜소병)"],
+['d',"왜소병의 특징을 3가지 이상 쓰시오.","증체 저하, <b>흉선·F낭 위축</b>, 체액성·세포성 면역 저하 → 2차 감염에 취약, 말초신경 손상·다리 마비"],
+['s',"날개 깃털 중간 부위의 발육 이상은?","<b>nakanuke</b> 병변"],
+['s',"선위의 병변은?","<b>선위염</b>, 선조직 주위 출혈"],
+['d',"F낭성 림프종과 비F낭성 림프종의 세포를 비교하시오.","F낭성은 <b>B 림프모구</b>(ALS의 LL과 유사), 비F낭성은 <b>CD8+ T세포</b> 유래 미성숙 세포"],
+['s',"왜소병의 면역기관 위축과 감별할 질병은?","<b>CIA</b>"]
+]);
+
+/* ----- 중간 표 ----- */
+T("표 1. 원인체 분류","빈칸을 눌러 확인",
+["질병","과","속","유전체·외피"],
+[
+["Fowl pox","{{Poxviridae}}","{{Avipoxvirus}}","외피 O, {{dsDNA}}, {{세포질}} 증식"],
+["IBD","{{Birnaviridae}}","{{Avibirnavirus}}","외피 X, {{2분절 dsRNA}}"],
+["CIA","{{Anelloviridae}}","{{Gyrovirus}}","외피 X, {{원형 ssDNA}}"],
+["FAdV","Adenoviridae","{{Aviadenovirus}}","외피 X, dsDNA"],
+["EDS","Adenoviridae","{{Atadenovirus}}","{{Duck adenovirus type 1}}"],
+["AE","{{Picornaviridae}}","{{Tremovirus}}","외피 X, (+)ssRNA"],
+["Reo","Reoviridae","{{Orthoreovirus}}","—"],
+["ALS","Retroviridae","{{Alpharetrovirus}}","—"],
+["RE","Retroviridae","{{Gammaretrovirus}}","—"]
+]);
+T("표 2. 조직소견으로 찍기","",
+["조직소견","질병"],
+[
+["호흡기 상피 합포체 + 핵내 봉입체","{{ILT}}"],
+["표피 과형성 + 세포질 Bollinger body","{{Fowl pox}}"],
+["간세포 핵내 봉입체","{{IBH (FAdV)}}"],
+["신경세포 central chromatolysis + 췌장 림프소절 증가","{{AE}}"],
+["뇌 혈관주위 세포침윤·신경아교세포증·신경괴사","{{ND}} (감별: HPAI·MD·AE)"],
+["골수 지방 대체 + 심한 흉선 위축","{{CIA}}"],
+["말초신경 종양성(A형)/염증성(B형) 병변","{{MD}}"],
+["큰 B 림프모구 종양, F낭","{{LL (ALS)}}"]
+]);
+T("표 3. FAdV 3대 질환","",
+["질환","혈청형","주 대상","핵심 병변"],
+[
+["IBH","—","{{어린 육계}}","간 종창·백색 괴사소, {{핵내 봉입체}}"],
+["HPS","{{FAdV-C 4형}}","{{3~6주령 육계}}","{{심낭 투명 황색액}} + 간 괴사"],
+["GE","{{FAdV-A 1형}}","—","{{근위 미란}}"]
+]);
+T("표 4. 종양성 질병 감별","",
+["","MD","ALS–LL","RE"],
+[
+["발생 일령","{{8~16주령}}","{{16주령 이상}}","어린 일령 조기 노출"],
+["신경","{{말초신경 종대·마비}}","없음({{신장 종대}}의 좌골신경 압박)","말초신경 손상·다리 마비"],
+["F낭","위축","{{F낭 종양}}","F낭성 림프종"],
+["종양세포","—","{{B 림프모구}}","F낭성 B / 비F낭성 {{CD8+ T}}"],
+["특이 소견","{{gray eye}}, 모낭 결절","—","{{nakanuke}}, 왜소병"],
+["주 전파","—","{{난계대}}","수직·수평, {{오염 백신}}"],
+["백신","{{있음(핵심)}}","{{효과적 백신 없음}}","감염원 관리"]
+]);
+T("표 5. 산란 저하 질병 구분","",
+["질병","산란·난질 소견","구별 단서"],
+[
+["EDS","{{탈색란}} → 연각·무각란·소란","다른 증상·육안병변 {{거의 없음}}"],
+["IB","물알·기형란·탈색란","어릴 때 감염 → {{false layer}}"],
+["AE","일시적 {{V자 5~10%}}","{{2주}} 내 회복, 병아리 머리 진전"],
+["aMPV","산란율·난질·{{부화율}} 저하","칠면조 안와하동 종창"],
+["ILT 만성형","산란 저하","{{혈담}}, 안면부종"]
+]);
+
+/* ===================== 기말 세균 ===================== */
+part('p2','Ⅱ','기말 — 세균성','16–24장');
+
+D('PD/FT','추백리 · 가금티푸스',
+"부화 3~4일 후부터 병아리가 열원 주위에 모여 졸고, 항문 주위에 석고 모양 흰 분변이 붙어 있다. 폐사는 2~3주령 안에 몰린다.",
+[
+['s',"진단명과 원인체는?","<b>추백리(Pullorum disease)</b>, <b>S. Pullorum</b>"],
+['s',"국내 법정전염병 분류는? (PD·FT 공통)","<b>제2종</b> 법정전염병"],
+['s',"SP·SG의 운동성과 혈청군은?","<b>비운동성</b>, <b>D group</b>(운동성 SE와 같은 군)"],
+['s',"공통 O항원은? 12항원 변이가 있는 쪽은?","<b>1, 9, 12</b> / <b>SP</b>"],
+['d',"SP와 SG를 생화학 성상으로 구분하시오.","SG는 <b>Dulcitol·Maltose 발효 O</b>, Ornithine 탈탄산 X. SP는 그 반대다. 둘 다 Lactose·Sucrose·Salicin은 발효하지 않는다."],
+['s',"감염 종계 암탉 종란의 최대 오염률은?","<b>33%</b>"],
+['s',"어린 병아리 간의 괴사소 크기는?","<b>2~4mm</b>"],
+['s',"FT 병아리 분변의 특징은?","<b>수양성 점액성 노란 설사</b>(칠면조는 초록빛)"],
+['s',"FT의 발병 일령과 감염 후 폐사 시기는?","<b>전 일령</b>, 감염 후 <b>5~10일</b>"],
+['s',"FT가 국내에서 처음 발생한 해는?","<b>1992년</b>"],
+['d',"만성 보균계(성계)의 병변을 쓰시오.","<b>기형난포</b>, 난관경색, 복막배란 → <b>복막염·유착</b>"],
+['s',"확진 방법은?","<b>SP/SG균 분리·동정</b>"],
+['d',"D group LPS ELISA의 한계와 보완법은?","<b>SE 항체도 검출</b>되므로, 양성 혈청은 <b>편모(flagella) 항원 ELISA</b>로 감별한다. SP/SG는 비운동성이라 편모가 없다."],
+['s',"방어에 중요한 면역은? 그 이유는?","<b>세포매개성 면역</b>(IFN-γ, T세포). 세포내 감염균이라서"],
+['d',"PD와 FT의 백신 정책을 비교하시오.","PD는 박멸 프로그램 대상이라 <b>백신을 쓰지 않는다</b>(test &amp; slaughter). FT는 <b>SG-9R 생백신</b>을 미감염 개체에 2회 접종한다. 보균계에 접종하면 폐사가 많아지고, 야외주를 완전히 막지는 못한다."],
+['s',"사람 감염 여부는?","<b>불가</b>(공중보건 중요성 없음)"],
+['s',"감별: 심장 흰 결절 / 간 결절 / 어린 일령 폐 병변은?","<b>MD 종양</b> / <b>Yersinia pseudotuberculosis</b> / <b>Aspergillus</b>"],
+['s',"방제 전략 5단계를 순서대로 쓰시오.","사양 개선 → 위생관리 → <b>Test &amp; slaughter</b> → 백신 → 항생제"]
+]);
+
+D('Paratyphoid','파라티푸스감염증',null,
+[
+['s',"정의상 원인체의 특징은?","SP/SG 이외의 <b>숙주 비의존성</b> 살모넬라"],
+['s',"대표 원인체 2가지는?","<b>S. Enteritidis(SE), S. Typhimurium(ST)</b>"],
+['s',"공중보건상 중요한 이유는?","사람 <b>식중독</b>"],
+['d',"in ovo 전파와 on ovo 전파를 구분하시오.","<b>in ovo</b>: 생식기 감염으로 알 내부가 오염된다. <b>on ovo</b>: 난각 표면의 오염균이 난황으로 침습한다(SE/ST)."],
+['s',"증상이 나타나는 일령과 폐사율은?","<b>2주령 이하</b>, <b>10~20%</b>"],
+['s',"성계의 감염 형태는?","<b>불현성 감염 보균계</b>"],
+['s',"보균 부위는?","<b>장, 담낭</b>"],
+['s',"국내에서 쓰는 백신은?","<b>SE 사균백신</b>뿐"],
+['s',"다리 질병을 보일 때 감별할 질병 4가지는?","Reovirus 관절염, MS, 대장균증, 포도상구균증"],
+['s',"SE/ST 외 혈청형의 확인 방법은?","<b>균 분리·동정</b>으로만"]
+]);
+
+D('APEC','대장균증 (Colibacillosis)',
+"기낭염이 있는 육계에서 심외막염, 간포막염, 복막염이 함께 보인다.",
+[
+['c',"원인 병원체(약어 포함)는?","<b>Avian pathogenic E. coli (APEC)</b>"],
+['s',"APEC은 병원성 대장균 중 어느 분류에 속하는가?","<b>ExPEC</b>(장관외 병원성 대장균)"],
+['s',"흔히 선행하는 질병 2가지는?","<b>IB, MG</b>(최근에는 원발성도 많음)"],
+['s',"MacConkey agar의 집락 색은?","<b>밝은 분홍색</b>"],
+['s',"IMViC 결과는?","Indole·MR <b>양성</b>, VP·Citrate <b>음성</b>"],
+['s',"국내 최다 O혈청형은?","<b>O78</b>(약 20%)"],
+['s',"TSH의 진단적 의미는?","<b>APEC 검출 분자지표</b>(패혈증·SHS 유래 20~50% vs 상재균 0~6%)"],
+['s',"K항원의 역할은?","<b>병원성</b> 관여, 장관 외 감염과 직접 연관"],
+['s',"가장 흔한 사망 원인 중 하나인 신생 병아리의 병형과 시기는?","<b>제대염·난황낭염</b>, 부화 후 <b>1주령 내외</b>"],
+['s',"도계검사에서 주로 발견되는 병형과 부위는?","<b>봉와직염(cellulitis)</b>, 하복부·대퇴부 피하"],
+['s',"SHS를 일으키는 선행 바이러스와 악화 요인은?","<b>aMPV, IBV</b> / 높은 <b>암모니아</b>"],
+['s',"체강 내 치즈양 삼출물(응고 난황 유사)을 보이는 병형은?","<b>Egg peritonitis(난황복막염)</b>"],
+['s',"대장균성 패혈증의 가장 흔한 유래는? 칠면조에서는?","<b>호흡기</b> / 칠면조는 <b>장관</b>(HEV 감염 후)"],
+['s',"패혈증 진행 단계는?","급성 패혈증 → 아급성 다발성 장막염 → 만성 육아종성 염증"],
+['s',"간·십이지장·맹장·장간막에 육아종을 만드는 병형은?","<b>Hjarre's disease</b>"],
+['s',"오리에서 유사한 병변을 보이는 질병은?","<b>리메렐라 감염증</b>"],
+['s',"진단에 혈청검사를 쓰는가?","<b>쓰지 않는다</b>"],
+['d',"병변별 감별 질병을 쓰시오 (급성 패혈증 / 심낭염 / 기낭염 / 관절).","급성 패혈증: <b>FC, FT</b> / 심낭염·복막염: Chlamydophila, Pasteurella, Streptococcus, Enterococcus / 기낭염: <b>Mycoplasma</b>, Chlamydophila / 관절: <b>Reo, MS</b>"],
+['d',"백신 전략과 한계를 서술하시오.","유행 혈청형 다가 불활화백신, <b>자가백신</b>을 권고한다. <b>동종 혈청형만</b> 방어하고 이종 교차방어는 어렵다."],
+['s',"국내 APEC 내성률이 가장 높은 약제는?","<b>ampicillin</b>(83.5%)"]
+]);
+
+D('FC','가금콜레라 (Fowl cholera)',
+"25주령 산란계가 고열 후 급사했다. 폐사 직전 벼슬·육수에 청색증이 있었고, 간이 커져 작은 백색 괴사소가 많다.",
+[
+['s',"원인체와 염색상 특징은?","<b>Pasteurella multocida</b>, 그람음성 <b>양단염색</b> 단간균"],
+['s',"닭과 칠면조에서 우점하는 아종은?","<b>multocida</b>(물새는 gallicida)"],
+['s',"협막항원 혈청형 5가지는?","<b>A, B, D, E, F</b>"],
+['s',"독력을 좌우하는 요소는?","<b>협막</b>(상실 = 독력 상실)"],
+['s',"전신 충혈과 패혈증성 쇼크를 일으키는 독소는?","<b>LPS 내독소</b>"],
+['s',"숙주 감수성 순서는?","<b>칠면조·거위·오리 &gt; 닭</b>"],
+['d',"연령과 감수성의 관계를 서술하시오.","<b>연령이 높을수록 감수성이 높다</b>. 16주령 이하는 저항성, 높은 폐사는 대부분 <b>19주령 이상</b> 산란계에서 생긴다."],
+['s',"다발 계절은?","<b>늦여름~겨울</b>"],
+['s',"난계대 전파가 있는가?","<b>없다</b>"],
+['s',"주요 전파원은?","<b>만성 감염된 조류</b>"],
+['s',"급성형 설사의 경과는?","초기 <b>수양성 백색</b> → 후기 <b>점액성 녹색</b>"],
+['d',"급성형의 육안 병변을 3가지 이상 쓰시오.","간 종대와 <b>다수의 백색 괴사소</b>, <b>심외막 지방 점상출혈</b>, 소장 궤양, 급성 화농성 폐렴, 난황 파괴 → 복막염"],
+['d',"만성형의 증상과 병변을 쓰시오.","육수·안와하동·흉골 점액낭·관절·발바닥 <b>부종</b>, 두개부·뇌막 화농성 염증 → <b>사경</b>. 병변은 국소적 황색 치즈양 화농성 염증이다."],
+['s',"배양 특성 3가지는?","<b>MacConkey 증식 X</b>, Blood agar <b>비용혈</b>, 5% 닭혈청 Dextrose Starch agar"],
+['s',"급성형 잠정진단에 쓰는 염색은?","간 병변 도말 <b>Wright 염색</b>"],
+['s',"급성형의 감별 질병은?","<b>HPAI, virulent ND</b>"],
+['d',"코라이자와 구분하는 방법은?","코라이자는 <b>상부호흡기에 국한</b>되고 <b>NAD가 필요</b>하다. 가금콜레라는 전신 패혈증을 일으킨다."],
+['s',"박테린에 흔히 쓰는 O혈청형은?","<b>1, 3, 4</b>"],
+['d',"박테린과 생균백신의 장단점을 비교하시오.","박테린은 <b>타 혈청형 교차방어가 안 된다</b>. 생균은 <b>교차방어가 되지만</b> 백신주가 폐사를 일으키거나 만성형으로 바뀔 수 있다."],
+['s',"보조제별 특징(오일 vs 수산화알루미늄)은?","오일은 심한 접종반응과 산란 저하, 수산화Al은 반응이 없어 산란 중 반복접종 가능"],
+['s',"역사적 의의는?","<b>파스퇴르</b>의 약독화 → 인류 최초의 현대적 백신"],
+['s',"국내 2000년 대규모 발생 사례는?","<b>천수만 가창오리</b>"]
+]);
+
+D('Coryza','전염성코라이자',
+"가을철 밀집사육 산란계에서 안면이 붓고 콧물이 나며 산란이 크게 떨어졌다. 폐사는 적다.",
+[
+['s',"원인체와 이전 이름은?","<b>Avibacterium paragallinarum</b>, 이전 Haemophilus paragallinarum"],
+['s',"병변 범위는?","비강·안와하동 등 <b>상부 호흡기</b>"],
+['s',"배양에 필요한 인자는?","<b>V-인자(NAD)</b>"],
+['d',"위성현상을 설명하시오.","Blood agar에서 NAD를 생산하는 <b>S. aureus 주변에만</b> 집락이 자라는 현상"],
+['s',"집락 모양은?","1.5mm <b>이슬방울 모양</b>, 무지갯빛(iridescent)"],
+['s',"가장 일반적인 혈청형 분류와 국내 유행형은?","<b>Page A, B, C</b> / 국내 <b>A, B형</b>"],
+['s',"다발 연령과 계절은?","<b>밀집사육 중추·성계</b>, <b>가을~겨울</b>"],
+['s',"산란 저하 폭은?","<b>10~40%</b>"],
+['s',"수탉의 특징적 증상은?","<b>벼슬 부종성 종창</b>, 안검부 종창 → 실명"],
+['s',"종창 부위 삼출물의 경과는?","장액성 → 점액성 → 만성 시 <b>치즈 모양</b>"],
+['s',"난계대 전파가 있는가? 회복 개체의 보균 기간은?","<b>없다</b> / 약 <b>2개월</b>"],
+['s',"국내 다발 사육 형태는?","<b>백세미(삼계)</b>, 재래식 산란계"],
+['s',"백신 유도 항체의 방어 기준(HI)은?","<b>1:5 이상</b>"],
+['s',"야외 진단 목적의 혈청검사를 하는가?","<b>하지 않는다</b>"],
+['s',"감별 질병 5가지는?","만성 FC, FP, CRD, SHS, <b>비타민 A 결핍증</b>"],
+['d',"박테린 접종 방법을 서술하시오 (시기·횟수·경로·지속).","산란 개시 4주 전인 <b>16주령부터 2회</b>, <b>피하·근육</b> 접종한다(비강·구강은 효과 없음). 면역은 약 <b>9개월</b> 지속된다."],
+['s',"박테린 제조에서 우수한 불활화제와 보조제는?","<b>티메로살</b>, <b>수산화알루미늄</b>"],
+['s',"자주 쓰는 치료제 2가지는?","<b>erythromycin, oxytetracycline</b>"]
+]);
+
+D('MG','Mycoplasma gallisepticum',
+"세포벽이 없는 세균에 의한 질병으로, 난계대 수직전파가 일어난다. 부검 시 치즈양 삼출물을 동반한 기낭염과 안와 부위 부종이 있다.",
+[
+['c',"원인체는? 닭과 칠면조에서의 병명은?","<b>M. gallisepticum</b> / 닭 <b>CRD</b>, 칠면조 <b>감염성 부비강염</b>"],
+['c',"조직병변으로 감염 정도를 판정하는 방법은?","<b>기관점막 두께</b>가 증가한 정도"],
+['s',"0.45μm 여과막을 통과하는 이유는?","직경 0.2~0.5μm로 <b>가장 작은 다형태성 세균</b>이라서"],
+['s',"집락 모양과 관찰 염색은?","<b>유두상 집락</b>, Giemsa → 암시야현미경"],
+['s',"페니실린이 듣지 않는 이유는?","<b>세포벽이 없어서</b>"],
+['s',"배지 조건은?","<b>콜레스테롤</b> 함유 배지 + 10~15% 돼지·말 혈청, 3~7일"],
+['s',"발생 일령은?","<b>4주령 이후</b>(초생추는 거의 없음)"],
+['s',"잠복기는?","<b>6~21일</b>"],
+['s',"NDV·IBV·대장균 복합감염 시의 병명은?","<b>CCRD</b>(complicated CRD)"],
+['s',"칠면조에서 보이는 신경증상은?","<b>사경, 후궁반장</b>(8~16주령)"],
+['s',"닭과 칠면조 중 증상이 더 심한 쪽은?","<b>칠면조</b>"],
+['s',"호흡기 점막의 조직소견은?","<b>섬모 탈락</b>, 림프구·형질세포 침윤, 림프 여포 과형성"],
+['d',"SPA, ELISA, HI를 비교하시오.","<b>SPA</b>: IgM 검출, 감염 7~10일 후 양성인 초기 검사. MS 감염·오일백신 계군에서 비특이 반응. <b>ELISA</b>: 혈청 모니터링에 널리 씀. <b>HI</b>: 위양성 재확인용으로 특이도는 높고 민감도는 낮다."],
+['s',"생백신 3가지와, 칠면조에 병원성이 있는 것은?","<b>F, ts-11, 6/85</b> / <b>F주</b>"],
+['s',"최근 상용화된 재조합 백신은?","<b>FP-MG</b> 재조합백신"],
+['s',"대표 치료제는?","<b>Tylosin</b>, Tetracycline계"],
+['s',"방제의 핵심은?","<b>청정 종계군 유지</b>(감염 종계 도태, 감염 부화란 폐기)"]
+]);
+
+D('MS','Mycoplasma synoviae',
+"종계에서 흉부 수포와 관절 주위 부종이 보이고, 계란 끝부분의 난각이 얇고 거칠다.",
+[
+['s',"MG와 달리 배양에 필요한 것은?","<b>NAD</b>"],
+['s',"전신 감염 시 대표 병변은?","<b>삼출성 활막염</b>, 건활막염, 활액낭염"],
+['s',"1970년 이후 더 빈번해진 병형은?","<b>호흡기질환</b>(대부분 무증상)"],
+['s',"급성형 발생 일령은 닭과 칠면조에서 각각?","닭 <b>4~16주령</b>, 칠면조 <b>10~24주령</b>"],
+['s',"MG와 비교한 수평전파 속도는?","<b>더 빠르다</b>"],
+['s',"산란기 감염 후 난계대 전파가 최고에 이르는 시점은?","<b>4~6주 후</b>"],
+['s',"흉골 부위 병변의 이름은?","<b>breast blisters</b>(흉부 수포)"],
+['s',"난각 이상의 이름과 비율은?","<b>egg shell apex abnormality</b>, 산란수의 <b>2~3%</b>"],
+['s',"칠면조의 주된 증상은?","<b>파행</b>(호흡기 증상은 보통 없음)"],
+['s',"초기 관절 삼출물의 성상은?","<b>점액성 크림색·회색</b> → 건락성"],
+['s',"생백신 이름과 효과는?","<b>MS-H</b>, 점안 후 3~4주에 방어, 40주 이상 지속, 난각 이상란 감소"],
+['s',"MS가 내성인 약제는?","β-lactam계, <b>erythromycin</b>"],
+['s',"관절염의 감별 대상은?","<b>Reovirus</b>, S. aureus, E. coli, Pasteurella, Salmonella"]
+]);
+
+D('Botulism','보툴리즘',
+"여름철 오리 농장에서 다리·날개·목이 마비되어 목을 앞으로 길게 늘어뜨린 개체가 많다. 부검 소견은 거의 없고 상부 소화관에서 구더기가 나왔다.",
+[
+['s',"별칭 2가지는?","<b>Limberneck</b>, Western duck sickness"],
+['s',"질병의 본질은?","C. botulinum 외독소(신경독)의 <b>섭취</b>로 생기는 중독"],
+['s',"주 원인 독소형은?","<b>C형</b>"],
+['d',"근육 마비의 기전을 서술하시오.","신경독이 말초신경 말단 세포막에 결합해 <b>아세틸콜린 방출을 억제</b>한다."],
+['s',"독소가 만들어지는 곳과 흡수되는 곳은?","생성은 <b>맹장</b>, 흡수는 <b>소장 상부</b>"],
+['s',"직접 사인은?","<b>심장·호흡 부전</b>"],
+['s',"육계에서 보이는 설사는?","<b>요산염</b>이 많은 설사"],
+['s',"다발 계절과 특히 중요한 축종은?","<b>여름</b>, <b>오리</b>"],
+['s',"균 분리가 진단에 도움이 안 되는 이유는?","자연계와 정상 닭 소화관에도 있는 흔한 균이라서"],
+['d',"확진 방법을 서술하시오.","이환 닭의 혈청·맹장·근위 세척액에서 <b>C형 독소를 검출</b>한다. <b>마우스</b>에 의심혈청만 접종한 군은 48시간 내 증상이 나타나고, <b>항독소혈청</b>을 함께 접종한 군은 나타나지 않으면 양성이다."],
+['s',"감별할 질병·원인 4가지는?","닭 <b>MD</b>, 오리 <b>가금콜레라</b>, <b>납중독</b>, 칠면조 <b>Monensin 중독</b>"],
+['s',"예방에서 가장 먼저 할 일은?","<b>사체 즉시 제거</b>(쥐, 곤충, 벌레 포함)"]
+]);
+
+D('UE','궤양성장염 (Ulcerative enteritis)',null,
+[
+['s',"원인체는?","<b>Clostridium colinum</b>"],
+['s',"처음 보고된 숙주와 당시 병명은?","<b>메추리</b>, quail disease"],
+['s',"감수성이 가장 높은 조류는?","<b>메추리</b>"],
+['s',"어린 일령 폐사율을 메추리와 닭으로 비교하시오.","메추리 <b>거의 100%</b>, 닭 <b>2~10%</b>"],
+['s',"닭에서 발생을 유발하는 콕시듐 종 2가지는?","<b>E. brunetti, E. necatrix</b>"],
+['d',"장과 간의 육안 병변을 쓰시오.","소장 출혈과 맹장을 포함한 <b>장 전반의 궤양·유착</b>(궤양은 둥글거나 렌즈상, 심하면 복막염). 간에 <b>황색 또는 검은색의 큰 괴사소</b>가 있고 비장이 비대하다."],
+['s',"균 분리에 더 좋은 장기는?","장관보다 <b>간, 비장</b>"],
+['s',"AGP 혈청진단 시 교차반응하는 균과 보완법은?","<b>C. perfringens A·C형</b> / <b>IFA 병용</b>"],
+['s',"감별 대상 3가지는?","<b>콕시듐증, 괴사성장염, 흑두병</b>"],
+['s',"재감염 감수성이 높은 개체는?","<b>항생제로 치료된 개체</b>(자연 회복 개체는 저항성)"]
+]);
+
+D('NE','괴사성장염 (Necrotic enteritis)',
+"깔짚을 재사용한 3주령 육계가 갑자기 침울해지며 1~2시간 안에 폐사한다. 소장에 가스가 차 있다.",
+[
+['s',"원인체와 독소형은?","<b>C. perfringens type A, C</b>"],
+['s',"모든 독소형이 분비하며 NE를 일으키는 독소는?","<b>α(CPA) 독소</b>"],
+['s',"최근 보고된 새로운 독소는?","<b>NetB</b>"],
+['s',"닭의 주 발생 일령은?","<b>2~5주령</b>"],
+['s',"병변 부위는?","<b>공장, 회장</b>(소장 국한)"],
+['s',"점막의 특징적 소견 명칭은?","<b>Turkish towel</b>(황·녹색 디프테리아성 막)"],
+['s',"간의 소견은?","비대, 회백색 괴사소, 담낭·담관 확장"],
+['s',"유발 요인을 3가지 이상 쓰시오.","<b>깔짚 재사용</b>, 고단백·발효성 탄수화물 사료, <b>콕시듐(E. brunetti, E. maxima)</b>, IBD 등 면역억제"],
+['s',"심급성형의 폐사율은?","<b>10~50%</b>"],
+['d',"백신 전략을 서술하시오.","<b>종계에 α toxin 백신</b>을 접종하면 모체이행항체가 약 <b>3주</b> 유지되어, NE가 많은 2~3주령 육계를 보호한다."],
+['s',"UE와 병변 부위를 구분하시오.","UE는 <b>원위 소장·맹장·간</b>, NE는 <b>공장·회장</b>"]
+]);
+
+D('GD','괴저성피부염 (Gangrenous dermatitis)',
+"IBD를 앓았던 6주령 육계의 가슴·날개·대퇴 피부가 붉게 붓고 털이 빠졌다. 누르면 소리가 난다.",
+[
+['s',"주 원인균은?","<b>Clostridium septicum</b>"],
+['s',"악화시키는 복합감염균은?","<b>C. perfringens</b>, <b>S. aureus</b>"],
+['s',"별칭 2가지는?","<b>악성부종</b>, 봉와직염"],
+['s',"누를 때 나는 소리를 무엇이라 하며, 원인은?","<b>염발음</b>, 피하의 <b>가스</b>"],
+['s',"다발 일령은 육계와 산란계에서 각각?","육계 <b>4~8주령</b>, 산란계 <b>6~20주령</b>"],
+['s',"선행 면역억제 질병 5가지는?","<b>IBD, CIA, RE, Reo, FAdV</b>"],
+['s',"꼬리·날개 깃털의 특징은?","feather pulp에 <b>혈액</b>이 차 있고 잘 부러짐"],
+['s',"C. septicum 집락의 용혈 양상은?","<b>β-용혈</b>"],
+['d',"항생제 치료만으로 부족한 이유와 예방법은?","2차 감염이 많아서다. 예방은 <b>면역억제성 질병 백신</b>, 환기, 바닥 건조, 상처 입은 개체 격리다."]
+]);
+
+D('Staph','포도상구균감염증',null,
+[
+['s',"질병의 성격은?","<b>기회감염성</b> 질병"],
+['s',"감염이 성립하는 조건을 3가지 이상 쓰시오.","피부 <b>창상</b>, <b>혈행성 전이</b>, 부리자르기·주사 등 인위적 창상, 갓 부화 병아리 <b>배꼽염</b>"],
+['s',"가금 병원성을 판단하는 효소 검사는?","<b>coagulase(+)</b>"],
+['s',"S. aureus 집락의 특징은?","황백색·황색, <b>β-용혈</b>"],
+['s',"가금 S. aureus와 관련 깊은 MLST type은?","<b>ST5</b>"],
+['s',"과거 국내 별명은?","<b>빠다리병</b>(배터리 케이지 철사)"],
+['s',"가장 흔한 병변은?","<b>관절염</b>·관절주위염·활막염"],
+['s',"성계의 발바닥 병변은?","<b>bumblefoot</b>"],
+['s',"주로 노계에서 생기는 병변 2가지는?","<b>골수염, 관절염</b>"],
+['s',"MD·IBD·CIA 복합감염 시 GD 병변의 특징은?","<b>날개 끝</b> 병변, <b>푸른색 변색</b>"],
+['d',"S. epidermidis와 감별하는 근거는?","S. epidermidis는 집락에 <b>색이 없고 비용혈성</b>이며 D-mannitol을 분해하지 않는다."],
+['d',"관절액 성상으로 세균성, 바이러스성, MS 관절염을 구분하시오.","세균성은 <b>화농성의 짙은 농양</b>, 바이러스성은 <b>맑고 점도가 낮다</b>. MS는 <b>중간</b>이다."],
+['s',"백신과 혈청검사는?","백신은 능동·수동 모두 <b>효과 없음</b>, 혈청검사는 <b>쓰지 않음</b>"]
+]);
+
+D('TB','조류결핵',
+"관리가 소홀한 노계군에서 식욕은 정상인데 점점 여위어 흉근이 위축되고 용골이 튀어나온 개체가 늘었다.",
+[
+['s',"원인체와 질병의 성격은?","<b>Mycobacterium avium</b>, <b>만성 소모성</b>"],
+['s',"염색 특성은?","<b>항산성·항알콜성</b>"],
+['s',"최적 배양 온도와 배양 기간은?","<b>39~45℃</b>, <b>3~4주</b>"],
+['s',"감수성인 소독제는?","<b>이온계 계면활성제</b>"],
+['s',"가금 중 감수성이 높은 축종과 낮은 축종은?","<b>닭·오리·거위</b>는 높고, <b>칠면조</b>는 낮다"],
+['s',"인수공통 여부는?","<b>인수공통</b>(주로 AIDS 환자)"],
+['s',"수직전파가 있는가? 토양 생존 기간은?","<b>없다</b> / <b>4년 이상</b>"],
+['s',"뼈·관절 병변에 따른 증상은?","<b>편측성 파행</b>, 마비"],
+['s',"외관상 건강한 개체가 급사하는 이유는?","간·비장 결핵결절이 커져 <b>파열 → 내부출혈</b>"],
+['s',"결절이 주로 생기는 장기 4곳은?","<b>간, 비장, 장, 골수</b>"],
+['s',"결절의 구조는?","1~2mm 섬유막 + 노란 치즈 모양 <b>건락괴사</b>"],
+['d',"튜버클린 검사 방법과 판정을 서술하시오.","한쪽 <b>육수</b>에 tuberculin 0.05~0.1mL를 접종하고 <b>48시간 후</b> 반대편과 비교한다. <b>2배 이상 종창</b>이면 양성이다. 정확도는 약 80%이고, 감염 극초기나 후기에는 음성이 나올 수 있다."],
+['s',"더 유용한 혈청검사는?","<b>HA/HI</b>(ELISA는 거의 쓰지 않음)"],
+['s',"육아종성 결절의 감별 질병 5가지는?","추백리, 가금티푸스, 아스퍼질러스증, 마렉병, 백혈병"],
+['s',"상재 농장의 관리 방법은?","이온성 계면활성제 소독, <b>All-in·All-out</b>"]
+]);
+
+D('ORT','ORT 감염증',
+"겨울철 4주령 육계에서 콧물과 증체 저하가 나타났다. 복부 기낭에 거품 섞인 흰색·황색 삼출물이 있다.",
+[
+['s',"원인체와 과는?","<b>Ornithobacterium rhinotracheale</b>, Flavobacteriaceae"],
+['s',"형태적 특징은?","그람음성 <b>다형태성</b> 간균"],
+['s',"자라지 않는 배지는?","<b>MacConkey</b>, Endo, Gassner agar"],
+['s',"집락의 용혈 양상은?","대개 <b>비용혈성</b>"],
+['s',"혈청형 수와 주 혈청형은?","<b>18종(A~R)</b>, 주로 <b>A형</b>"],
+['s',"CELA에서 고병원성의 기준은?","계태아 폐사율 <b>60% 이상</b>"],
+['s',"병원성이 더 강한 연령과 다발 계절은?","<b>성계</b>, <b>겨울</b>"],
+['s',"수직전파가 있는가?","<b>없다</b>(가능성만 추정)"],
+['s',"육계 다발 일령과, 안면부종·뇌내감염 시 폐사율은?","<b>3~6주령</b> / 안면부종 2~10%, 뇌내감염 <b>20%</b>"],
+['s',"노령 가금의 특징적 증상은?","뇌내감염에 따른 <b>신경증상</b>"],
+['s',"육용종계에서 영향이 없는 지표는?","<b>수정률, 부화율</b>"],
+['s',"항원적으로 연관이 깊은 균은?","오리 <b>Riemerella anatipestifer</b>"],
+['d',"ELISA 항원 두 가지의 차이를 서술하시오.","Boiled extract 항원은 <b>혈청형 특이</b> 항체만 검출한다. SDS 추출 <b>OMP 항원</b>은 혈청형과 무관하게 교차반응해 대부분의 ORT 항체를 검출한다."],
+['s',"권장되는 백신 접종 방식은?","<b>LK</b>(생균 후 불활화)"],
+['s',"국내 백신 현황은?","<b>허가된 시판 백신이 없다</b>"],
+['s',"감별 대상 3가지는?","<b>대장균증, 가금콜레라, 전염성코라이자</b>"]
+]);
+
+/* ===================== 진균 ===================== */
+part('p3','Ⅲ','기말 — 진균성','25–26장');
+
+D('Aspergillosis','아스퍼질러스증',
+"부화장에서 갓 나온 병아리들이 집단으로 목을 길게 빼고 입을 벌려 숨쉰다. 이상 호흡음은 없다.",
+[
+['s',"주 원인체는?","<b>Aspergillus fumigatus</b>"],
+['s',"부화 직후 발생 시의 병명은?","<b>brooder pneumonia</b>(부화기 폐렴)"],
+['s',"국소감염 시 대표 병변과 부위는?","<b>기낭·폐</b>의 <b>노란 결절</b>(1~5mm 육아종)"],
+['s',"배지와 배양 온도는?","<b>SDA</b>, 25~37℃(진단 시 <b>27℃·37℃</b>)"],
+['s',"동정에 유용한 균사의 특징은?","<b>격막(septum)</b>, 대나무 마디 모양·곁가지"],
+['s',"조직 내 확인에 쓰는 염색 2가지는?","<b>PAS, GMS</b>"],
+['s',"농장에서 주로 쓰는 소독제는?","<b>페놀계</b>"],
+['s',"분생자 직경은?","<b>3μm</b>"],
+['s',"노란 결절이 생기기까지 걸리는 최소 시간은?","<b>72시간</b>"],
+['s',"급성형과 만성형의 발병 양상은?","급성은 어린 병아리 <b>집단발병</b>, 만성은 성계 <b>개체발병</b>"],
+['s',"감염 개체 사이의 수평전파는?","<b>없다</b>(환경 노출로 발생)"],
+['s',"신경계 감염 시 증상과 뇌 병변은?","<b>사경</b>·평형 이상. 뇌에는 <b>결절이 생기지 않고</b> 염증성 괴사"],
+['s',"기관 점막에 노란 건락성 플러그를 만드는 종은?","<b>A. flavus</b>"],
+['s',"A. flavus 독소 중 가장 강력하며 오리가 민감한 것은?","aflatoxin <b>B1</b>"],
+['d',"IB·ILT와 호흡 양상이 다른 이유를 서술하시오.","IB·ILT는 병변이 주로 <b>기관</b>에 있어 이상 호흡음이 들린다. 아스퍼질러스증은 주로 <b>폐</b>에 있어 호흡음 없이 호흡곤란만 보인다."],
+['s',"가장 현실적이고 정확한 진단법은? 혈청검사는?","<b>조직검사</b> / 비특이반응이 많아 <b>의미 없음</b>"],
+['s',"어린 일령 급사·호흡곤란 시 감별할 난계대 질병은?","<b>SP, FAdV</b>"],
+['s',"발증 병아리의 처치는?","치료법이 없어 <b>도태</b>"],
+['s',"깔짚 관련 국내 발생 원인은?","<b>버섯 재배 목재</b>의 부적절한 소독"]
+]);
+
+D('Candidiasis','칸디다증',
+"장기간 항생제를 먹인 육계의 소낭 점막이 두꺼워지고, 쉽게 벗겨지는 흰 위막으로 덮여 있다.",
+[
+['s',"주 원인체는?","<b>Candida albicans</b>"],
+['s',"병변이 생기는 상부 소화기관은?","구강, 식도, <b>소낭</b>, 선위"],
+['s',"항생제 장기 투여로 생기는 발병 기전의 이름은?","<b>균교대증</b>"],
+['s',"발생 요인을 4가지 이상 쓰시오.","부적절한 위생, 과밀사육, 영양 결핍, 면역 저하, 장기 항생제"],
+['s',"송아지 혈청을 넣고 배양할 때 보이는 구조는?","<b>germ tube</b>"],
+['s',"오래된 배양액에서 보이는 구조와 잘 관찰되는 배지는?","<b>chlamydospore</b>, Cornmeal-Tween 80 agar"],
+['s',"진단용 배지는?","<b>클로람페니콜 첨가 SDA</b>"],
+['d',"칸디다증으로 진단하는 조건을 서술하시오.","정상 조직에서도 분리되므로, 병변부 1차 배양에서 효모가 <b>고농도로 증식</b>할 때만 진단한다."],
+['s',"조직에서 함께 보이는 두 형태는?","<b>균사형 + 효모형</b>(hyphae와 pseudohyphae 혼재)"],
+['s',"pseudohyphae란?","길쭉한 효모 모양 세포가 <b>사슬</b>로 이어진 것"],
+['s',"치료제 2가지는?","<b>nystatin</b>, laurylsulfate (황산동도 유용)"],
+['s',"사료보다 음수 투여가 효과적인 이유는?","발증 개체는 <b>음수량이 늘기</b> 때문"],
+['s',"과거 병명은?","<b>moniliasis</b>"]
+]);
+
+/* ===================== 오리 ===================== */
+part('p4','Ⅳ','오리질병','');
+
+D('Overview','오리질병 개관',null,
+[
+['s',"국내 가금질병의 주요 유입원과 주요 전파원은?","유입원 <b>야생 물새</b>, 전파원 <b>오리</b>"],
+['s',"오리의 부화 기간과 육용오리 사육 기간은?","부화 <b>28일</b>, 사육 약 <b>45일</b>"],
+['s',"국내 H5 HPAI 중 농장 발생이 가장 많았던 차수는?","<b>6차('16/17)</b>, 농장 419곳"]
+]);
+
+D('DH','오리 바이러스성 간염',
+"10일령 새끼오리가 무리에서 떨어져 웅크리다가 발을 차는 경련을 하고, 머리를 뒤로 젖힌 채 수 시간 안에 폐사한다.",
+[
+['s',"원인체의 과/속과 외피 유무는?","<b>Picornaviridae / Avihepatovirus</b>, <b>외피 없음</b>"],
+['s',"법정전염병 분류는?","<b>제2종</b>"],
+['s',"국내 우세 혈청형은?","<b>3형</b>"],
+['s',"DHV-2, DHV-3은 어느 과인가?","<b>Astroviridae</b>"],
+['s',"진단 PCR 표적 부위와 중화항체 유도 단백질은?","<b>3D</b> / <b>VP1</b>"],
+['s',"환경 저항성과 불활화 소독제는?","<b>강함</b> / <b>5% 페놀</b> 등"],
+['s',"자연감염 일령은?","<b>3주령 이하</b>"],
+['s',"1주령 미만의 폐사율은?","<b>95% 이상</b>"],
+['s',"폐사 직전의 자세는?","<b>후궁반장</b>"],
+['s',"간의 육안 소견은?","<b>간 종대</b>, <b>점상·반상 출혈</b>"],
+['d',"1형과 3형의 조직병변을 비교하시오.","1형은 급성으로 <b>간세포 괴사</b>, 3형은 비교적 만성으로 <b>담관상피세포 증식</b>이 광범위하다."],
+['s',"난계대 전파가 있는가? 회복 오리의 배출 기간은?","<b>없다</b> / <b>8주 이상</b>"],
+['s',"후궁반장이 비슷한 질병과 감별점은?","<b>Aflatoxicosis</b>, DH는 간 <b>점상·반상 출혈</b>로 구분"],
+['s',"상승작용을 하는 병원체는?","Chlamydia psittaci, 인플루엔자 바이러스"],
+['d',"국내 백신의 변천을 서술하시오.","계태아 순화 <b>1형 단일생백신</b>(-196℃ 보관, 3형 교차방어 낮음)으로 피해가 줄었으나 3형이 출현했다. 이후 <b>1&amp;3형 혼합생백신</b>(동결건조, 2018년 허가)이 나왔다."]
+]);
+
+D('RA','리메렐라 감염증',
+"3주령 오리가 머리를 흔들고 다리를 차며 녹색 설사를 한다. 심외막·간·기낭이 섬유소성 포막으로 덮여 있다.",
+[
+['s',"원인체와 과거 병명은?","<b>Riemerella anatipestifer</b>, <b>집오리패혈증</b>"],
+['s',"과(family)는?","<b>Flavobacteriaceae</b>"],
+['s',"염색과 형태상 특징은?","그람음성, <b>양단염색</b>, 아포 X, 협막(India ink)"],
+['s',"자라지 않는 배지는?","<b>MacConkey</b>"],
+['s',"혈청형 수, 분류법, 국내 유행형은?","<b>21종</b>, <b>AGP</b>, 국내 <b>1형·7형</b>"],
+['s',"감수성이 매우 높은 일령은?","<b>5주령 미만</b>"],
+['s',"특징적 감염 경로는?","<b>발바닥 창상</b>"],
+['s',"병원성 확인 시험법은?","<b>CELA</b>(계태아치사시험법)"],
+['s',"뇌의 병변은?","<b>섬유소성 뇌막염</b>"],
+['s',"저항성인 항생제 계열은?","<b>aminoglycoside</b>(gentamicin, kanamycin), polymyxin B"],
+['d',"대장균증과 감별하는 방법을 서술하시오.","간·심장 포막 병변은 매우 비슷하다. 리메렐라는 <b>신경증상이 있고 MacConkey에서 자라지 않는다</b>. 대장균은 신경증상이 없고 MacConkey에서 자란다."],
+['s',"살모넬라증과의 감별점은?","간 괴사반점, <b>MacConkey 증식</b>"],
+['s',"예방이 어려운 이유는?","혈청형이 다양하고 <b>이종 간 교차방어가 낮다</b>"],
+['s',"국내 신규 백신과 종오리 접종 시 보호 기간은?","<b>1·2형 생균백신</b>(2019, 음수) / 모체항체로 <b>2~3주령</b>까지"]
+]);
+
+D('DVE','오리 바이러스성 장염',
+"봄철 종오리가 빛을 피해 어두운 곳으로 숨고, 출혈성 설사를 한다. 폐사한 수컷은 페니스가 나와 있다.",
+[
+['s',"별칭과 원인체는?","<b>duck plague(오리페스트)</b>, <b>Anatid herpesvirus 1</b>"],
+['s',"유전체와 외피 유무는?","<b>dsDNA</b>, <b>외피 있음</b>"],
+['s',"법정전염병 분류는?","<b>제2종</b>"],
+['s',"혈청학적 특징은?","병원성은 달라도 <b>혈청형은 하나</b>"],
+['s',"감수성 일령과, 더 심하게 앓는 쪽은?","<b>7일령부터 모든 연령</b>, <b>성숙한 오리</b>가 더 심함"],
+['s',"발병률이 높은 시기는?","<b>3~6월</b>(8·9월 한여름 제외 연중)"],
+['s',"빛에 대한 반응은?","<b>빛에 과민</b> → 어두운 곳을 찾음"],
+['s',"폐사한 성숙 수컷의 소견은?","<b>페니스 노출</b>"],
+['s',"식도·총배설강 점막의 병변은?","<b>띠 모양 괴사</b>"],
+['s',"만성형의 자세는?","복수 → <b>펭귄 자세</b>"],
+['s',"분리에 쓰는 오리배아 부위는?","9~14일령 오리배아 <b>CAM</b>"],
+['d',"AI와 감별하는 임상 특징은?","설사·고열·산란 저하는 비슷하지만, DVE는 <b>호흡기 증상과 청색증이 없다</b>."],
+['d',"리메렐라와 육안병변으로 구분하시오.","DVE는 <b>간 출혈·백색 반점, 총배설강 괴사</b>, 리메렐라는 <b>간·심장 포막</b>"],
+['s',"백신 접종 방법은?","주로 <b>종오리</b>, 2주령 이상 피하·근육, <b>매년 재접종</b>"]
+]);
+
+/* ===================== 기생충 ===================== */
+part('p5','Ⅴ','기생충질병','');
+
+D('Coccidiosis','닭 콕시듐증',
+"3주령 육계에서 선혈변이 나오고, 부검하니 맹장이 출혈로 붉게 부어 있다.",
+[
+['s',"원인 종은?","<b>Eimeria tenella</b>"],
+['s',"병변이 심한 3종은?","<b>E. tenella, E. brunetti, E. necatrix</b>"],
+['s',"기생 위치는?","소장·대장의 <b>상피세포 내</b>"],
+['s',"포자형성 oocyst 1개의 sporozoite 수는?","<b>8개</b>(sporocyst 4 × 2)"],
+['s',"생활사의 세 단계는?","무성생식(schizogony) → 유성생식(gametogony) → <b>포자생식(sporogony, 체외)</b>"],
+['s',"포자형성을 유도하는 용액과 조건은?","<b>2~4% 중크롬산칼륨</b>, 25~28℃, 약 72시간"],
+['s',"oocyst가 소독제에 강한 이유는?","<b>2중 벽</b>의 외막"],
+['s',"숙주 특이성과 종 특이성은?","<b>닭에만</b> 감염. 면역은 <b>종 특이적</b>이라 다른 종에는 감수성"],
+['s',"잠복기와 oocyst 대량 배출 시기는?","약 <b>5일</b> / 감염 후 <b>6~10일</b>"],
+['s',"급성형을 일으키는 종 2가지는?","<b>E. tenella, E. necatrix</b>"],
+['s',"만성형의 특징적 분변은?","<b>육아변</b>(오렌지빛 변)"],
+['s',"국내에서 검출 빈도가 가장 높은 종은?","<b>E. acervulina</b>"],
+['s',"방어에 중요한 면역은?","<b>세포성 면역</b>"],
+['s',"분변 진단법은?","<b>포화식염수(33% NaCl) 부유법</b>, 종특이 PCR"],
+['s',"효과적인 백신의 종류와 접종 경로는?","<b>생독(약독화) 백신</b>, 병아리 구강 또는 18일령 종란"],
+['s',"항콕시듐제 중 ionophore를 2가지 이상 쓰시오.","lasalocid, <b>monensin</b>, salinomycin"]
+]);
+
+D('Histomoniasis','히스토모나스증 (흑두병)',
+"칠면조가 노란 변을 보고 머리가 청색증을 띠며 80% 이상 폐사했다. 맹장벽이 두꺼워지고 치즈양 삼출물이 차 있다.",
+[
+['s',"원인체는?","<b>Histomonas meleagridis</b>"],
+['s',"두 가지 병명은?","<b>black head disease</b>, infectious hepatoenteritis"],
+['s',"주로 침범하는 두 장기는?","<b>맹장, 간</b>"],
+['s',"내강형의 특징은?","<b>편모 1개</b>(조직형은 편모 없음)"],
+['s',"중간숙주와 accessory 숙주는?","<b>닭 맹장충(Heterakis gallinarum)</b> / <b>지렁이</b>"],
+['s',"칠면조와 닭의 병형 차이는?","칠면조 <b>급성</b>(폐사율 80~100%) / 닭 <b>만성</b>"],
+['s',"간의 전형적 병변은?","불규칙 원형 <b>1~2cm 괴사반</b>"],
+['s',"닭에서 혈변을 보일 때 감별할 질병은?","<b>콕시듐증</b>"],
+['s',"조직 진단 염색은?","<b>PAS</b>"],
+['d',"예방법을 서술하시오.","<b>맹장충·지렁이 구충</b>이 가장 효과적이다. 닭을 키우던 계사에 칠면조를 들이지 않는다. 유용한 백신은 <b>아직 없다</b>."]
+]);
+
+D('Leucocytozoonosis','류코사이토준병',
+"여름철 산란계의 벼슬이 창백하고, 산란이 멈추며 연란이 나온다. 피를 토하며 폐사하는 개체도 있다.",
+[
+['s',"주요 증상 2가지는?","<b>심한 빈혈, 각혈</b>"],
+['s',"생활사에 필요한 숙주 2가지는?","조류(무성·유성생식), <b>흡혈곤충</b>(포자기)"],
+['s',"닭에 감염하는 종과 매개체는?","<b>L. caulleryi</b>, <b>등에모기(Culicoides)</b>"],
+['s',"오리·거위 감염 종과 매개체는?","<b>L. simondi</b>, <b>흑파리(Simulium)</b>"],
+['s',"칠면조 감염 종은?","<b>L. smithi</b>"],
+['s',"오리에서 호흡부전이 생기는 기전은?","<b>폐 모세혈관 폐쇄</b>"],
+['s',"진단 염색은?","<b>Giemsa</b>(혈액·장기 도말)"],
+['s',"가장 중요한 예방법은?","<b>흡혈곤충 방제</b>"],
+['s',"L. caulleryi 재조합 백신은?","<b>rR7</b>(oil-adjuvanted)"],
+['s',"예방적으로 쓰는 약제 2가지는?","<b>pyrimethamine, sulfadimethoxine</b>"]
+]);
+
+/* ----- 기말 표 ----- */
+part('t2','표','기말 표 채우기','빈칸 누르면 정답');
+T("표 6. 세균 배양·염색 특성","",
+["균","그람/형태","MacConkey","용혈","특이 조건"],
+[
+["S. Pullorum/Gallinarum","음성 간균, {{비운동성}}","증식 O","—","선택배지 BG, SS agar"],
+["APEC","음성 간균","{{O (분홍)}}","대개 {{비용혈}}","IMViC ++−−"],
+["P. multocida","음성, {{양단염색}}","{{X}}","{{비용혈}}","5% 닭혈청 Dextrose Starch"],
+["Av. paragallinarum","음성, 양단염색","—","—","{{NAD(V-factor)}} → {{위성현상}}"],
+["MG / MS","{{세포벽 X}}","—","—","MG: 콜레스테롤+혈청 / MS: + {{NAD}}"],
+["S. aureus","양성 구균","—","{{β-용혈}}","{{coagulase(+)}}"],
+["C. septicum","양성 간균, 혐기","—","{{β-용혈}}","아포 형성"],
+["M. avium","{{항산성}}","—","—","{{39~45℃}}, 3~4주"],
+["ORT","음성, {{다형태성}}","{{X}}","비용혈","증식 느림"],
+["R. anatipestifer","음성, 양단염색","{{X}}","대부분 X","5% CO2, 48~72h"]
+]);
+T("표 7. SP vs SG","",
+["항목","S. Pullorum","S. Gallinarum"],
+[
+["Dulcitol·Maltose 발효","{{X}}","{{O}}"],
+["Ornithine decarboxylation","{{O}}","{{X}}"],
+["O항원 12 변이","{{있음}}","{{없음}}"],
+["발병 일령","{{어린 병아리(2~3주 이내)}}","{{전 일령}}"],
+["특징적 분변","{{석고 모양 흰 분변}}","{{노란 수양성 설사}}"],
+["백신","{{X (박멸)}}","{{SG-9R 생백신}}"]
+]);
+T("표 8. MG vs MS vs E. coli 임상 비교 (+ 개수)","강의 표 그대로",
+["임상증상","MG","MS","E. coli"],
+[
+["호흡기(기낭염 등)","{{+++}}","{{+}}","{{+++}}"],
+["산란저하","{{++}}","{{+}}","{{++}}"],
+["난각이상","{{+}}","{{++}}","{{+/-}}"],
+["관절이상","{{+/-}}","{{++}}","{{+}}"],
+["폐사증가","{{++}}","{{+}}","{{+++}}"]
+]);
+T("표 9. Clostridium 질병 4종","",
+["질병","원인체","핵심 특징"],
+[
+["Botulism","{{C. botulinum (C형 독소)}}","{{Limberneck}}, 병변 거의 없음, 여름·오리"],
+["Ulcerative enteritis","{{C. colinum}}","{{메추리}}, 장 궤양 + 간 괴사소"],
+["Necrotic enteritis","{{C. perfringens A·C}}","{{공장·회장}}, {{Turkish towel}}"],
+["Gangrenous dermatitis","{{C. septicum}} ± CP·S. aureus","피하 가스 → {{염발음}}, 면역억제 동반"]
+]);
+T("표 10. C. perfringens 독소형","",
+["Type","α","β","ε","ι"],
+[
+["A","{{+}}","{{−}}","{{−}}","{{−}}"],
+["B","+","{{+}}","{{+}}","−"],
+["C","+","{{+}}","{{−}}","−"],
+["D","+","−","{{+}}","−"],
+["E","+","−","−","{{+}}"]
+]);
+T("표 11. 콕시듐 7종","",
+["종","기생 부위","병변·분변","병원성"],
+[
+["E. tenella","{{맹장}}","출혈, {{선혈변}}","{{강}}"],
+["E. necatrix","{{소장 중하부}}","출혈, 점액혈변","{{강}}"],
+["E. brunetti","{{소장 하부·직장}}","점상출혈, 점액혈변","{{강}}"],
+["E. maxima","{{소장 중부}}","백색반점, oocyst {{가장 큼}}","{{중}}"],
+["E. acervulina","{{십이지장·소장 상부}}","백색반점·점상출혈, 국내 {{최다}}","{{중}}"],
+["E. mitis","{{소장 하부}}","점액설사, oocyst {{구형}}","{{약}}"],
+["E. praecox","{{소장 상부}}","백색반점, 점액설사","{{약}}"]
+]);
+T("표 12. 콕시듐증 vs 괴사성장염","",
+["구분","콕시듐증","괴사성장염"],
+[
+["원인체","{{Eimeria 원충}}","{{C. perfringens}}"],
+["장관 내 존재","{{항상 존재하지 않음}}","{{장내 정상세균}}"],
+["발병 요인","{{충란 섭취}}","{{장점막 손상}}"],
+["병변 부위","{{소장·대장}}","{{소장}}"],
+["간 병변","{{없음}}","{{간 색깔 변화}}"]
+]);
+T("표 13. Leucocytozoon 3종","",
+["종","숙주","매개체"],
+[
+["L. caulleryi","{{닭}}","{{등에모기 (Culicoides)}}"],
+["L. simondi","{{오리·거위}}","{{흑파리 (Simulium)}}"],
+["L. smithi","{{칠면조}}","{{흑파리}}"]
+]);
+T("표 14. 오리 3대 질병 비교","",
+["","DH","리메렐라","DVE"],
+[
+["원인체","{{Avihepatovirus}}","{{R. anatipestifer}}","{{Anatid herpesvirus 1}}"],
+["주 일령","{{3주령 이하}}","{{5주령 미만}}","{{7일령~ 전 연령 (성숙 오리 심각)}}"],
+["신경·자세","{{후궁반장}}","머리 흔듦·{{다리 차기}}","후궁반장·진전, 빛 과민"],
+["핵심 병변","간 {{점상·반상 출혈}}","{{섬유소성 포막}}","식도·총배설강 {{띠 모양 괴사}}"],
+["법정전염병","{{제2종}}","—","{{제2종}}"],
+["국내 백신","{{1&3형 혼합생백신}}","{{1·2형 생균 (2019)}}","종오리 생백신"]
+]);
+T("표 15. 백신 정리","",
+["질병","백신 / 상황"],
+[
+["추백리","{{사용 X (test & slaughter)}}"],
+["가금티푸스","{{SG-9R 생백신}}"],
+["파라티푸스 (국내)","{{SE 사균백신}}"],
+["대장균증","{{자가백신}} (다가 불활화)"],
+["가금콜레라","박테린 O혈청형 {{1, 3, 4}} / 생균은 교차방어 O"],
+["코라이자","박테린 {{16주령부터 2회}}, 면역 {{9개월}}"],
+["MG","생백신 {{F, ts-11, 6/85}}, FP-MG 재조합"],
+["MS","{{MS-H}}"],
+["괴사성장염","{{α toxin 백신 (종계)}}"],
+["포도상구균","{{효과 X}}"],
+["조류결핵","{{거의 사용 X}}"],
+["ORT","국내 {{허가 백신 없음}}"],
+["콕시듐증","{{생독(약독화) 백신}}"],
+["흑두병","{{백신 없음}}"],
+["류코사이토준병","{{rR7 재조합 백신}}"]
+]);
+T("표 16. 특이 진단법","",
+["질병","진단법"],
+[
+["가금콜레라 (잠정)","간 도말 {{Wright 염색}}"],
+["보툴리즘","{{독소 검출}} + {{마우스 접종(항독소 중화)}}"],
+["조류결핵","{{육수 튜버클린, 48h, 2배}}"],
+["MG/MS 확인","SPA → ELISA → {{HI}}"],
+["아스퍼질러스증","{{조직검사 (PAS·GMS)}}"],
+["칸디다증","병변 1차 배양에서 {{고농도 증식}}일 때만"],
+["콕시듐증","{{포화식염수 부유법}}"],
+["류코사이토준병","{{Giemsa 혈액 도말}}"],
+["리메렐라 혈청형","{{AGP}}"]
+]);
+T("표 17. 일령·계절 숫자","",
+["질병","일령 / 계절"],
+[
+["추백리","폐사 {{2~3주}} 이내"],
+["파라티푸스","{{2주령 이하}}, 폐사 10~20%"],
+["가금콜레라","{{19주령↑}} 다발, {{늦여름~겨울}}"],
+["코라이자","{{가을~겨울}}"],
+["MG","{{4주령}} 이후"],
+["MS (닭 급성형)","{{4~16주령}}"],
+["보툴리즘","{{여름}}"],
+["괴사성장염","{{2~5주령}}"],
+["괴저성피부염 (육계)","{{4~8주령}}"],
+["ORT (육계)","{{3~6주령}}, {{겨울}}"],
+["DH","{{3주령 이하}}"],
+["리메렐라","{{5주령 미만}}"],
+["DVE","{{3~6월}} 다발"]
+]);
+T("표 18. 전파 O/X","",
+["질병","난계대(수직) 전파"],
+[
+["추백리","{{O (종란 최대 33%)}}"],
+["파라티푸스","{{O (in ovo + on ovo)}}"],
+["대장균증","{{O}}"],
+["가금콜레라","{{X}}"],
+["코라이자","{{X}}"],
+["MG / MS","{{O}}"],
+["조류결핵","{{X}}"],
+["ORT","{{X}}"],
+["아스퍼질러스증","{{X (수평전파도 X)}}"],
+["DH","{{X}}"]
+]);
+
+/* ===================== 종합 ===================== */
+part('p6','Ⅵ','종합 서술','범위를 넘나드는 비교');
+D('종합','',null,
+[
+['d',"범위 안에서 핵내 봉입체를 보이는 질병 2가지와 세포질 봉입체를 보이는 질병 1가지를 쓰시오.","핵내 = <b>ILT, FAdV-IBH</b> / 세포질 = <b>Fowl pox</b>(Bollinger body)"],
+['d',"MacConkey agar에서 자라지 않는 세균 3가지를 쓰시오.","<b>P. multocida, ORT, R. anatipestifer</b>"],
+['d',"NAD가 필요한 원인체 2가지는?","<b>Av. paragallinarum</b>(코라이자), <b>M. synoviae</b>"],
+['d',"양단염색 간균 3가지를 쓰시오.","<b>P. multocida, Av. paragallinarum, R. anatipestifer</b>"],
+['d',"가금콜레라, 코라이자, ORT 백신의 공통 패턴을 서술하시오.","불활화(박테린)백신은 <b>동일 혈청형만</b> 방어하고, 생균백신은 <b>이종 혈청형도 (부분)</b> 교차방어한다."],
+['d',"면역억제 질병이 원인이 되거나 피해를 키우는 질병을 5가지 이상 쓰시오.","FAdV-IBH(IBD·CIA), CIA(IBDV·REV), <b>괴저성피부염</b>(IBD·CIA·RE·Reo·FAdV), 포도상구균증(IBD·CIA), 괴사성장염(IBD), 아스퍼질러스증(IBD 등)"],
+['d',"사경·후궁반장 같은 신경증상이 나오는 질병을 바이러스·세균·진균·오리에서 각각 2가지씩 쓰시오.","바이러스: ND, HPAI, AE, MD / 세균: <b>가금콜레라 만성형</b>, MG(칠면조), ORT(노령) / 진균: 아스퍼질러스증 / 오리: <b>DH, 리메렐라</b>, DVE"],
+['d',"간에 괴사소·괴사반을 만드는 질병을 크기와 함께 비교하시오.","PD <b>2~4mm</b> / 가금콜레라 <b>다수의 작은 백색 괴사소</b> / UE 황색·검은색 <b>큰 괴사소</b> / 흑두병 <b>1~2cm 괴사반</b> / 결핵 수 cm <b>육아종성 결절</b> / IBH 백색 괴사소"],
+['d',"섬유소성 심낭염·간포막염·기낭염을 보이는 질병을 감별하시오.","<b>대장균증</b>(호흡기 유래 패혈증), <b>리메렐라</b>(오리, 신경증상 O, MacConkey X), <b>MG 복합감염(CCRD)</b>. ORT는 복부 기낭의 <b>거품</b> 삼출물이 특징이다."],
+['d',"산란 저하를 보이는 계군에서 EDS, IB, AE, 코라이자, MS를 구분하는 단서를 쓰시오.","EDS: <b>탈색·연각·무각란</b>, 다른 증상 없음 / IB: 물알, 어릴 때 감염 → false layer / AE: <b>5~10% V자</b>, 2주 내 회복 / 코라이자: <b>안면부종 + 10~40%</b> 저하 / MS: <b>난각첨부 이상란</b>"],
+['d',"관절염을 일으키는 원인체 4가지와 관절액으로 구분하는 법을 쓰시오.","<b>Reovirus, MS, S. aureus, E. coli</b> (그 외 SG, P. multocida). 세균성은 화농성 짙은 농양, 바이러스성은 맑고 점도가 낮으며, MS는 중간이다."],
+['d',"혈청검사가 진단에 쓰이지 않거나 의미가 없는 질병 4가지 이상을 쓰시오.","<b>대장균증, 포도상구균증, 아스퍼질러스증</b>, 리메렐라(혈청형 다양), 콕시듐증(표준화 X), 코라이자(야외 진단 X)"],
+['d',"법정전염병(제2종)으로 강의에 나온 질병 4가지는?","<b>추백리, 가금티푸스, 오리 바이러스성 간염, 오리 바이러스성 장염</b>"]
+]);
+
+/* ---------- 렌더 ---------- */
+function blanks(s){return s.replace(/\{\{(.+?)\}\}/g,(m,a)=>'<span class="bl" onclick="this.classList.toggle(\'on\')">'+a+'</span>');}
+const TAG={s:'<span class="tag t-s">단답</span>',d:'<span class="tag t-d">서술</span>',c:'<span class="tag t-c">족보</span>'};
+let html='',toc='',tn=0;
+const LABEL={};  /* id → 휴지통에 보일 글 */
+const strip=s=>s.replace(/<[^>]+>/g,'').replace(/\{\{(.+?)\}\}/g,'$1');
+P.forEach(p=>{
+  html+='<div class="page"><h2 id="'+p.id+'"><span class="no">'+p.no+'.</span>'+p.title+(p.sub?'<small>'+p.sub+'</small>':'')+'</h2>';
+  toc+='<div><a href="#'+p.id+'"><b>'+p.no+'</b> '+p.title+'</a></div>';
+  p.items.forEach(it=>{
+    if(it.kor||it.name!=='종합') html+='<h3>'+it.name+(it.kor&&it.kor!==it.name?' <small>'+it.kor+'</small>':'')+'</h3>';
+    if(it.cs) html+='<div class="case">'+it.cs+'</div>';
+    it.qs.forEach((q,i)=>{
+      const id='q:'+p.id+':'+it.name+':'+i;
+      LABEL[id]='['+it.name+'] '+strip(q[1]);
+      html+='<div class="q" data-id="'+id+'"><span class="n"></span><div class="body">'+TAG[q[0]]+q[1]+'<div class="ans">'+q[2]+'</div></div><button class="btn" onclick="this.parentNode.classList.toggle(\'open\')">정답</button><button class="del" title="이 문제 지우기" onclick="del(this.parentNode.dataset.id)">✕</button></div>';
+    });
+  });
+  if(p.id==='p1'){ html+='</div><div class="page"><h2 id="t1"><span class="no">표</span>중간 표 채우기<small>빈칸 누르면 정답</small></h2>'; toc+='<div><a href="#t1"><b>표</b> 중간 표 채우기</a></div>'; }
+  p.tables.forEach(t=>{tn++;
+    html+='<h3>'+t.title+'</h3>'+(t.desc?'<p class="tdesc">'+t.desc+'</p>':'')+'<div class="tw"><table><tr>'+t.head.map(h=>'<th>'+h+'</th>').join('')+'<th class="dx"></th></tr>'+
+      t.rows.map((r,i)=>{const id='t:'+t.title.split('.')[0]+':'+i; LABEL[id]='['+t.title.split('.')[0]+' 표] '+strip(r.join(' | '));
+        return '<tr data-id="'+id+'">'+r.map(c=>'<td>'+blanks(c)+'</td>').join('')+'<td class="dx"><button title="이 행 지우기" onclick="del(this.closest(\'tr\').dataset.id)">✕</button></td></tr>';}).join('')+'</table></div>';
+  });
+  html+='</div>';
+});
+document.getElementById('root').innerHTML=html;
+const tocEl=document.getElementById('toc'), TOC=toc;
+
+/* ---------- 삭제 / 복원 ---------- */
+const KEY='avian-exam-deleted-v1';
+let DEL=new Set(BAKED), STACK=[];
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null'); if(Array.isArray(s)) DEL=new Set(s);}catch(e){}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify([...DEL]));}catch(e){}}
+function apply(){
+  document.querySelectorAll('[data-id]').forEach(el=>el.classList.toggle('gone',DEL.has(el.dataset.id)));
+  let n=0; document.querySelectorAll('.q').forEach(q=>{if(!q.classList.contains('gone')) q.querySelector('.n').textContent=++n;});
+  document.getElementById('trashBtn').textContent='🗑 휴지통 '+DEL.size;
+  tocEl.innerHTML=TOC+'<div style="margin-top:4px;color:#6b6b6b">남은 문제 '+n+'개 · 표 '+tn+'개'+(DEL.size?' · 지운 항목 '+DEL.size+'개':'')+'</div>';
+}
+let tt;
+function del(id){DEL.add(id);STACK.push(id);persist();apply();
+  const t=document.getElementById('toast');document.getElementById('toastMsg').textContent='삭제됨';t.classList.add('show');
+  clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),4000);}
+function undo(){const id=STACK.pop();if(id){DEL.delete(id);persist();apply();}
+  if(!STACK.length)document.getElementById('toast').classList.remove('show');}
+function restore(id){DEL.delete(id);persist();apply();openTrash();}
+function restoreAll(){if(!DEL.size)return;if(!confirm('지운 '+DEL.size+'개를 모두 복원할까?'))return;DEL.clear();STACK=[];persist();apply();openTrash();}
+function openTrash(){
+  const L=document.getElementById('trashList');
+  L.innerHTML=DEL.size?[...DEL].map(id=>'<div class="it"><span>'+(LABEL[id]||id)+'</span><button data-id2="'+encodeURIComponent(id)+'" onclick="restore(decodeURIComponent(this.dataset.id2))">복원</button></div>').join(''):'<p style="color:#6b6b6b;font-size:13px">지운 문제가 없어.</p>';
+  document.getElementById('trash').classList.add('show');}
+function closeTrash(){document.getElementById('trash').classList.remove('show');}
+function saveFile(){
+  const out=SRC.replace(/const BAKED=\[[^\n]*\];/,'const BAKED='+JSON.stringify([...DEL])+';');
+  const b=new Blob([out],{type:'text/html'});const a=document.createElement('a');
+  a.href=URL.createObjectURL(b);a.download='조류질병학_예상문제_정리됨.html';document.body.appendChild(a);a.click();a.remove();
+}
+apply();
+function allAns(o){document.querySelectorAll('.q').forEach(q=>q.classList.toggle('open',o));document.querySelectorAll('.bl').forEach(b=>b.classList.toggle('on',o));}
+</script>
+</body>
+</html>
