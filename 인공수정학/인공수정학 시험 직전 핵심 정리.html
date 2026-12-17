@@ -60,12 +60,30 @@ footer{text-align:center;color:var(--gray);font-size:11.5px;margin-top:18px}
 .qa[data-m="ng"] .mk .ng{background:var(--red);border-color:var(--red);color:#fff}
 body.only-ng .qa:not([data-m="ng"]){display:none}
 @media (max-width:600px){main{padding:10px 8px 50px}section.wk,.hero{padding:12px 12px 10px}body{font-size:13.6px}}
+
+mark.hl{color:inherit;border-radius:2px;padding:0 1px;cursor:default}
+mark.hl[data-c="y"]{background:rgba(255,226,64,.62)}
+mark.hl[data-c="g"]{background:rgba(110,220,120,.5)}
+mark.hl[data-c="p"]{background:rgba(255,130,190,.5)}
+@media (prefers-color-scheme:dark){mark.hl[data-c="y"]{background:rgba(230,200,40,.42)}mark.hl[data-c="g"]{background:rgba(80,190,100,.38)}mark.hl[data-c="p"]{background:rgba(240,100,170,.4)}}
+body.erase mark.hl{cursor:pointer;outline:1px dashed var(--red)}
+main{padding-bottom:90px!important}
+#hlbar{position:fixed;right:12px;bottom:12px;z-index:30;display:flex;gap:6px;align-items:center;background:var(--card);border:2px solid var(--ink);border-radius:24px;padding:6px 8px;box-shadow:0 3px 12px rgba(0,0,0,.25);user-select:none;-webkit-user-select:none}
+#hlbar button{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;height:30px;min-width:30px;padding:0 8px;cursor:pointer;touch-action:manipulation}
+#hlbar button.c{width:30px;padding:0;border:2px solid transparent}
+#hlbar button.c[data-c="y"]{background:#ffe240}#hlbar button.c[data-c="g"]{background:#6edc78}#hlbar button.c[data-c="p"]{background:#ff82be}
+#hlbar button.on{border-color:var(--ink);box-shadow:0 0 0 2px var(--card) inset}
+#hlbar button.er.on{background:var(--red);color:#fff;border-color:var(--red)}
+#hlbar .lb{font-size:11.5px;color:var(--gray);padding:0 2px}
+#hltip{position:fixed;left:50%;bottom:62px;transform:translateX(-50%);background:var(--ink);color:var(--card);font-size:12px;padding:5px 10px;border-radius:12px;z-index:31;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap}
+#hltip.show{opacity:.92}
+@media print{#hlbar,#hltip,header.top{display:none}}
 </style>
 </head>
 <body>
 <header class="top"><a href="#drug">약물 한 장</a><a href="#w1">10장-1</a><a href="#w2">10장-2</a><a href="#w3">10장-3</a><a href="#w4">10장-4</a><a href="#w5">10장-5</a><a href="#w6">10장-6</a><a href="#w7">10장-7</a><a href="#w8">10장-8</a><a href="#w9">10장-9</a><a href="#w10">11장-2</a><a href="#w11">11장-3</a></header>
 <main>
-<div class="hero"><h1>시험 직전 핵심 정리</h1><p>수정란이식학 10장-1 ~ 11장-3 · 정리본의 총정리 표와 기출 포인트만 뽑음</p><p class="legend"><b>빨간 굵은 글씨</b> = 답으로 나온 키워드 · <span class="st">★</span> = 단답·서술 기출 · <span class="x">✗</span> = 함정 선지 · <span class="k">23-14</span> = 2023년 14번</p></div>
+<div class="hero"><h1>시험 직전 핵심 정리</h1><p>수정란이식학 10장-1 ~ 11장-3 · 정리본의 총정리 표와 기출 포인트만 뽑음</p><p class="legend">🖍 오른쪽 아래 형광펜: 글자 드래그 → 색 누르기 (색을 먼저 누르면 드래그하는 대로 칠해짐) · 지우개로 하나씩 지우기 · 이 기기에 저장</p><p class="legend"><b>빨간 굵은 글씨</b> = 답으로 나온 키워드 · <span class="st">★</span> = 단답·서술 기출 · <span class="x">✗</span> = 함정 선지 · <span class="k">23-14</span> = 2023년 14번</p></div>
 <section class="wk" id="drug"><h2><span class="no">한 장</span>약물 O / ✗ 정리</h2><div class="tw"><table><tr><th>약물</th><th>쓰는 곳 (O)</th><th>쓰면 안 되는 곳 (✗)</th></tr>
 <tr><td><b>PGF2α</b></td><td>황체존속·황체낭종 · 소 자궁축농증(발정 유기) · 개방형 개 축농증 · Ovsynch 중간 · Presynch 2회 · 과배란 4~5일째 · 공란우 채란 후</td><td>말 지속발정 · 돼지 주기 12일 전</td></tr>
 <tr><td><b>hCG · GnRH</b></td><td>난포낭종·황체낭종 · 지속발정(소 GnRH, 말 hCG) · 배란지연 · 발육부전황체 · Ovsynch 처음·끝</td><td>개 난포낭종 hCG → 축농증 위험</td></tr>
@@ -171,6 +189,51 @@ body.only-ng .qa:not([data-m="ng"]){display:none}
 </ul></section>
 <footer>수정란이식학(인공수정학) · 10장-1 ~ 11장-3 정리본 기준 · 정리본과 교과서가 다르면 교과서 우선</footer>
 </main>
-
+<div id="hlbar"><span class="lb">형광펜</span><button class="c" data-c="y" title="노랑"></button><button class="c" data-c="g" title="초록"></button><button class="c" data-c="p" title="분홍"></button><button class="er" title="지우개">지우개</button><button class="clr" title="전체 지우기">↺</button></div><div id="hltip"></div>
+<script>
+(function(){
+var KEY='sujeong_core_hl_v1',root=document.querySelector('main'),H=[],last=null,pen=null,seq=0;
+try{H=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){H=[]}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(H))}catch(e){}}
+var tip=document.getElementById('hltip'),tt;
+function say(t){tip.textContent=t;tip.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){tip.classList.remove('show')},1500)}
+function texts(){var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),a=[],n;while(n=w.nextNode())a.push(n);return a}
+function off(node,o){var r=document.createRange();r.setStart(root,0);try{r.setEnd(node,o)}catch(e){return -1}return r.toString().length}
+function paint(h){var a=texts(),s=0;
+ for(var i=0;i<a.length;i++){var n=a[i],L=n.length,ns=s,ne=s+L;s=ne;
+  if(ne<=h.s||ns>=h.e)continue;
+  var st=Math.max(h.s,ns)-ns,en=Math.min(h.e,ne)-ns;if(en<=st)continue;
+  if(!n.nodeValue.slice(st,en).trim())continue;
+  var mid=n;if(st>0)mid=n.splitText(st);if(en-st<mid.length)mid.splitText(en-st);
+  var m=document.createElement('mark');m.className='hl';m.dataset.c=h.c;m.dataset.i=h.id;
+  mid.parentNode.insertBefore(m,mid);m.appendChild(mid);}
+}
+function unpaint(id){[].slice.call(root.querySelectorAll('mark.hl[data-i="'+id+'"]')).forEach(function(m){var p=m.parentNode;while(m.firstChild)p.insertBefore(m.firstChild,m);p.removeChild(m);p.normalize()})}
+H.forEach(function(h){h.id=h.id||(++seq);seq=Math.max(seq,h.id);paint(h)});
+function cur(){var sel=getSelection();if(!sel||sel.isCollapsed||!sel.rangeCount)return null;var r=sel.getRangeAt(0);
+ var inS=root.contains(r.startContainer),inE=root.contains(r.endContainer);if(!inS&&!inE)return null;
+ var s=inS?off(r.startContainer,r.startOffset):0,e=inE?off(r.endContainer,r.endOffset):root.textContent.length;return(s>=0&&e>s)?{s:s,e:e}:null}
+document.addEventListener('selectionchange',function(){var c=cur();if(c)last=c});
+function apply(c,col){
+ // 겹치는 기존 형광은 지우고 새로 칠함
+ H=H.filter(function(h){if(h.e>c.s&&h.s<c.e){unpaint(h.id);return false}return true});
+ var h={s:c.s,e:c.e,c:col,id:++seq};H.push(h);paint(h);save();
+ try{getSelection().removeAllRanges()}catch(e){}last=null}
+var bar=document.getElementById('hlbar'),cb=[].slice.call(bar.querySelectorAll('.c')),er=bar.querySelector('.er');
+bar.addEventListener('mousedown',function(e){e.preventDefault()});
+function setPen(c){pen=c;cb.forEach(function(b){b.classList.toggle('on',b.dataset.c===c)});if(c){er.classList.remove('on');document.body.classList.remove('erase')}}
+cb.forEach(function(b){b.addEventListener('click',function(){
+ var c=cur()||last;
+ if(c){apply(c,b.dataset.c);return}
+ if(pen===b.dataset.c){setPen(null);say('형광펜 끔')}else{setPen(b.dataset.c);say('글자를 드래그하면 바로 칠해져요')}
+})});
+er.addEventListener('click',function(){var on=!document.body.classList.contains('erase');document.body.classList.toggle('erase',on);er.classList.toggle('on',on);if(on){setPen(null);say('지울 형광을 누르세요')}});
+bar.querySelector('.clr').addEventListener('click',function(){if(!H.length){say('칠한 형광이 없어요');return}if(!confirm('형광펜을 전부 지울까요?'))return;H.forEach(function(h){unpaint(h.id)});H=[];save();say('전부 지웠어요')});
+root.addEventListener('click',function(e){if(!document.body.classList.contains('erase'))return;var m=e.target.closest('mark.hl');if(!m)return;var id=+m.dataset.i;unpaint(id);H=H.filter(function(h){return h.id!==id});save()});
+function auto(){if(!pen)return;setTimeout(function(){var c=cur();if(c)apply(c,pen)},10)}
+root.addEventListener('mouseup',auto);
+root.addEventListener('touchend',function(){if(!pen)return;setTimeout(function(){var c=cur();if(c)apply(c,pen)},450)});
+})();
+</script>
 </body>
 </html>
