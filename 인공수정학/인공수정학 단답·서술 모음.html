@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>단답·서술 모음</title>
+<meta name="description" content="수정란이식학 중간·기말 족보 단답·서술형 문항과 답">
+<style>
+@font-face{font-family:'GmarketSans';src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');font-weight:500;font-display:swap}
+@font-face{font-family:'GmarketSans';src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');font-weight:700;font-display:swap}
+:root{--ink:#111;--red:#c62828;--navy:#1f3a68;--gray:#666;--line:#cfcfcf;--bg:#e4e4e4;--card:#fff;--soft:#f4f1ea;--th:#e3e9f1;--okbg:#e8f5ec;--ok:#1b7a43}
+@media (prefers-color-scheme:dark){:root{--ink:#e9e9e9;--red:#ff6b6b;--navy:#9db9ea;--gray:#a5a5a5;--line:#3d3d3d;--bg:#141414;--card:#1e1e1e;--soft:#272520;--th:#24303f;--okbg:#17301f;--ok:#6fd49a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:58px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'GmarketSans','Malgun Gothic','Apple SD Gothic Neo',sans-serif;font-weight:500;font-size:14px;line-height:1.62;word-break:keep-all;overflow-wrap:anywhere}
+b{font-weight:700;color:var(--red)}
+.x{color:var(--red);font-weight:700}
+.st{color:var(--red)}
+.k{display:inline-block;font-size:10.5px;line-height:1.3;padding:1px 4px;border:1px solid var(--line);color:var(--gray);border-radius:3px;vertical-align:1px;margin-left:2px}
+header.top{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:2px solid var(--ink);padding:8px 12px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap}
+header.top a{font-size:12px;text-decoration:none;color:var(--ink);border:1px solid var(--line);padding:3px 8px;border-radius:12px;flex:none}
+header.top a:hover{border-color:var(--red);color:var(--red)}
+main{max-width:860px;margin:0 auto;padding:14px 12px 60px}
+.hero{background:var(--card);padding:18px 18px 14px;margin-bottom:12px;border-top:4px solid var(--red)}
+.hero h1{margin:0 0 4px;font-size:21px}
+.hero p{margin:4px 0;color:var(--gray);font-size:12.8px}
+section.wk{background:var(--card);padding:14px 16px 12px;margin-bottom:12px}
+section.wk h2{margin:0 0 8px;font-size:16.5px;display:flex;gap:8px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:6px}
+section.wk h2 .no{color:var(--red);font-size:13px;flex:none}
+ul{margin:0;padding-left:18px}
+li{margin:3px 0}
+li.trap{list-style:none;margin-left:-18px;background:var(--soft);padding:5px 8px;border-left:3px solid var(--red);margin-top:6px}
+table{border-collapse:collapse;width:100%;font-size:12.8px;margin:4px 0}
+th,td{border:1px solid var(--line);padding:5px 7px;text-align:left;vertical-align:top}
+th{background:var(--th);font-weight:700;white-space:nowrap}
+.tw{overflow-x:auto}
+#drug td:first-child{min-width:96px;word-break:normal;overflow-wrap:normal}
+.legend{font-size:12px;color:var(--gray)}
+footer{text-align:center;color:var(--gray);font-size:11.5px;margin-top:18px}
+/* 단답 모음 */
+.ctl{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.ctl button{font:inherit;font-size:12.5px;padding:5px 10px;border:1px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer}
+.ctl button.on{background:var(--ink);color:var(--card)}
+.qa{border-top:1px dashed var(--line);padding:10px 0 8px}
+.qa:first-of-type{border-top:0}
+.qa .lab{font-size:11px;color:var(--gray);margin-bottom:2px}
+.qa .lab span{display:inline-block;border:1px solid var(--line);padding:0 5px;margin:0 3px 2px 0;border-radius:3px}
+.qa .lab span.w{border-color:var(--red);color:var(--red)}
+.qa .qq{font-size:13.8px}
+.qa button.rv{font:inherit;font-size:12px;margin-top:6px;padding:3px 10px;border:1px solid var(--red);color:var(--red);background:transparent;cursor:pointer}
+.qa .ans{display:none;margin-top:6px;background:var(--okbg);padding:7px 10px;border-left:3px solid var(--ok)}
+.qa.open .ans{display:block}
+.qa.open button.rv{display:none}
+.qa .ans .a{font-weight:700;color:var(--ok)}
+.qa .ans .why{font-size:12.4px;color:var(--gray);margin-top:3px}
+.qa .mk{display:none;gap:6px;margin-top:6px}
+.qa.open .mk{display:flex}
+.qa .mk button{font:inherit;font-size:11.5px;padding:2px 9px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.qa[data-m="ok"] .mk .ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.qa[data-m="ng"] .mk .ng{background:var(--red);border-color:var(--red);color:#fff}
+body.only-ng .qa:not([data-m="ng"]){display:none}
+@media (max-width:600px){main{padding:10px 8px 50px}section.wk,.hero{padding:12px 12px 10px}body{font-size:13.6px}}
+</style>
+</head>
+<body>
+<header class="top"><a href="#g1">진단 · 초음파</a><a href="#g2">소의 불임 · 자궁질환</a><a href="#g3">우군 번식관리</a><a href="#g4">암말</a><a href="#g5">암퇘지 · 암양</a><a href="#g6">암캐</a><a href="#g7">수컷</a><a href="#g8">수정란 이식</a><a href="#g9">체외수정 · 생명공학</a></header>
+<main>
+<div class="hero"><h1>단답·서술 모음</h1><p>중간·기말 족보(2015~2025)에서 단답·서술형만 39문항 · 같은 문제는 한 칸으로 합침</p><p class="legend">답을 떠올린 뒤 <b>답 보기</b> → 맞혔으면 외움, 틀렸으면 다시. 표시는 이 기기에만 저장됨. <span style="color:var(--red)">답지 없음·확인 필요</span> = 정리본 기준 모범답안</p><div class="ctl"><button id="all">답 전부 펼치기</button><button id="ng">다시 볼 것만</button><button id="rs">표시 초기화</button></div></div>
+<section class="wk" id="g1"><h2><span class="no">3문항</span>진단 · 초음파 (10장-1·2)</h2>
+<div class="qa" data-id="1"><div class="lab"><span>2023 중간 17</span></div><div class="qq">동물의 번식산과에서 초음파를 이용한 진단이 활용된다. 수분 함량이 높은 조직이나 체액은 (A) 상태로 까맣게 보이며, 수분 함량이 낮은 충실한 조직은 (B) 레벨이 높은 상태로 하얗게 보인다. (A), (B)에 알맞은 단어를 쓰시오.</div><button class="rv">답 보기</button><div class="ans"><span class="a">(A) 무에코 (B) 에코(고에코)</span><div class="why">액체 = 까맣게(무에코), 충실 조직 = 하얗게.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="2"><div class="lab"><span>2022 중간 22</span></div><div class="qq">소 난소에 대한 초음파 화상에 관한 기술이다. 각 설명에 알맞은 난소 구조물이나 병성 구조물의 명칭은 무엇인가? (1) 20mm 미만의 무에코의 원형 구조물 (2) 20~25mm 이상의 무에코의 원형 내지 다각형 구조물 (3) 18~26mm의 에코 레벨이 낮은 원형에서부터 타원형 영역</div><button class="rv">답 보기</button><div class="ans"><span class="a">(1) 난포 (2) 난소낭종 (3) (기능성) 황체</span><div class="why">난포 &lt;20mm · 낭종 20~25mm↑ · 황체 18~26mm 저에코.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="3"><div class="lab"><span>2023 중간 18</span></div><div class="qq">체액 중의 호르몬 농도 측정을 통해 황체 기능을 파악할 수 있다. 이 호르몬의 측정은 전유, 지방유, 혈액 등에서 가능하며 방사선면역측정법이나 효소면역측정법 또는 키트를 활용할 수 있다. 난포발육의 장애, 황체형성의 부전, 존속황체, 배란장애 등의 진단에 활용될 수 있는 이 호르몬은 무엇인가?</div><button class="rv">답 보기</button><div class="ans"><span class="a">Progesterone</span><div class="why">전유·혈액 P4로 황체 기능 판정.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+</section>
+<section class="wk" id="g2"><h2><span class="no">7문항</span>소의 불임 · 자궁질환 (10장-2~5)</h2>
+<div class="qa" data-id="4"><div class="lab"><span>2022 중간 23</span></div><div class="qq">여러 번 수정을 실시하였으나 수태되지 않는 암소를 대상으로 검사를 실시한 결과 다음 사진과 같이 외자궁구에서 삼출물의 누출이 확인되었고 자궁의 초음파 단면상은 아래와 같았다. 이 암소의 추정 질병은 무엇인가? ‧ 사진 캡션은 답이 보여서 잘라냄</div><button class="rv">답 보기</button><div class="ans"><span class="a">자궁내막염</span><div class="why">반복 불수태 + 외자궁구 삼출물 + 내막 비후.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="5"><div class="lab"><span>2021 중간 주1</span><span class="w">답지 없음</span></div><div class="qq">분만 후 90일 된 암소가 발정을 보이지 않아 직장검사 및 초음파 검사를 하였다. 난소에는 황체가 존재하고 있었고, 자궁은 좌우대칭으로 하수되어 있으며 수축성이 없고 점조한 느낌이 있는 파동을 나타내었다. 2-3주 뒤에 재검사를 실시하였을 때 변화는 없었다. 가장 의심되는 질병은?</div><button class="rv">답 보기</button><div class="ans"><span class="a">자궁축농증 (pyometra)</span><div class="why">황체 존속 + 좌우대칭 하수 + 점조한 파동, 수축성 X.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="6"><div class="lab"><span>2021 중간 주2</span><span class="w">답지 없음</span></div><div class="qq">[주관식 1번과 연관] 위의 문제(자궁축농증)에 대한 치료의 2가지 목적을 쓰시오.</div><button class="rv">답 보기</button><div class="ans"><span class="a">① PGF2α로 황체 퇴행 → 발정 유기 ② 자궁 내 농(고름) 배출</span><div class="why">발정이 오면 경관 이완·자궁 수축 + estrogen 우위로 자궁 방어 회복.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="7"><div class="lab"><span>2018 중간 주2</span></div><div class="qq">분만 후 60일이 지났으나 발정이 일어나지 않은 고비우유를 직장검사 하였을 때, 양측 난소에서 2.5cm 이상의 3,4개 낭종이 관찰되었으며, 초음파 검사시 낭포벽은 얇고 무에코성의 낭포액이 관찰되었다. 어떤 질병에 대한 설명인가? ‧ 사진 속 글자는 답이 보여서 가림</div><button class="rv">답 보기</button><div class="ans"><span class="a">난포낭종 (follicular cyst)</span><div class="why">2.5cm↑ · 얇은 벽 · 무에코 · 다포성.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="8"><div class="lab"><span>2018 중간 주3</span><span class="w">답지 없음</span></div><div class="qq">발정이 관찰되어 인공수정을 실시한 암소에서 50일간 발정이 오지 않아 직장검사를 실시하였다. 한쪽 자궁각의 팽대와 자궁의 수축성이 있었다. 한쪽 난소에서 2.5센티의 구조물이 발견. 진단은?</div><button class="rv">답 보기</button><div class="ans"><span class="a">임신 (약 50일)</span><div class="why">한쪽 자궁각만 팽대 + 수축성 + 황체.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="9"><div class="lab"><span>2018 중간 주5</span></div><div class="qq">난소종양 중 사모광증, 천좌인대 이완, 미경산우의 비유 등 estrogen산생의 증상 나타냄. 이 종양은?</div><button class="rv">답 보기</button><div class="ans"><span class="a">과립막세포종 (granulosa cell tumor)</span><div class="why">E2 → 사모광·미경산우 젖 분비.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="10"><div class="lab"><span>2022 중간 24</span></div><div class="qq">정상 또는 정상에 가까운 발정주기와 발정 증상을 나타내고 번식성이 있는 수소와 2~3회 이상 교배하거나 인공수정 되어도 수태되지 않는 암소를 말하는 용어는?</div><button class="rv">답 보기</button><div class="ans"><span class="a">저수태우 (repeat breeder)</span><div class="why">정상 주기 + 2~3회 이상 수정해도 불수태.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+</section>
+<section class="wk" id="g3"><h2><span class="no">5문항</span>우군 번식관리 (10장-5)</h2>
+<div class="qa" data-id="11"><div class="lab"><span>2023 중간 19</span></div><div class="qq">소 발정 관찰의 미숙은 발정 지연을 가져올 수 있다. 발정 발견을 위해서는 적어도 하루에 ( )번 ( )분 동안 발정 징후의 발현 상황을 상세히 관찰해야 한다.</div><button class="rv">답 보기</button><div class="ans"><span class="a">하루 2번, 20~30분</span><div class="why">아침·저녁 관찰.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="12"><div class="lab"><span>2023 중간 16</span></div><div class="qq">우군의 번식을 향상시키기 위한 배란 동기화 시스템(ovsynch)의 효율을 증가시키기 위한 presynch 방법이 있다. Presynch 방법에서 ovsynch 전 투여하는 호르몬과 그 횟수는?</div><button class="rv">답 보기</button><div class="ans"><span class="a">PGF2α, 2회</span><div class="why">14일 간격 2회 → 두 번째 후 12일에 Ovsynch.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="13"><div class="lab"><span>2022 중간 21</span></div><div class="qq">젖소의 번식 생산성 향상을 위해 ovsynch 프로그램을 활용하여 배란을 동기화 한 후 수정을 실시하고자 한다. 10월 13일에 인공수정을 실시하려고 동기화 프로그램을 짤 때 ( )에 알맞은 날짜와 호르몬은? (A) 날짜 = ? (B) 호르몬 = ?</div><button class="rv">답 보기</button><div class="ans"><span class="a">(A) 10월 3일 (B) PGF2α</span><div class="why">AI 10/13 ← GnRH 10/12 ← PGF2α 10/10 ← GnRH 10/3.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="14"><div class="lab"><span>2021 중간 주3</span><span class="w">답지 없음</span></div><div class="qq">Ovsynch를 이용하여 배란을 동기화후 수정을 하고자 한다. 10월 3일 GnRH를 투여하고, 10월 10일 PGF2α를 투여하고, 10월 12일날 GnRH를 투여했다. 정시수정에 가장 적합한 날짜는?</div><button class="rv">답 보기</button><div class="ans"><span class="a">10월 13일</span><div class="why">마지막 GnRH 후 10~20시간에 정시수정.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="15"><div class="lab"><span>2021 중간 주4·5</span><span class="w">답지 없음</span></div><div class="qq">소의 BCS 측정은 먼저 소의 옆에서 골반 부위를 관찰하고, ( A )로부터 고관절을 지나 ( B )에 이르는 신체 라인을 검사하여 이 선이 V자 형을 형성하면 3.0이하, 초승달 모양 또는 U자 형을 형성하면 3.25이상으로 구분한다. 그림에 A와 B에 해당하는 부위를 표시하시오. A = ? B = ?</div><button class="rv">답 보기</button><div class="ans"><span class="a">A = 볼기뼈결절 (hook bone) · B = 궁둥뼈결절 (pin bone)</span><div class="why">V자 = 3.0 이하, U자·초승달 = 3.25 이상.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+</section>
+<section class="wk" id="g4"><h2><span class="no">3문항</span>암말 (10장-5·6)</h2>
+<div class="qa" data-id="16"><div class="lab"><span>2023 중간 15</span></div><div class="qq">암말불임증원인에서 가장 중요한 한가지</div><button class="rv">답 보기</button><div class="ans"><span class="a">발정주기의 불규칙</span><div class="why">말 불임의 가장 중요한 원인.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="17"><div class="lab"><span>2023 중간 20</span></div><div class="qq">이 질병은 Trypanosoma equiperdum에 의한 말 생식기 감염병으로 교미에 의해 전파된다. 유산이 일어나기도 하며 음문, 음경 및 포피의 점막과 피부의 탈색이 일어날 수 있다. 폐사율은 50~75%라고 하며, 예후가 안좋을 수 있다. 이 질병은?</div><button class="rv">답 보기</button><div class="ans"><span class="a">구역 (Dourine)</span><div class="why">Trypanosoma equiperdum, 교미 전파. ↔ 구진 = EHV-3.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="18"><div class="lab"><span>2021 기말 주2</span><span>2018 기말 주1</span></div><div class="qq">다음 그림과 같이 암말에서 음순이 위축되고 이완되며 벌어지는 증상과 분변, 공기 병원균에 의해 생식도를 오염시킨다. 이 질환의 명칭과 외과적 처치는?</div><button class="rv">답 보기</button><div class="ans"><span class="a">기질(공기질증, pneumovagina) — 캐슬릭 수술(음문봉합술)</span><div class="why">소인 = 수평 엉덩이·움푹한 항문(체형).</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+</section>
+<section class="wk" id="g5"><h2><span class="no">4문항</span>암퇘지 · 암양 (10장-6)</h2>
+<div class="qa" data-id="19"><div class="lab"><span>2024 중간 16</span></div><div class="qq">돼지의 음문 질염은 ( ) 호르몬이 함유된 곰팡이가 번식한 사료의 섭취와 관련이 있다. 어떤 호르몬인지 쓰시오.</div><button class="rv">답 보기</button><div class="ans"><span class="a">Estrogen (zearalenone)</span><div class="why">Fusarium 곰팡이독소.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="20"><div class="lab"><span>2025 중간 21</span></div><div class="qq">양에서 방목 시 서브터래이니언클로버(subterranean clover)를 섭취하면 불임증이 유발된다. 이와 관련된 호르몬을 쓰시오.</div><button class="rv">답 보기</button><div class="ans"><span class="a">Estrogen</span><div class="why">식물성 estrogen.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="21"><div class="lab"><span>2023 기말 24</span></div><div class="qq">암돼지 불임증의 최대 원인은 난관수종과 난소낭종이다. 돼지에서 가장 일반적으로 나타나는 난소낭종은 무엇인가?</div><button class="rv">답 보기</button><div class="ans"><span class="a">대형 다포성 (황체)낭종</span><div class="why">속벽 황체화. 소형 다포성 = 난포낭종.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="22"><div class="lab"><span>2016 기말 9</span><span>서술</span><span class="w">답지 없음</span></div><div class="qq">돼지의 무발정 치료시 estrogen은 금기된다 그 이유는?</div><button class="rv">답 보기</button><div class="ans"><span class="a">돼지에서 estrogen은 황체 유지(임신인식) 신호 → 황체 수명이 연장돼 무발정이 오히려 길어진다</span><div class="why">소 둔성발정엔 estradiol 사용 O와 구분.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+</section>
+<section class="wk" id="g6"><h2><span class="no">4문항</span>암캐 (10장-6·7)</h2>
+<div class="qa" data-id="23"><div class="lab"><span>2015 중간 보너스</span></div><div class="qq">개의 질증생은 어느 호르몬에 대한 반응이 과하여 일어나는가?</div><button class="rv">답 보기</button><div class="ans"><span class="a">Estrogen</span><div class="why">발정전기·발정기 질 점막 과증식 → 무발정기 OHE.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="24"><div class="lab"><span>2021 기말 주1</span></div><div class="qq">낭포성 자궁내막 증식증은 대개 6세 이상 암캐에서 자궁축농증의 진행에 앞서 발생한다. 이 질병의 원인이 되는 호르몬은?</div><button class="rv">답 보기</button><div class="ans"><span class="a">Progesterone</span><div class="why">황체기 P4 → CEH → 축농증.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="25"><div class="lab"><span>2020 기말 주2</span></div><div class="qq">환자가 다음, 다뇨, 구토, 통증이 있고 방사선과 초음파 촬영 시 다음(사진: Pyometra 초음파)과 같았다. 보호자가 이 환자를 살리고 싶다면 어떤 수술이 적합한가?</div><button class="rv">답 보기</button><div class="ans"><span class="a">난소자궁적출술 (OHE)</span><div class="why">축농증 최선·가장 안전한 치료.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="26"><div class="lab"><span>2018 중간 주4</span><span class="w">답지 없음</span></div><div class="qq">암컷 개에서 배란 후(분만 후?) 90일 동안 발정이 일어나지 않아 초음파 검사와 호르몬 검사를 통해 난소에 기능성 황체가 존속하고 있는 것을 확인했다. 발정 개시를 위해 사용 가능한 호르몬제중 가장 적절한 것은 어느것인가?</div><button class="rv">답 보기</button><div class="ans"><span class="a">PGF2α</span><div class="why">존속 황체 퇴행 → 발정 개시.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+</section>
+<section class="wk" id="g7"><h2><span class="no">3문항</span>수컷 (10장-8·9)</h2>
+<div class="qa" data-id="27"><div class="lab"><span>2024 기말 1·2</span></div><div class="qq">수캐의 전립선 비대의 원인은 ( )의 활성화 대사 물질인 ( )에의 장기간 노출이다.</div><button class="rv">답 보기</button><div class="ans"><span class="a">testosterone / dihydrotestosterone (DHT)</span><div class="why">5α-reductase가 T → DHT. finasteride가 이 전환을 막음.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="28"><div class="lab"><span>2023 기말 23</span></div><div class="qq">수컷의 잠복고환은 종양을 일으킬 수 있는 원인이 될 수 있다. 잠복고환 시 주로 발생하는 종양은?</div><button class="rv">답 보기</button><div class="ans"><span class="a">지지세포 종양 (Sertoli cell tumor)</span><div class="why">E2 생산 → 여성화·유방 발달·골수억압.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="29"><div class="lab"><span>2022 기말 21</span><span class="w">정리본에 없는 용어</span></div><div class="qq">정액의 검사는 수컷의 수태성 판정에 유효하며 생식샘에 존재하는 병변의 원인 및 병성 정도를 판정하는데 높은 진단적 가치가 있다. 최근에는 컴퓨터를 이용한 정자 분석시스템의 명칭은(영어 풀네임이나 약어)?</div><button class="rv">답 보기</button><div class="ans"><span class="a">CASA (Computer-Assisted Sperm Analysis)</span></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+</section>
+<section class="wk" id="g8"><h2><span class="no">5문항</span>수정란 이식 (11장-2)</h2>
+<div class="qa" data-id="30"><div class="lab"><span>2021 기말 주3</span></div><div class="qq">소에서 수정란 이식을 실시하고자 한다. 사용되는 호르몬 중 반감기가 짧아서 1일 2회씩 4~5일간 연속 주사가 요구되는 호르몬 (A)와 1회의 근육주사로 효과를 거둘 수 있지만 반복사용 시 항원적인 외인성 단백질의 혼입으로 효과가 감소될 수 있는 호르몬 (B)는?</div><button class="rv">답 보기</button><div class="ans"><span class="a">(A) FSH (B) PMSG (eCG)</span><div class="why">FSH 반감기 짧음 → 1일 2회 4~5일 / eCG 반감기 김 → 1회.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="31"><div class="lab"><span>2024 기말 13</span></div><div class="qq">수정란을 회수하는데 관류액을 사용하기도 한다. 마지막 관류 때 남아 있는 잔류액을 회수하기 위해 사용하는 호르몬은 무엇인가?</div><button class="rv">답 보기</button><div class="ans"><span class="a">Oxytocin</span><div class="why">50 IU → 자궁 수축으로 잔류 관류액 배출.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="32"><div class="lab"><span>2024 기말 14</span><span>2020 기말 주3</span></div><div class="qq">공란우에서 수정란 채취 후 관류되지 않고 남은 수정란에 의한 임신 방지(와 난소 크기 감소)를 위해 사용되는 호르몬은?</div><button class="rv">답 보기</button><div class="ans"><span class="a">PGF2α</span><div class="why">황체 퇴행 → 임신 방지 + 난소 크기↓.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="33"><div class="lab"><span>2023 기말 22</span><span class="w">답 확인 필요</span></div><div class="qq">소의 수정란이식을 위해 공란우에서 수정란을 회수할 때 수술적인 방법을 실시하는 시기는 언제인가?</div><button class="rv">답 보기</button><div class="ans"><span class="a">발정 후 3~4일 (수정란이 난관에 있을 때)</span><div class="why">비수술적 회수는 발정 후 6~8일.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="34"><div class="lab"><span>2022 기말 23</span><span>2021 기말 주4</span><span>2020 기말 주1</span></div><div class="qq">수정 후 단기간 배양한 발생초기의 1~4세포기 배아는 A에 이식한다. 반면 장기간 배양으로 발육된 배반포 단계의 배아는 B에 이식한다. A와 B에 알맞은 부위는?</div><button class="rv">답 보기</button><div class="ans"><span class="a">(A) 난관 (B) 자궁뿔(자궁각)</span><div class="why">소 배반포 = 황체 쪽 자궁뿔 선단 1/3.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+</section>
+<section class="wk" id="g9"><h2><span class="no">5문항</span>체외수정 · 생명공학 (11장-3)</h2>
+<div class="qa" data-id="35"><div class="lab"><span>2024 기말 16</span></div><div class="qq">체외수정 시 정자를 처리하는 대표적인 방법 2가지를 간단히 제목만 쓰시오.</div><button class="rv">답 보기</button><div class="ans"><span class="a">Percoll 밀도구배 원심분리 · Swim-up</span><div class="why">Percoll = 바닥 펠렛 / swim-up = 위로 헤엄친 정자.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="36"><div class="lab"><span>2022 기말 22</span></div><div class="qq">체외수정 단계 중 그림과 같이 활력이 높은 정자만을 분리 채취하기 위한 방법으로 배양액에 정자를 주입한 후 1~2시간 배양하여 시험관 위쪽으로 활력이 높은 정자가 올라와 활력이 높은 정자만을 선별하는 방법은?</div><button class="rv">답 보기</button><div class="ans"><span class="a">Swim-up법</span><div class="why">1~2시간 배양 → 위쪽 활력 높은 정자.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="37"><div class="lab"><span>2024 기말 18·19</span><span>서술</span></div><div class="qq">난세포질 내 정자주입(ICSI) 과정 중 난자의 1극체의 위치와 정자주입 방향에 대해 설명하시오.</div><button class="rv">답 보기</button><div class="ans"><span class="a">1극체를 6시 또는 12시 방향에 두고, 정자는 3시 방향으로 주입</span><div class="why">holding pipette로 고정, injection pipette로 주입.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="38"><div class="lab"><span>2022 기말 24</span><span>2020 기말 주4</span><span>서술</span></div><div class="qq">형질전환 동물을 생산하기 위한 형질전환기법 3가지 이상 쓰시오.</div><button class="rv">답 보기</button><div class="ans"><span class="a">① 전핵 미세주입법 ② 정자 매개법 ③ ES 세포 키메라법 ④ 체세포 핵이식 이용법</span><div class="why">transfection(비바이러스) / transduction(바이러스)도 함께 써두면 좋음.</div></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+<div class="qa" data-id="39"><div class="lab"><span>2023 기말 21</span><span>서술</span><span class="w">답지 없음</span></div><div class="qq">성감별에 의한 성제어동물의 생산방법 3가지 서술하시오.</div><button class="rv">답 보기</button><div class="ans"><span class="a">① X/Y 정자 분리 (유세포분석기, X정자가 DNA 많음) ② 수정란 성감별 (일부 세포 생검 → PCR·염색체·H-Y 항원) ③ 체세포 핵이식 (성을 아는 체세포로 복제)</span></div><div class="mk"><button class="ok">외움</button><button class="ng">다시</button></div></div>
+</section>
+<footer>수정란이식학(인공수정학) · 10장-1 ~ 11장-3 정리본 기준 · 정리본과 교과서가 다르면 교과서 우선</footer>
+</main>
+<script>
+(function(){var K='sujeong_sa_v1',M={};try{M=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+function sv(){try{localStorage.setItem(K,JSON.stringify(M))}catch(e){}}
+var Q=[].slice.call(document.querySelectorAll('.qa'));
+Q.forEach(function(q){var id=q.dataset.id;if(M[id])q.dataset.m=M[id];
+q.querySelector('.rv').onclick=function(){q.classList.add('open')};
+q.querySelector('.ok').onclick=function(){M[id]='ok';q.dataset.m='ok';sv()};
+q.querySelector('.ng').onclick=function(){M[id]='ng';q.dataset.m='ng';sv()};});
+var A=document.getElementById('all'),open=false;A.onclick=function(){open=!open;Q.forEach(function(q){q.classList.toggle('open',open)});A.textContent=open?'답 전부 접기':'답 전부 펼치기';A.classList.toggle('on',open)};
+var N=document.getElementById('ng');N.onclick=function(){var on=document.body.classList.toggle('only-ng');N.classList.toggle('on',on)};
+document.getElementById('rs').onclick=function(){if(!confirm('외움/다시 표시를 모두 지울까요?'))return;M={};sv();Q.forEach(function(q){delete q.dataset.m})};
+})();
+</script>
+</body>
+</html>

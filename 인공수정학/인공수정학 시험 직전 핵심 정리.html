@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시험 직전 핵심 정리</title>
+<meta name="description" content="수정란이식학 10장-1~11장-3 시험 직전 요약">
+<style>
+@font-face{font-family:'GmarketSans';src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');font-weight:500;font-display:swap}
+@font-face{font-family:'GmarketSans';src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');font-weight:700;font-display:swap}
+:root{--ink:#111;--red:#c62828;--navy:#1f3a68;--gray:#666;--line:#cfcfcf;--bg:#e4e4e4;--card:#fff;--soft:#f4f1ea;--th:#e3e9f1;--okbg:#e8f5ec;--ok:#1b7a43}
+@media (prefers-color-scheme:dark){:root{--ink:#e9e9e9;--red:#ff6b6b;--navy:#9db9ea;--gray:#a5a5a5;--line:#3d3d3d;--bg:#141414;--card:#1e1e1e;--soft:#272520;--th:#24303f;--okbg:#17301f;--ok:#6fd49a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:58px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'GmarketSans','Malgun Gothic','Apple SD Gothic Neo',sans-serif;font-weight:500;font-size:14px;line-height:1.62;word-break:keep-all;overflow-wrap:anywhere}
+b{font-weight:700;color:var(--red)}
+.x{color:var(--red);font-weight:700}
+.st{color:var(--red)}
+.k{display:inline-block;font-size:10.5px;line-height:1.3;padding:1px 4px;border:1px solid var(--line);color:var(--gray);border-radius:3px;vertical-align:1px;margin-left:2px}
+header.top{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:2px solid var(--ink);padding:8px 12px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap}
+header.top a{font-size:12px;text-decoration:none;color:var(--ink);border:1px solid var(--line);padding:3px 8px;border-radius:12px;flex:none}
+header.top a:hover{border-color:var(--red);color:var(--red)}
+main{max-width:860px;margin:0 auto;padding:14px 12px 60px}
+.hero{background:var(--card);padding:18px 18px 14px;margin-bottom:12px;border-top:4px solid var(--red)}
+.hero h1{margin:0 0 4px;font-size:21px}
+.hero p{margin:4px 0;color:var(--gray);font-size:12.8px}
+section.wk{background:var(--card);padding:14px 16px 12px;margin-bottom:12px}
+section.wk h2{margin:0 0 8px;font-size:16.5px;display:flex;gap:8px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:6px}
+section.wk h2 .no{color:var(--red);font-size:13px;flex:none}
+ul{margin:0;padding-left:18px}
+li{margin:3px 0}
+li.trap{list-style:none;margin-left:-18px;background:var(--soft);padding:5px 8px;border-left:3px solid var(--red);margin-top:6px}
+table{border-collapse:collapse;width:100%;font-size:12.8px;margin:4px 0}
+th,td{border:1px solid var(--line);padding:5px 7px;text-align:left;vertical-align:top}
+th{background:var(--th);font-weight:700;white-space:nowrap}
+.tw{overflow-x:auto}
+#drug td:first-child{min-width:96px;word-break:normal;overflow-wrap:normal}
+.legend{font-size:12px;color:var(--gray)}
+footer{text-align:center;color:var(--gray);font-size:11.5px;margin-top:18px}
+/* 단답 모음 */
+.ctl{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.ctl button{font:inherit;font-size:12.5px;padding:5px 10px;border:1px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer}
+.ctl button.on{background:var(--ink);color:var(--card)}
+.qa{border-top:1px dashed var(--line);padding:10px 0 8px}
+.qa:first-of-type{border-top:0}
+.qa .lab{font-size:11px;color:var(--gray);margin-bottom:2px}
+.qa .lab span{display:inline-block;border:1px solid var(--line);padding:0 5px;margin:0 3px 2px 0;border-radius:3px}
+.qa .lab span.w{border-color:var(--red);color:var(--red)}
+.qa .qq{font-size:13.8px}
+.qa button.rv{font:inherit;font-size:12px;margin-top:6px;padding:3px 10px;border:1px solid var(--red);color:var(--red);background:transparent;cursor:pointer}
+.qa .ans{display:none;margin-top:6px;background:var(--okbg);padding:7px 10px;border-left:3px solid var(--ok)}
+.qa.open .ans{display:block}
+.qa.open button.rv{display:none}
+.qa .ans .a{font-weight:700;color:var(--ok)}
+.qa .ans .why{font-size:12.4px;color:var(--gray);margin-top:3px}
+.qa .mk{display:none;gap:6px;margin-top:6px}
+.qa.open .mk{display:flex}
+.qa .mk button{font:inherit;font-size:11.5px;padding:2px 9px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.qa[data-m="ok"] .mk .ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.qa[data-m="ng"] .mk .ng{background:var(--red);border-color:var(--red);color:#fff}
+body.only-ng .qa:not([data-m="ng"]){display:none}
+@media (max-width:600px){main{padding:10px 8px 50px}section.wk,.hero{padding:12px 12px 10px}body{font-size:13.6px}}
+</style>
+</head>
+<body>
+<header class="top"><a href="#drug">약물 한 장</a><a href="#w1">10장-1</a><a href="#w2">10장-2</a><a href="#w3">10장-3</a><a href="#w4">10장-4</a><a href="#w5">10장-5</a><a href="#w6">10장-6</a><a href="#w7">10장-7</a><a href="#w8">10장-8</a><a href="#w9">10장-9</a><a href="#w10">11장-2</a><a href="#w11">11장-3</a></header>
+<main>
+<div class="hero"><h1>시험 직전 핵심 정리</h1><p>수정란이식학 10장-1 ~ 11장-3 · 정리본의 총정리 표와 기출 포인트만 뽑음</p><p class="legend"><b>빨간 굵은 글씨</b> = 답으로 나온 키워드 · <span class="st">★</span> = 단답·서술 기출 · <span class="x">✗</span> = 함정 선지 · <span class="k">23-14</span> = 2023년 14번</p></div>
+<section class="wk" id="drug"><h2><span class="no">한 장</span>약물 O / ✗ 정리</h2><div class="tw"><table><tr><th>약물</th><th>쓰는 곳 (O)</th><th>쓰면 안 되는 곳 (✗)</th></tr>
+<tr><td><b>PGF2α</b></td><td>황체존속·황체낭종 · 소 자궁축농증(발정 유기) · 개방형 개 축농증 · Ovsynch 중간 · Presynch 2회 · 과배란 4~5일째 · 공란우 채란 후</td><td>말 지속발정 · 돼지 주기 12일 전</td></tr>
+<tr><td><b>hCG · GnRH</b></td><td>난포낭종·황체낭종 · 지속발정(소 GnRH, 말 hCG) · 배란지연 · 발육부전황체 · Ovsynch 처음·끝</td><td>개 난포낭종 hCG → 축농증 위험</td></tr>
+<tr><td><b>Estrogen</b></td><td>소 둔성발정(estradiol) · 축농증(제한적)</td><td>돼지 무발정(황체 연장) · 개 축농증 + Aglepristone · BPH 동반 전립샘염</td></tr>
+<tr><td><b>Progesterone</b></td><td>—</td><td>말 자궁속막염 · 소 난포낭종·지속발정(답지 기준)</td></tr>
+<tr><td><b>Oxytocin</b></td><td>말 자궁속막염 · 수정란 회수 마지막 잔류 관류액 배출</td><td>개 축농증 '최선' 치료 <span class="x">✗</span>(최선은 OHE)</td></tr>
+<tr><td><b>FSH / PMSG(eCG)</b></td><td>과배란: FSH 1일 2회 4~5일 / eCG 1회 근주</td><td>—</td></tr>
+</table></div></section>
+<section class="wk" id="w1"><h2><span class="no">10장-1</span>불임증 개념 · 진단(문진·직장검사)</h2><ul>
+<li>불임증 검사 대상 = 분만 후 무발정 / 교배해도 불수태 / 조기 배아사·유산·사산 / 난산·태반정체</li>
+<li>저수태우(repeat breeder) = 정상 발정주기 + 2~3회 이상 수정해도 불수태 <span class="k">22-24</span></li>
+<li>선천: <b>프리마틴 = 이성쌍태의 암송아지</b> 90% 불임 · 간성 = 산양·돼지 · 백색처녀우병 = 뮐러관 부분 무형성(난소는 정상)</li>
+<li>소 도태우 중 공태 10~20%, 원인은 대부분 <b>난소·자궁 질환</b></li>
+<li>문진은 반드시 함(축주 착오 주의) · 직장검사 = 소·말·<b>대형 경산돈(150kg↑)</b></li>
+<li>직장검사 순서: 소 = 자궁경관→자궁→난관→난소 / 말 = 난소→난관→자궁→자궁경관</li>
+<li>촉진의 기점 = <b>자궁경관</b>(골반강 바닥, 길이 7~10cm) · 견인 불가 = <b>임신 100일 이상</b> 자궁</li>
+<li class="trap">함정 · <span class="x">✗</span> 8개월령 무발정 미경산우는 불임 대상 아님(소 성성숙 6~18개월) · <span class="x">✗</span> 미경산돈 직장검사 · <span class="x">✗</span> 문진 배제</li>
+</ul></section>
+<section class="wk" id="w2"><h2><span class="no">10장-2</span>초음파 · 치료 원칙 · 감염 · 난소낭종</h2><ul>
+<li>초음파: 액체 = <b>무에코(검정)</b>, 충실 조직 = 에코↑(흰색) · 대동물은 <b>직장 경유</b> <span class="k">23-17</span></li>
+<li>소 난소: 난포 &lt;20mm 무에코 / 낭종 20~25mm↑ 무에코 / <b>황체 18~26mm 저에코</b> <span class="k">22-22</span></li>
+<li>치료 목적 = <b>수태·분만 회복</b>(증상 해소 <span class="x">✗</span>) · 정확한 진단 근거 · 축주에게 예측 발정·교배시기 알림</li>
+<li>트리코모나스 = 서양배·편모 원충, 초기 유산·<b>자궁축농증</b> / 캠필로박터 = <b>중기 유산 4~7개월</b>, 질점액 응집반응</li>
+<li>브루셀라 유산 → 번식 휴지기 90일↑ · 살처분 = <b>브루셀라 + 결핵</b></li>
+<li>난포낭종 = 다포성·얇은 벽·2.5cm↑ 10일↑, 사모광/무발정, <b>더 흔함</b> → hCG·GnRH</li>
+<li>황체낭종 = 단포성·벽 3mm↑, 무발정 → hCG·GnRH·PGF2α / 낭종성 황체 = 정상 배란, 기능 정상</li>
+<li class="trap">함정 · <span class="x">✗</span> 난포낭종에 Progesterone(답지) · <span class="x">✗</span> PGF2α 단독 · <span class="x">✗</span> 손으로 파열이 최선 · 항hCG 생기면 낭종 내 직접 hCG = O</li>
+</ul></section>
+<section class="wk" id="w3"><h2><span class="no">10장-3</span>발정·배란·황체 이상 · 사양 · 선천</h2><ul>
+<li>둔성발정 = 배란 O · 발정행동 X ↔ 무배란성 발정 = 발정 O · 배란 X</li>
+<li>지속발정: 소 → <b>GnRH·hCG</b> / 말 → <b>hCG</b>(1500~3000 IU) 후 12~18h AI</li>
+<li>배란지연·발육부전황체 → hCG·GnRH / <b>황체존속 → 무발정 → PGF2α</b></li>
+<li>결핍: 코발트→B12 · 망간→관절굽이 · 요오드→갑상샘종 · 인→Ca:P · 식물 estrogen 과잉→난소낭종</li>
+<li class="trap">함정 · <span class="x">✗</span> 말 지속발정에 PGF2α · <span class="x">✗</span> 소 지속발정에 P4(답지) · <span class="x">✗</span> 숫송아지 불임 · <span class="x">✗</span> 백색처녀우병 = 난소 무형성 · 중복자궁외구 = <b>뮐러관</b>(볼프관 <span class="x">✗</span>)</li>
+</ul></section>
+<section class="wk" id="w4"><h2><span class="no">10장-4</span>병리 — 난소 → 난관 → 자궁 → 질 → 음문</h2><ul>
+<li><b>자궁내막염</b> = 자궁질환 최다, 상재균 상행, 외자궁구 삼출물 + 초음파 내막 비후 <span class="st">★</span> <span class="k">23-14·22-23·21-11</span></li>
+<li><b>자궁축농증(소)</b> = 황체존속·무발정 + <b>좌우대칭</b> 팽만 + 점조성 파동, 탄력 X <span class="st">★</span></li>
+<li>축농증 치료 = <b>PGF2α로 황체 퇴행 → 발정 유기</b> + 배농·세척 · 임신과 감별: 대칭/점조/동맥진동 X (황체는 둘 다 있음)</li>
+<li>Estrogen = 자궁 감염 저지(but 반복 다량 → 난소낭종·상행 감염) / P4 = 세균 발육 조장</li>
+<li>과립막세포종(소) = E2 → 사모광·미경산우 젖분비 · 자궁 수증/점액증/축농증 = 묽은 액/점액/고름</li>
+<li>요질 → 요도구멍 앞 둑 / <b>공기질증(기질) → 음문봉합(캐슬릭)</b> · 소인 = 수평 엉덩이·움푹한 항문</li>
+<li class="trap">함정 · <span class="x">✗</span> 축농증 자궁벽이 부드럽고 탄력 · <span class="x">✗</span> 한쪽만 팽만 · <span class="x">✗</span> 황체 촉진 안 됨 · <span class="x">✗</span> 기질은 체형과 무관</li>
+</ul></section>
+<section class="wk" id="w5"><h2><span class="no">10장-5</span>저수태우 · 우군 번식관리 · 암말</h2><ul>
+<li>조기 배아사 대부분 11~42일 · 8~16일 사멸은 발정주기 연장 <span class="x">✗</span>(임신인식 전)</li>
+<li>우군 목표(교본): 초회 수태율 60% · 수태당 1.5~1.7회 · <b>분만간격 12~13개월</b> · 분만→수태 100일 · 번식장애 <b>10% 이하</b></li>
+<li>발정 관찰 <b>하루 2번 × 20~30분</b> · 구입 가축 격리 30~150일</li>
+<li>BCS: 건유 3.5 · 분만 3.5 · 초기 3.0 · 중기 3.25 · 말기 3.5 · <b>hook bone → pin bone</b> 라인 V자 ≤3.0 / U자 ≥3.25</li>
+<li><b>Ovsynch</b> GnRH →7일→ PGF2α →36~48h→ GnRH →10~20h→ AI (예: 10/3 → 10/10 → 10/12 → <b>10/13</b>) · <b>Presynch = PGF2α 2회</b>(14일 간격) <span class="st">★</span></li>
+<li>암말: <b>발정주기 불규칙 = 말 불임 최대 원인</b> · 분만 후 첫 배란 평균 10~12일 · 동절기 난포 약간 활동·배란 X · 진성 수유성 무발정 없음 · 시정 30일 전부터</li>
+<li>말 과립막세포종 = 가장 흔한 난소종양, inhibin → <b>반대쪽 난소 위축</b>, testosterone → 수말 행동</li>
+</ul></section>
+<section class="wk" id="w6"><h2><span class="no">10장-6</span>암말(이어서) · 암퇘지 · 암양 · 암캐</h2><ul>
+<li>말 자궁속막염 치료 = 세척·oxytocin·PGF·항생·소파 / <b>Progesterone <span class="x">✗</span></b> <span class="st">★</span></li>
+<li>구진 = EHV-3 수포 / <b>구역(Dourine) = Trypanosoma equiperdum</b>, 교미 전파, 탈색·마비</li>
+<li>돼지: 음문질염 = <b>zearalenone(estrogen 곰팡이독)</b> · 난소낭종 최다 = <b>대형 다포성(황체)낭종</b> · 무발정에 estrogen <span class="x">✗</span>(황체 연장)</li>
+<li>양: <b>subterranean clover → estrogen</b> → 불임</li>
+<li>개 CEH·축농증 = 황체기 <b>P4</b>, 발정 종료 4~8주 후, 중·노령 / 최선 = <b>OHE</b></li>
+<li class="trap">함정 · <span class="x">✗</span> Aglepristone + Estrogen · <span class="x">✗</span> Oxytocin이 최선 (Aglepristone 단독·+PG·Cabergoline+PG·OHE = O)</li>
+</ul></section>
+<section class="wk" id="w7"><h2><span class="no">10장-7</span>암캐 · 암고양이</h2><ul>
+<li>축농증: E2 → P4 → CEH → <b>E. coli</b> 상행 · 개방형(배출 O, PGF2α 가능) vs 폐쇄형(복부팽만·패혈증 → OHE)</li>
+<li>진단: WBC↑(폐쇄 심하면↓)·고글로불린·BUN↑ / 방사선으로 40~45일 이전 임신과 감별 X</li>
+<li>Aglepristone = <b>P4 수용체 길항</b>(P4 농도는 그대로) / Cabergoline = dopamine agonist → prolactin↓ → 황체 퇴행</li>
+<li>질증생 = 발정전기·발정기 <b>estrogen 과반응</b> → 무발정기 OHE</li>
+<li>GCT(개) = 개 생식기 가장 중요한 종양, 편측, 복수, 축농증 병발, 골수억압, 탈모 · 유두상 낭선암 = 양측</li>
+<li>성성숙 지연 = 개 2년 / 고양이 1년 · 난소잔존증후군 = OHE 후 발정 재발, P4 &gt; 2 ng/mL</li>
+</ul></section>
+<section class="wk" id="w8"><h2><span class="no">10장-8</span>개·고양이 감염 · 수컷 교미불능 · BPH</h2><ul>
+<li>B. canis 유산 · E. coli = 축농증 주원인 · CHV = 미라 태아 · CPV-1 = 수직감염 · 고양이 배란장애 = 교미 자극 부족</li>
+<li><b>BPH = testosterone의 대사물 DHT</b> 장기 노출, 5살↑ 50% <span class="st">★</span> · 증상 1위 음경 배출물, ribbon stool, 대칭·매끄러움</li>
+<li>BPH 치료: 거세 · finasteride(5α-reductase 억제) · osaterone(AR 길항) · MPA(부작용 당뇨)</li>
+<li>Sertoli cell tumor → E2 → LH↓ → 여성화·교미 불능</li>
+<li>음경: corkscrew(나선) · rainbow(아래로) · 혈종 = CCP 파열 / 종양: 수소 섬유유두종 · 말 편평상피암 · 개 TVT</li>
+</ul></section>
+<section class="wk" id="w9"><h2><span class="no">10장-9</span>수컷 생식불능 · 정액검사</h2><ul>
+<li>잠복고환: 양측 = 불임, 대개 일측, 말·돼지·개 / <b>개 → Sertoli cell tumor</b> <span class="st">★</span></li>
+<li>고환 변성 = 크기 ½~⅔로 감소, 원인 1위 <b>온도↑</b> / 고환 커짐 = 급성 고환염·종양</li>
+<li>전립샘염(개): 개의 <b>유일한</b> 부생식샘 · 급성 = 통증·&gt;40℃·비대칭 · 항생 최소 4주 · BPH 동반 시 estrogen <span class="x">✗</span></li>
+<li>음낭둘레(소): 1살 32 · 2살 34 · 2살↑ 38 cm</li>
+<li>채취: 말은 <b>전기자극 X</b> · 전기자극 = 양↑ 농도↓ / pH 소·양·개 6.7 · 말·돼지·고양이 7.4</li>
+<li>염색: eosin-nigrosin 분홍 = 사멸 / SYBR-14 초록 = 생존, PI 빨강 = 사멸 · 기형 1차 = 정세관, 2차 = 부고환·취급 · 컴퓨터 분석 = <b>CASA</b></li>
+</ul></section>
+<section class="wk" id="w10"><h2><span class="no">11장-2</span>수정란 이식</h2><ul>
+<li>공란우 = 분만 후 50~60일↑, 규칙적 발정 · 공란우 2~4두 : 수란우 8~10두</li>
+<li>과배란: <b>FSH = 반감기 짧아 1일 2회 4~5일</b>(황체기 중기 8~16일 시작 → 4~5일째 PGF2α) / <b>PMSG(eCG) = 1회 근주</b> <span class="st">★</span></li>
+<li>AI = 발정 개시 8~10h 후 10~12h 간격 2~3회 · 회수 = 소 <b>발정 후 6~8일</b>, 비수술(Foley) / 말 배란 후 8~9일</li>
+<li><b>Oxytocin = 잔류 관류액 배출</b> · <b>공란우 PGF2α = 남은 수정란 임신 방지 + 난소 크기↓</b> <span class="st">★</span></li>
+<li>평가 Good/Fair/Poor (실체현미경 10~15배) · 동결보호제 수정란 DMSO·EG / 정자 glycerol · 완만 0.1~2.0 ℃/min · −196 ℃ · vitrification</li>
+<li>수란우: 발정 차이 <b>24h 이내</b>, 0.25 mL 스트로, <b>황체 쪽 자궁뿔 선단 1/3</b> <span class="st">★</span></li>
+<li>이식 부위: <b>1~4세포기 → 난관 / 배반포 → 자궁뿔</b> <span class="st">★</span> · 양 4일 전 난관·후 자궁뿔 · 돼지는 어느 쪽이든 OK(자궁 내 이동)</li>
+<li>비수술 회수 = 소·말 / 수술 = 양·산양·돼지·개·고양이</li>
+</ul></section>
+<section class="wk" id="w11"><h2><span class="no">11장-3</span>IVF · ICSI · 핵이식 · 형질전환 · 성제어 · 줄기세포</h2><ul>
+<li>정자 처리: <b>swim-up</b>(위로 헤엄친 정자) · <b>Percoll 밀도구배</b>(바닥 펠렛) <span class="st">★</span> · 수정능 획득 = heparin·caffeine·Ca-ionophore</li>
+<li>소 IVF 성숙 TCM199 + FCS + FSH·LH·E2, 38.5~39℃, 5% CO₂, 20~24h → 6~7일 배반포 · block: 소·양 8~16세포 / 돼지 4세포</li>
+<li><b>ICSI: 1극체 6시 또는 12시, 정자는 3시 방향 주입</b> <span class="st">★</span> · holding(둥근 끝) vs injection(날카로운 끝) · 운동성 없는 정자도 OK</li>
+<li>SCNT: 탈핵(흡인, Hoechst 33342) → 위란강에 체세포 주입 → 전기 융합 → 활성화(ionomycin)</li>
+<li><b>형질전환</b> = 전핵 미세주입 · 정자 매개 · ES 키메라 · 체세포 핵이식 <span class="st">★</span> / transfection(비바이러스) vs transduction(바이러스)</li>
+<li><b>성제어</b> = X/Y 정자 분리(유세포분석기, X가 DNA 많음) · 수정란 성감별(PCR) · 체세포 핵이식 <span class="st">★</span></li>
+<li>줄기세포: ESC = ICM, 만능(윤리·기형종) · MSC = 골·연골·지방(상업 최다) · HSC = 혈액 · iPSC = Oct3/4·Sox2·Klf4·c-Myc</li>
+</ul></section>
+<footer>수정란이식학(인공수정학) · 10장-1 ~ 11장-3 정리본 기준 · 정리본과 교과서가 다르면 교과서 우선</footer>
+</main>
+
+</body>
+</html>
