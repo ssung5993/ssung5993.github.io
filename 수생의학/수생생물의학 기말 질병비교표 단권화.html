@@ -1,0 +1,830 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>기말 질병 비교표·키워드</title><style>@font-face{font-family:'GmarketSans';src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');font-weight:500;font-display:swap;}
+@font-face{font-family:'GmarketSans';src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');font-weight:700;font-display:swap;}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:#d6d6d6;font-family:'GmarketSans','맑은 고딕','Malgun Gothic','Apple SD Gothic Neo',sans-serif;font-weight:500;color:#111;font-size:13.6px;line-height:1.6;}
+#src{position:absolute;left:-9999px;top:0;width:210mm;padding:0 11mm;}
+#pages{padding:14px 0 30px;}
+.page{position:relative;width:210mm;height:297mm;margin:0 auto 14px;background:#fff;padding:12mm 11mm 14mm;box-shadow:0 2px 10px rgba(0,0,0,.25);overflow:hidden;}
+.page .run{display:flex;justify-content:space-between;font-size:10.5px;color:#6b6b6b;border-bottom:1px solid #ccc;padding-bottom:2px;margin-bottom:8px;}
+.page .run b{color:#c62828;}
+.page .pno{position:absolute;right:11mm;bottom:6mm;font-size:11px;color:#6b6b6b;}
+.page.auto{height:auto;min-height:297mm;}
+
+/* 제목 */
+h1.big{font-size:25px;font-weight:700;margin:2px 0 4px;padding-bottom:5px;border-bottom:2px solid #111;letter-spacing:-.4px;}
+h1.big .num{color:#c62828;margin-right:6px;}
+h1.big .en{font-size:13px;color:#6b6b6b;font-weight:500;margin-left:6px;}
+.sub{font-size:12.8px;color:#6b6b6b;margin:0 0 10px;}
+.part{font-size:12px;font-weight:700;color:#c62828;letter-spacing:1px;margin:0 0 -2px;}
+h2{font-size:20px;font-weight:700;margin:16px 0 7px;padding-bottom:3px;border-bottom:1px solid #111;}
+h2 .en{font-size:13px;color:#6b6b6b;font-weight:500;margin-left:5px;}
+h3{font-size:18px;font-weight:700;margin:12px 0 5px;}
+h4{font-size:16.5px;font-weight:700;margin:9px 0 4px;}
+h5{font-size:15.5px;font-weight:700;margin:7px 0 3px;}
+p{margin:3px 0;}
+.pg{font-size:10.5px;color:#6b6b6b;font-weight:500;margin-left:4px;}
+
+/* 리스트 */
+ul.d{list-style:none;margin:3px 0 5px;padding:0;}
+ul.d>li{position:relative;padding-left:16px;margin:2px 0;}
+ul.d>li::before{content:"◆";position:absolute;left:0;top:1px;font-size:9px;}
+ul.c{list-style:none;margin:1px 0 3px;padding:0;}
+ul.c>li{position:relative;padding-left:16px;margin:1px 0 1px 16px;font-size:12.8px;}
+ul.c>li::before{content:"✓";position:absolute;left:0;top:0;color:#c62828;font-weight:700;}
+
+/* 강조 */
+.r{color:#c62828;font-weight:700;}
+.nv{color:#1f3a68;font-weight:700;}
+.gr{color:#6b6b6b;}
+.hl{background:linear-gradient(transparent 58%,#fadcdc 58%);}
+.sp{font-family:'Times New Roman',serif;font-style:italic;}
+.small{font-size:11.8px;color:#6b6b6b;}
+
+/* 태그 */
+.tg{display:inline-block;font-size:10.5px;font-weight:700;padding:0 4px;border:1px solid;border-radius:2px;margin-left:3px;line-height:1.45;vertical-align:1px;white-space:nowrap;}
+.tg.s{color:#c62828;border-color:#c62828;}
+.tg.n{color:#1f3a68;border-color:#1f3a68;}
+.tg.b{color:#6b6b6b;border-color:#9a9a9a;font-weight:500;}
+.tg.k{color:#fff;background:#111;border-color:#111;}
+
+/* 표 */
+.tw{overflow-x:auto;}
+table{border-collapse:collapse;width:100%;font-size:11.6px;line-height:1.5;margin:4px 0 10px;}
+caption{font-size:15.5px;font-weight:700;text-align:left;padding:0 0 3px;}
+th,td{border:1px solid #9a9a9a;padding:4px 6px;vertical-align:middle;text-align:left;}
+thead th{background:#dee6ef;text-align:center;font-weight:700;}
+td.k{background:#f2efe8;font-weight:700;}
+tr.hi td{background:#fff7f7;}
+tr.hi td.k{background:#f5e6df;}
+td.c,th.c{text-align:center;}
+
+/* 박스 */
+.box{border:1.5px dashed #c62828;padding:7px 11px;margin:7px 0 10px;}
+.box .t,.note .t{display:block;font-weight:700;color:#c62828;margin-bottom:2px;}
+.note{border:1px solid #9a9a9a;background:#fafafa;padding:7px 11px;margin:7px 0 10px;}
+.side{float:right;width:44%;margin:2px 0 8px 12px;border:1px solid #9a9a9a;border-left:3px solid #111;background:#fafafa;padding:6px 10px;font-size:12.8px;}
+.side .t{display:block;font-weight:700;margin-bottom:2px;}
+.clear{clear:both;}
+.comment{border:1px solid #111;padding:8px 12px;margin:0 0 12px;font-size:12.8px;line-height:1.7;}
+.comment b.tag{display:block;}
+.info{font-size:12.8px;border:1px solid #9a9a9a;background:#fafafa;padding:6px 10px;margin:0 0 10px;}
+.legend{font-size:11.8px;color:#6b6b6b;margin:-4px 0 10px;}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:6px 0 10px;font-size:12.4px;}
+.flow span{border:1px solid #111;padding:3px 8px;background:#fff;}
+.flow span.h{background:#fadcdc;}
+.flow i{font-style:normal;font-weight:700;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start;}
+
+/* 그림 */
+figure{margin:6px 0 10px;text-align:center;}
+figure img{max-width:100%;height:auto;border:1px solid #ccc;}
+figure.sm img{max-width:62%;}
+figure svg{width:100%;height:auto;display:block;margin:0 auto;}
+figcaption{font-size:11.8px;color:#6b6b6b;margin-top:3px;}
+svg text{font-family:'GmarketSans','맑은 고딕',sans-serif;}
+
+/* 좌측 목차 */
+#nav{position:fixed;left:0;top:0;bottom:0;width:230px;overflow-y:auto;background:#fff;border-right:1px solid #9a9a9a;padding:14px 12px 30px;font-size:12.4px;z-index:9;}
+#nav .nt{font-weight:700;font-size:13px;border-bottom:2px solid #111;padding-bottom:4px;margin-bottom:6px;}
+#nav a{display:block;color:#111;text-decoration:none;padding:2px 4px;border-radius:2px;line-height:1.4;}
+#nav a.l1{font-weight:700;margin-top:7px;}
+#nav a.l1 .n{color:#c62828;margin-right:3px;}
+#nav a.l2{padding-left:14px;font-size:11.8px;color:#333;}
+#nav a:hover,#nav a.on{background:#fadcdc;}
+@media (min-width:1300px){#pages{margin-left:230px;}}
+@media (max-width:1299px){
+ #nav{position:sticky;top:0;bottom:auto;width:auto;height:auto;border-right:none;border-bottom:1px solid #9a9a9a;padding:6px 8px;display:flex;flex-wrap:wrap;gap:4px;}
+ #nav .nt,#nav a.l2{display:none;}
+ #nav a.l1{margin:0;border:1px solid #111;font-size:11.8px;padding:2px 7px;}
+}
+@media (max-width:820px){
+ .page{width:100%;height:auto !important;min-height:0;padding:6mm 5mm 12mm;}
+ .two{grid-template-columns:1fr;}
+ .side{float:none;width:auto;margin:6px 0;}
+ figure.sm img{max-width:100%;}
+}
+@media print{
+ @page{size:A4;margin:0;}
+ body{background:#fff;}
+ #nav{display:none;}
+ #pages{margin:0;padding:0;}
+ .page{margin:0;box-shadow:none;page-break-after:always;}
+ .page:last-child{page-break-after:auto;}
+}
+
+/* ===== 형광펜·펜 필기 ===== */
+.inklayer{position:absolute;left:0;top:0;width:100%;height:100%;z-index:50;pointer-events:none;touch-action:none;overflow:visible;}
+body.inkon .page{touch-action:none;}
+#inktoggle{position:fixed;right:14px;bottom:14px;z-index:200;font-family:inherit;font-weight:700;font-size:13px;
+  padding:9px 14px;border:1.5px solid #111;border-radius:20px;background:#fff;color:#111;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.25);}
+#inktoggle[aria-pressed="true"]{background:#c62828;border-color:#c62828;color:#fff;}
+#inkbar{position:fixed;right:14px;bottom:58px;z-index:200;display:none;background:#fff;border:1.5px solid #111;
+  border-radius:10px;padding:8px;box-shadow:0 3px 12px rgba(0,0,0,.28);font-size:12px;max-width:240px;}
+#inkbar.open{display:block;}
+#inkbar .inkrow{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:7px;}
+#inkbar .inkt{width:30px;height:28px;border:1.5px solid #bbb;border-radius:6px;background:#fff;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;padding:0;}
+#inkbar .inkt i{display:block;width:19px;}
+#inkbar .inkt.er{font-size:14px;font-weight:700;color:#444;}
+#inkbar .inkt.sel{border-color:#111;border-width:2px;background:#fdf1f1;}
+#inkbar .inkrow2{display:flex;flex-wrap:wrap;gap:5px;align-items:center;}
+#inkbar .inkrow2 button{font-family:inherit;font-size:11.5px;padding:4px 8px;border:1px solid #9a9a9a;border-radius:5px;
+  background:#fafafa;color:#111;cursor:pointer;}
+#inkbar .inkrow2 button.arm{border-color:#c62828;color:#c62828;font-weight:700;}
+#inkbar .inkrow2 label{display:flex;align-items:center;gap:4px;font-size:11.5px;color:#444;cursor:pointer;width:100%;margin-top:2px;}
+@media (max-width:820px){
+  #inktoggle{right:10px;bottom:10px;}
+  #inkbar{right:10px;bottom:54px;left:10px;max-width:none;}
+}
+@media print{#inktoggle,#inkbar{display:none !important;}}
+</style></head><body><div id="nav"></div><div id="pages"></div><div id="src"><section class="u">
+<h1 class="big" id="top" data-nav="1" data-navt="들어가며">기말 범위 — 질병별 비교표 &amp; 결정 키워드 <span class="en">수생생물의학 · 바이러스성 질병 ③ + 세균성 질병</span></h1>
+<div class="sub">기존 정리본 2개(바이러스성 질병 ③ p.1~29 / 세균성 질병 p.1~163)에서 증상·어종·특징만 뽑아 재배열한 <b>대조용 파일</b></div>
+<div class="legend">✎ <b>필기</b> — 오른쪽 아래 <b>✎ 필기</b> 버튼을 누르면 형광펜 4색·펜 3색·지우개가 나온다. 기본은 <b>펜(S펜)·마우스</b>로만 그어지고 손가락은 화면 넘김용(체크하면 손가락도 가능). 필기는 <b>이 브라우저에만</b> 저장된다.</div>
+<div class="legend">표 보는 법 — <span class="r">빨강</span> 그 질병에만 있는 것 · <b>굵게</b> 시험에 자주 나온 것 · <span class="tg k">기출</span> 기출 출처 · 자세한 설명과 사진은 원래 정리본 2개 참고</div>
+<div class="comment"><b class="tag">comment</b>
+질병 수가 35개가 넘어가면 "이 병의 증상"을 외우는 방식으로는 시험장에서 안 꺼내진다. 문제는 거꾸로 나오기 때문이다 — <b>소견을 던져주고 질병을 맞히라고</b> 한다. 그래서 이 파일은 세 번 뒤집어 놨다.<br>
+<b>PART Ⅰ</b> 질병 → 증상 (복습용 비교표) · <b>PART Ⅱ</b> <span class="r">소견 → 질병</span> (결정 키워드 사전, 이게 핵심) · <b>PART Ⅲ</b> 흔한 증상 하나에 여러 질병이 걸릴 때 <b>가르는 포인트</b> · <b>PART Ⅳ</b> 어종 → 질병.<br>
+시험 직전에는 PART Ⅱ·Ⅲ만 봐도 된다.</div>
+<div class="tw"><table>
+<thead><tr><th style="width:10%">PART</th><th style="width:26%">방향</th><th>쓰는 때</th></tr></thead>
+<tbody>
+<tr><td class="k">Ⅰ</td><td>질병 → 증상·어종·특징</td><td>한 질병을 통째로 복습할 때 / 빈칸 채우기형 문제</td></tr>
+<tr class="hi"><td class="k">Ⅱ</td><td><span class="r">소견 → 질병</span></td><td>"다음 소견을 보이는 질병은?" 유형 — <b>가장 많이 나오는 형태</b></td></tr>
+<tr class="hi"><td class="k">Ⅲ</td><td>겹치는 증상 → 가르는 포인트</td><td>보기 5개가 다 비슷해 보일 때</td></tr>
+<tr><td class="k">Ⅳ</td><td>어종 → 질병</td><td>"넙치에서 ○○가 관찰되었다" 같은 증례형 문제</td></tr>
+</tbody></table></div>
+</section>
+
+<!-- ================= PART Ⅰ ================= -->
+<p class="part glue">PART Ⅰ</p>
+<h1 class="big glue" id="p1" data-nav="1" data-navt="Ⅰ. 질병별 비교표"><span class="num">Ⅰ.</span>질병별 비교표 <span class="en">disease → signs · host · keyword</span></h1>
+<section class="u">
+<h2 id="p1-1" data-nav="2">1. 바이러스성 질병 <span class="pg">바이러스 ③ p.1~29</span></h2>
+<div class="tw"><table style="font-size:10.4px">
+<thead><tr><th style="width:9%">질병</th><th style="width:13%">원인체</th><th style="width:13%">어종 · 시기</th><th style="width:8%">표적</th><th style="width:30%">주요 증상</th><th>★ 결정 키워드</th></tr></thead>
+<tbody>
+<tr class="hi"><td class="k">ISA<br><span class="small">전염성 연어빈혈증</span></td><td>ISAV<br>Orthomyxo · <b>Isavirus</b><br>(−)ssRNA 8분절</td><td>대서양연어·브라운송어·무지개송어<br><b>해수 가두리</b> 늦봄·늦가을</td><td>모든 장기 <b>혈관내피</b></td><td><b>외부</b> 가두리 벽 가까이 무기력, 창백한 아가미, 안구돌출, 복부 팽만, <span class="r">전안방 출혈</span>, 복부 피부 출혈, 비늘주머니 부종<br><b>내부</b> 복강·심낭 황색~혈액성 삼출액, 간 암적색, 비장 종대(모서리 둥긂), 장 점막 암적색(내강엔 피 X), 신장 종대<br><b>혈액</b> Hct 말기 &lt;10, 미성숙 적혈구↑</td><td><span class="r">혈관에서 멀리 떨어진 간의 대상(zonal) 괴사</span> — 어류엔 간소엽이 없어서<br><b>HPR 결손 = 고병원성</b> / HPR0 = 비병원성<br>충혈(선홍)↔울혈(암적) 순환장애 세트<br>SHK-1·ASK 20℃ <span class="tg k">'25기말 7 · '24기말 18</span></td></tr>
+<tr class="hi"><td class="k">SAV<br><span class="small">췌장병(PD)<br>수면병(SD)</span></td><td>SPDV<br>Togaviridae · <b>Alphavirus</b><br>(+)ssRNA</td><td>대서양연어 → 췌장병<br>무지개송어 → 수면병<br><b>전 생활사 단계</b></td><td>췌장 → 심장 → 골격근 <b>(순차)</b></td><td>폐사 <b>1~2주 전 갑작스런 식욕 저하</b><br><span class="r">분변 덩어리(faecal cast) 증가</span>, 노란 점액성 장내용물<br>길고 마른 <b>runt</b>(체지방·유문수 지방 소실)<br>무기력 유영 → 물살에 밀려 부딪혀 미란·궤양</td><td><span class="r">수조 바닥에 옆으로 누움</span> = 수면병(적색근 광범위 괴사)<br>PD와 SD는 <b>다른 병이 아니라 같은 병의 순차적 단계</b><br>SAV1·2 담수+해수 / 3~6 해수만<br>CHSE-214 20℃ <span class="tg k">'25기말 9 · '22중간 18</span></td></tr>
+<tr><td class="k">HSMI</td><td>PRV-1 · Orthoreovirus<br>dsRNA</td><td>대서양연어</td><td>심장·골격근</td><td>심장·골격근 염증</td><td>이름 그대로 — Heart and Skeletal Muscle Inflammation</td></tr>
+<tr class="hi"><td class="k">EIBS<br><span class="small">적혈구 봉입체<br>증후군</span></td><td><b>PRV-2</b> · Orthoreovirus</td><td>은연어·왕연어<br><b>10~15℃</b> / 담수·해수 모두</td><td><b>적혈구</b></td><td>무기력, <b>Hct &lt;10%</b>의 극심한 빈혈<br>창백한 아가미·내장, <b>비장 종대</b>, 피부 색소 이상<br>무증상 보균 → 수온 변동·과밀 스트레스로 발병</td><td><span class="r">적혈구 세포질의 호염기성 봉입체 0.8~2 µm, 여러 개</span><br>smudge cell · 적혈구 탐식 · erythroblast 다수<br><b>비장에 hemosiderin</b> 침착<br>교과서엔 아직 "원인체 미동정" <span class="tg k">'24기말 13</span></td></tr>
+<tr><td class="k">VEN</td><td>이리도바이러스류<br>dsDNA</td><td>청어 등 소하성·해산어 20종↑<br><b>어린 개체</b></td><td>적혈구</td><td>성체 청어는 무증상 / 어린 개체는 빈혈, <b>거의 흰 아가미</b>, 창백한 내장</td><td><span class="r">호산성 봉입체 1~4 µm, 한쪽에 하나</span> (EIBS와 정반대)</td></tr>
+<tr class="hi"><td class="k">TSV<br><span class="small">타우라 증후군</span></td><td>Dicistroviridae<br><b>Aparavirus</b> · (+)ssRNA<br>32 nm</td><td><b>흰다리새우</b> 감수성 최고<br>PL 입식 <b>14~40일</b><br>알·수정란·유생은 X</td><td>큐티클 상피<br>(외·중배엽)</td><td><b>급성</b> <span class="r">red tail</span>(미선·유영지 적색 색소포 확장), 무른 껍질, 빈 장, <b>탈피 중 폐사</b><br><b>전환기</b> 큐티클의 불규칙한 <b>흑색 반점</b>(멜라닌화)<br><b>만성</b> 무증상·보균, 스트레스 저항↓</td><td><span class="r">급성기에 LO가 멀쩡하다</span> (↔ YHV)<br>괴사세포 잔해 <b>"peppered · buckshot-riddled"</b> = 진단적<br>급성기엔 <b>혈구 침윤 없음</b> ↔ 전환기엔 현저<br>수직+수평 전파 <span class="tg k">'24기말 21 · '22기말 20</span></td></tr>
+<tr class="hi"><td class="k">YHV1<br><span class="small">노랑머리병</span></td><td>Roniviridae<br><b>Okavirus</b> · (+)ssRNA</td><td><b>블랙타이거</b> 감수성 최고<br>PL15 이후 / 흰다리는 입식 50~70일</td><td>외·중배엽<br>(TSV와 동일)</td><td>먹이를 평소보다 많이 먹다가 <b>갑자기 중단</b><br>전체 탈색 + <span class="r">두흉부가 노랗게</span><br>첫 증상 후 <b>3~5일에 100% 폐사</b></td><td><span class="r">급성기 LO·아가미·식도의 미만성 괴사</span> — TSV와 가르는 유일한 기준<br>노란 두흉부 = 아래의 <b>노란 간췌장</b>이 비쳐 보임<br>8개 유전자형 중 <b>YHV1만</b> WOAH / YHV2 = GAV <span class="tg k">'23기말 20</span></td></tr>
+<tr><td class="k">IMNV<br><span class="small">전염성 근괴사</span></td><td><b>Totiviridae</b>(잠정)<br>40 nm</td><td>흰다리새우 <b>치하·준성체</b><br>브라질·인도네시아</td><td><b>횡문근</b><br>(골격근 &gt; 심근)</td><td>스트레스(투망·급이·염분·수온 급변) 후 <b>갑작스런 고폐사 40~70%</b><br>복부 끝 체절과 미선이 <span class="r">하얗게(백탁)</span></td><td><b>LO 비대 — 정상의 3~4배</b> + LOS<br>횡문근 <b>응고괴사</b> + 근섬유 사이 부종<br>교본은 ssRNA지만 Totiviridae는 보통 dsRNA <span class="tg k">'22기말 19</span></td></tr>
+</tbody></table></div>
+</section>
+
+<section class="u">
+<h2 id="p1-2" data-nav="2">2. 세균성 — 그람양성 <span class="pg">세균 p.4~39</span></h2>
+<div class="tw"><table style="font-size:10.4px">
+<thead><tr><th style="width:9%">질병</th><th style="width:13%">원인체</th><th style="width:13%">어종 · 시기</th><th style="width:8%">표적</th><th style="width:30%">주요 증상</th><th>★ 결정 키워드</th></tr></thead>
+<tbody>
+<tr class="hi"><td class="k">어류 결핵</td><td><b>NTM</b>(비결핵성)<br><i>M. marinum</i> · fortuitum · chelonae<br>그람+ <b>항산성</b></td><td>담수·해수 <b>150종 이상</b><br>관상어·식용어<br>따뜻한 수온</td><td>전신<br>(대식세포 내)</td><td>매우 <b>만성</b> — 증상 없이도 폐사율 50%, 감염어 4~8주 생존<br>지느러미·꼬리 부식, 점액 과다, 탈색, 비늘 탈락, 궤양성 피부 괴사<br><b>척추 만곡·성장 정체</b>, 안구돌출, 복수<br>간·신장·비장 비대 + <span class="r">회백색 육아종 결절</span></td><td><span class="r">결절 중심의 건락성(치즈 모양) 괴사 + 석회화</span><br>Ziehl–Neelsen <b>강한 항산성</b>(3% 탈색에도 빨강)<br><b>Löwenstein–Jensen</b> 배지 / <i>marinum</i>은 광발색균<br>난태생어는 <b>경란 수직감염</b> / 인수공통 <b>fish tank granuloma</b> <span class="tg k">'25중간 2 · '24중간 24</span></td></tr>
+<tr class="hi"><td class="k">노카르디아증</td><td><i>N. asteroides</i>(담수)<br><i>N. seriolae</i>(해산)<br>약한 그람+</td><td>asteroides: 네온테트라·무지개송어·가물치<br>seriolae: <b>방어</b>·잿방어·넙치<br><b>늦여름~초가을</b></td><td>피부·근육<br>→ 내부 장기</td><td><b>창상 감염</b>이 대부분(선별 작업 중 비늘 탈락 등)<br>이상 유영, 식욕부진, 입·복부 팽만<br><b>초기</b> 감염 부위 <b>화농성 염증</b> → <b>후기</b> 결절성 피부 병변 → 궤양 → 노란 건락성<br>나이 든 개체는 외부 증상 없이 내부 장기에 <span class="r">크림색 결절</span></td><td><span class="r">부분 항산성 + 염주 모양으로 가지 친 균사(beaded branching)</span> — 1% 약한 산으로 탈색<br>혈액한천 2~7일이면 집락(결핵균보다 훨씬 빠름)<br>37℃에서 자라는 건 <i>asteroides</i>뿐 → 그것만 인수공통 <span class="tg k">'25중간 3 · '21통합 24</span></td></tr>
+<tr class="hi"><td class="k">BKD<br><span class="small">세균성 신장병</span></td><td><i>Renibacterium<br>salmoninarum</i><br>그람+ <span class="r">비항산성</span> 쌍간균</td><td>연어과(태평양연어 폐사 80%)<br>+ 은어·피라미<br><b>15℃ 이하</b></td><td>신장<br>(식세포 내)</td><td><b>만성</b> — 낮은 폐사가 지속되어 누적 폐사율↑<br>평형 상실, 안구돌출+눈 병변, <b>각막 혼탁</b><br>지느러미·<b>측선 주변 출혈</b>, 체색 흑화, 복부 팽만, <b>창백한 아가미</b><br>신장·비장·간 종대 + <span class="r">크림색 육아종</span>(신장에서 가장 현저)</td><td><span class="r">근육 안의 공동(cavity)</span> — 혈액 섞인 건락물로 참, 자르면 텅 빔<br><b>간 표면을 덮은 위막(false membrane)</b><br>육아종이 <b>피막화되지 않아</b> 경계가 흐림(↔노카르디아)<br>KDM-2 · 15℃ · <b>2~6주</b>, PAS+ / 난황 통한 수직감염 <span class="tg k">'25중간 5 · '24중간 10</span></td></tr>
+<tr class="hi"><td class="k">연쇄구균증</td><td><i>S. iniae</i>(β)<br><i>S. parauberis</i>(α)<br><i>L. garvieae</i>(α)<br>그람+ 구균, <b>catalase·oxidase −</b></td><td><b>넙치</b> 등 해산어<br><span class="r">100 g~출하 크기</span>가 더 감수성<br>parauberis 봄 / <b>iniae 여름~가을</b></td><td>중추신경<br>(간세포 내)</td><td>출혈성 패혈증 + <span class="r">화농성 안구돌출</span>(한쪽/양쪽), 눈 혼탁·출혈<br>턱·가슴·꼬리지느러미의 <b>농양</b><br>넙치: <b>탈장</b>, 배·등지느러미 기저부 발적<br>혈액성 복수, 비장 종대·발적, <b>창백한 간</b></td><td><span class="r">뇌수막뇌염 → 선회 등 신경 증상</span> (뇌 친화성)<br>확진은 <b>뇌에서 배양</b><br>국내 양식 세균병 <b>1위(제주 25%)</b><br>β-용혈 = iniae·agalactiae뿐 <span class="tg k">'25중간 6 · '23중간 14</span></td></tr>
+</tbody></table></div>
+</section>
+
+<section class="u">
+<h2 id="p1-3" data-nav="2">3. 세균성 — Vibrionaceae <span class="pg">세균 p.40~79</span></h2>
+<div class="tw"><table style="font-size:10.4px">
+<thead><tr><th style="width:10%">질병</th><th style="width:13%">원인체</th><th style="width:15%">어종 · 시기</th><th style="width:30%">주요 증상</th><th>★ 결정 키워드</th></tr></thead>
+<tbody>
+<tr class="hi"><td class="k">저수온성<br>비브리오병<br><span class="small">Hitra disease</span></td><td><i>Aliivibrio<br>salmonicida</i></td><td>대서양연어·무지개송어·<b>대서양 대구</b><br><span class="r">&lt;15℃ 늦가을·겨울·초봄</span><br>해상 가두리</td><td><b>급성 용혈성 출혈성 패혈증</b> → 빈혈<br>무기력, 섭식 중단, 체색 흑화, 안구돌출, 항문 종창, <b>창백한 아가미</b><br>배 쪽과 가슴·배·뒷지느러미 기저부 <b>점상출혈</b><br>복수, 비장 종대, 출혈성 장염, 전신 부종</td><td>1979년 노르웨이 <b>Hitra 섬</b>에서 이름<br><span class="r">극편모 최대 9개</span>(V. anguillarum은 1개)<br><b>TCBS에서 안 자람</b>, 1~22℃ 최적 15℃<br>혈관 안에 세균 다수 <span class="tg k">'25중간 7 · '24중간 14</span></td></tr>
+<tr class="hi"><td class="k">비브리오병<br><span class="small">해수 절창병<br>red pest</span></td><td><i>Vibrio<br>anguillarum</i></td><td>담수·해수 <b>50종 이상</b><br>연어·터봇 10~11℃<br>뱀장어 17℃↑<br><b>봄·늦여름</b></td><td><b>심급성</b> 심한 심근병증 → <span class="r">안와·복부 수종(dropsy)</span>, 어린 개체 급사<br><b>급성</b> 붉은 반점 → 종기 → <b>궤양</b>, 장 확장 + 맑은 점성액, 부레 확장<br><b>만성</b> 피부 병변이 육아종성으로, 장기 사이 섬유소성 유착, 눈 혼탁→궤양→안구 소실</td><td><b>TCBS 노란 집락</b> · 극편모 1개 · 최적 pH 8<br><span class="r">pH 기울기 때문에 후장·직장 병변이 가장 심함</span><br>O1 해산어·연어 / O2 담수어<br>만성엔 용혈 → melanomacrophage center에 <b>hemosiderin</b> <span class="tg k">'25중간 8</span></td></tr>
+<tr><td class="k">비브리오병</td><td><i>V. ordalii</i></td><td>연어과(코호연어), 일본 은어·조피볼락</td><td><i>V. anguillarum</i>과 거의 동일 — 배지느러미·항문 주변 괴사·출혈, 간·비장 흰 반점, 비장 종대</td><td><span class="r">혈액보다 근육(골격근·심근·평활근)에 집락이 더 많다</span><br><b>TCBS·MacConkey 둘 다 안 자람</b> / 과거 biotype Ⅱ</td></tr>
+<tr class="hi"><td class="k">장관 백탁증</td><td><i>V. ichthyoenteri</i></td><td><span class="r">넙치 자어</span>만<br>부화 <b>2주째~착저기</b></td><td><b>장관이 불투명하게 하얘짐</b>, 장 괴사, 높은 폐사<br>육성이 아니라 <b>종묘 단계</b>의 병</td><td><span class="r">혈중으로 안 퍼지고 장관 점막 상피에서만 증식</span> → 박리성 카타르성 장관염<br>TCBS 노랑 / 감염원은 사육수·로티퍼·알테미아 추정 <span class="tg k">'25중간 13 · '23중간 17</span></td></tr>
+<tr><td class="k">발광<br>비브리오병</td><td><i>V. harveyi</i><br>(Harveyi clade)</td><td>보리새우류·해산어<br>최적 30~35℃ (4℃ 이하 X)</td><td>안구 질환, 위장관염, 아가미 병변, 비늘 돌출, 근육 괴사, 피부 궤양 — 매우 다양</td><td><span class="r">어둠 속에서 새우 몸 일부가 빛남</span><br>bright-red syndrome · 세균성 white tail</td></tr>
+<tr class="hi"><td class="k">AHPND<br><span class="small">EMS</span></td><td><i>V. parahaemolyticus</i><br><b>VpAHPND</b></td><td>흰다리새우·블랙타이거<br>덥고 건조한 계절(4~7월)<br>PL 입식 후 <b>10~35일</b></td><td>창백~흰 간췌장(HP), 심한 <b>위축</b><br>연갑, 장 내용물 없음<br>HP 안에 <b>검은 반점·줄</b>(멜라닌화된 tubule)<br>HP tubule 상피 탈락, B·F·R 세포 감소</td><td><span class="r">원인은 종이 아니라 70 kbp 플라스미드의 PirA·PirB 독소</span> — 같은 독소가 <i>V. owensii</i>·<i>harveyi</i>에도<br><b>손가락으로 눌러도 잘 안 뭉개짐</b><br>저염(&lt;20 ppt)이면 발생↓ <span class="tg k">'24중간 6</span></td></tr>
+<tr class="hi"><td class="k">유결절증<br><span class="small">pasteurellosis<br>유사결핵</span></td><td><i>P. damselae</i><br>subsp. <b>piscicida</b></td><td>해산어(방어·참돔·농어)<br><b>18℃ 이상</b> 늦봄~늦가을</td><td><b>급성</b> 비특이적 패혈증<br><b>만성</b> 비장·신장·간에 <span class="r">1~2 mm 백색 결절</span></td><td>결핵이 아닌데 결핵처럼 보여서 <b>유사결핵</b><br><b>비운동성 · 양극염색(bipolar)</b> · TCBS X · 37℃ X<br>세포 내 기생 / 백신 O <span class="tg k">'25중간 10 · '23중간 18</span></td></tr>
+<tr><td class="k">피부 궤양<br>·패혈증</td><td><i>P. damselae</i><br>subsp. <b>damselae</b></td><td>어류·갑각류·연체·고래·<b>사람</b><br>20~30℃</td><td>체표 궤양, 패혈증</td><td><b>운동성 O · TCBS 초록 집락 · 37℃ O</b>(아종끼리 정반대)<br>사람에서 <span class="r">괴사성 근막염</span> → 인수공통</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="u">
+<h2 id="p1-4" data-nav="2">4. 세균성 — Aeromonas · Pseudomonas <span class="pg">세균 p.80~118</span></h2>
+<div class="tw"><table style="font-size:10.1px">
+<thead><tr><th style="width:10%">질병</th><th style="width:13%">원인체</th><th style="width:15%">어종 · 시기</th><th style="width:30%">주요 증상</th><th>★ 결정 키워드</th></tr></thead>
+<tbody>
+<tr class="hi"><td class="k">절창병<br><span class="small">furunculosis</span></td><td><i>A. salmonicida</i><br>subsp. <b>salmonicida</b><br>(Typical)</td><td>연어과(무지개송어는 상대적 저항)<br><span class="r">12.8~21.1℃</span><br>호주·뉴질랜드 외 전 세계</td><td><b>심급성</b> fingerling(parr) — 증상 없이 급사, <span class="r">furuncle이 안 보임</span><br><b>급성</b> 폐사 2~3일 전 식욕부진 + <b>전형적 furuncle</b>, 신장 간질 괴사, 비장 ellipsoid에 대식세포 침윤<br><b>만성</b> 종기가 흉터로 아물지만 <b>체중이 안 늠</b></td><td><span class="r">furuncle은 외부 상처가 아니라 혈류를 타고 온 세균이 근육·피부에 자리 잡아 생김</span><br><b>갈색 확산색소 + · indole −</b> = Typical의 기준<br>비운동성·저온성 · 절대병원체<br>수정란 <b>아이오딘 소독</b>으로 수직전파 차단 <span class="tg k">'23중간 20·25</span></td></tr>
+<tr class="hi"><td class="k">궤양병<br><span class="small">금붕어 궤양병<br>잉어 erythrodermatitis</span></td><td><b>Atypical</b><br><i>A. salmonicida</i></td><td>연어과 + <b>비연어과</b>(넙치·조피볼락·뱀장어·대구)<br><b>10℃ 이상</b><br>조피볼락 10~17℃ 겨울~봄</td><td>흰색 융기 반점 → <span class="r">가장자리가 너덜너덜한 붉은 궤양</span><br>손톱 크기, <b>두부 뒤 측선 위</b>·꼬리지느러미 기저부에 빈발<br>창백한 아가미+점상출혈, 신장·비장 종대<br>심하면 복벽이 뚫려 <b>탈장</b></td><td>급성 패혈증보다 <b>외부 궤양</b> 중심 + 2차 감염<br><b>갈색색소 X · indole +</b> = Atypical<br>만성기엔 진피·비장·신장에 <b>육아종</b>까지 <span class="tg k">'25중간 9 · '23중간 21</span></td></tr>
+<tr class="hi"><td class="k">MAS<br><span class="small">운동성 에로모나스<br>패혈증</span></td><td><i>A. hydrophila</i> · <i>veronii</i><br><i>caviae</i> · <i>sobria</i><br><span class="r">O/129 저항</span></td><td>담수어 전반(<b>메기</b>·잉어)<br>최적 28℃ <b>여름</b><br>출하 크기에서 자주</td><td>지느러미 발적, <b>항문 염증</b>, 피부·근육 미만성 출혈, 안구돌출, 복부 팽만<br><b>홍채 출혈</b><br>혈액성 복수, 장·내장지방·근육 출혈, 신장·비장 종대·연화, 창백한 아가미</td><td><span class="r">솔방울병(입립병) = 비늘 돌출 lepidorthosis</span> — 비늘주머니 부종으로 비늘이 섬<br><b>기회감염</b>(수온·수질·취급 스트레스) — 첫 대책은 환경 개선<br>37℃ 성장 + · 백신 없음 · 16S로 종 감별 불가 → MLST <span class="tg k">'23중간 22</span></td></tr>
+<tr><td class="k">뱀장어<br>기적병</td><td>운동성 <i>Aeromonas</i></td><td>뱀장어<br>노지양식 <b>월동 후 이른 봄</b>, 먹이 투여 시작 직후</td><td>지느러미와 기부·복부 피부·<b>항문 발적 및 출혈반</b><br>복부 내출혈 반점, 두부·구간부·미부 피부 괴사 → 궤양<br>간 울혈 암적색·지방변성, 신장 종창, 박리성 카타르성 장염</td><td><span class="r">소화관에서 증식 → 장독소 → 독혈증 → 패혈증</span><br>실제로는 red pest보다 <b>red fin disease</b>로 더 부름<br>(red pest는 원래 <i>V. anguillarum</i>) <span class="tg k">'24중간 17</span></td></tr>
+<tr class="hi"><td class="k">은어 세균성<br>출혈성 복수증</td><td><i>P. plecoglossicida</i></td><td>은어<br><b>15~20℃</b>, 5월 하순~7월 상순<br><span class="r">양성용 수조 수용 후 10일째</span></td><td>안구 출혈, 항문 확장·출혈, 두부·하악 발적·출혈<br><b>아가미 빈혈</b><br><span class="r">출혈성 복수</span>, 복강벽·내장 점상출혈, 직장 출혈</td><td>이름이 곧 숙주 — <i>Plecoglossus</i>(은어) + <b>-cida</b>(죽이다)<br>피부·아가미로 침입 → 패혈증 <span class="tg k">'25중간 14 · '23중간 6</span></td></tr>
+<tr class="hi"><td class="k">부세<br>내장백점병<br><span class="small">VWND</span></td><td><i>P. plecoglossicida</i></td><td><b>부세</b>(large yellow croaker)<br>16~19℃</td><td>쇠약, 이상 유영, 식욕부진<br><span class="r">외부 병변이 전혀 없음</span><br>복강에 다량의 복수 + <b>비장·신장·간에 크기가 제각각인 백색 결절</b></td><td>외부는 멀쩡한데 내장만 하얗게 점점이<br>조직: <b>대식세포 축적</b>으로 생긴 결절성 괴사 초점<br>냉수병(<i>F. psychrophilum</i>)과 감별 <span class="tg k">'23중간 27</span></td></tr>
+<tr class="hi"><td class="k">뱀장어<br>적점병<br><span class="small">red spot</span></td><td><i>P. anguilliseptica</i></td><td>뱀장어<br><b>봄철 저수온</b><br>(20℃ 이상이면 가라앉음)</td><td>체색 흑화, 식욕부진<br><span class="r">red spot = 표피 아래~피하까지 이어지는 깊은 출혈성 궤양</span><br>체표, 특히 <b>복부와 아래턱</b>에 현저한 점상출혈<br>종대되고 <b>선홍색인 비장</b>, melanomacrophage center 파열</td><td><span class="r">King's B에서 형광(pyoverdine)이 안 나는 유일한 Pseudomonas</span><br><b>25℃보다 15℃에서 운동성이 더 뚜렷</b><br>느리게 자람(25℃ 3~4일에 1 mm) <span class="tg k">'25중간 19 · '23중간 29</span></td></tr>
+<tr class="hi"><td class="k">참돔<br>동계병<br><span class="small">winter disease</span></td><td><i>P. anguilliseptica</i></td><td>참돔(gilthead seabream)<br>남유럽 <b>겨울</b></td><td><span class="r">외부 병변 없이 복부만 팽만</span><br><b>대리석 무늬(marbling)</b>의 충혈·연화된 간, 종대된 비장<br>복막이 물러지고 액화 + 점상출혈<br>장 확장 + <b>노랗고 고약한 냄새의 장액</b></td><td>같은 균인데 뱀장어는 피부 궤양, 참돔은 <b>내부만</b><br>터봇에선 <span class="r">뇌의 확장된 혈관을 세균 덩어리가 막아</span> 신경 증상 <span class="tg k">'24중간 19</span></td></tr>
+<tr><td class="k">잉어 백운증<br><span class="small">bacterial sliminess</span></td><td><i>Pseudomonas</i> sp.<br><b>비운동성</b> 그람−</td><td>잉어<br><span class="r">월동 중 발생 → 해동되면서 폐사</span></td><td><b>점액의 다량 분비</b>로 체표가 하얗게(백운)<br>비늘 탈락, 피부 출혈, 복수에 의한 전신 부종</td><td>상피세포 과증식 → 점액층이 <b>구름 낀 것처럼</b> 하얘짐<br>자외선 하에서 형광 / 조건발병성 → 사육환경 개선</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="u">
+<h2 id="p1-5" data-nav="2">5. 세균성 — Flavobacteriaceae · 장내세균 · 세포 내 기생 <span class="pg">세균 p.119~163</span></h2>
+<div class="tw"><table style="font-size:10.4px">
+<thead><tr><th style="width:10%">질병</th><th style="width:13%">원인체</th><th style="width:15%">어종 · 시기</th><th style="width:30%">주요 증상</th><th>★ 결정 키워드</th></tr></thead>
+<tbody>
+<tr class="hi"><td class="k">세균성<br>아가미병<br><span class="small">BGD</span></td><td><i>F. branchiophilum</i><br>flexirubin <b>음성</b><br>활주운동 <b>X</b></td><td>무지개송어 <b>치어</b>(13℃↑, 4~5월)<br>은어 5~10 g(15~17℃)<br><b>봄~초여름</b></td><td>무기력, 식욕부진, 자극에 둔한 반응<br>수면에서 입을 뻐끔, 유입수 쪽에 <span class="r">"줄 선 병사처럼(soldier-like)" 정렬</span><br>점액 과다, 창백·종대된 새엽<br>2차 새판의 <b>과형성·융합·곤봉화</b></td><td><span class="r">오직 아가미에만 — 비패혈성</span>, 체표·내부 장기 병변이 없다<br><b>NaCl 0.1% 넘으면 안 자람</b> → 거꾸로 <b>해수 약욕</b>으로 치료<br>최적 18℃, 5일째 0.5~1 mm로 느림 <span class="tg k">'25중간 16 · '23중간 30</span></td></tr>
+<tr class="hi"><td class="k">담수 컬럼나리스<br><span class="small">안장병·여름병</span></td><td><i>F. columnare</i><br>flexirubin <b>+</b><br>활주운동 뚜렷</td><td>담수어 전반<br><b>20~25℃</b>(송어 12~14℃)<br>여름</td><td>아가미·피부·지느러미의 갈색~황갈색 병소<br>피부: <span class="r">붉은 충혈 테를 두른 흰 반(plaque)</span> → 근육 노출 + 황백색 점액<br>아가미: 새엽·새판 융합 → <b>상피 파괴</b> → 완전 곤봉화 → 순환부전</td><td><span class="r">안장병 — 등지느러미 기저부에서 시작해 바깥으로 부식(보통 지느러미 부식과 반대 방향), 양옆으로 번져 몸을 두름</span><br>wet mount에서 <b>dome 모양 기둥(column)</b><br>rhizoid(뿌리 모양) 노란 집락 / NaCl 0.5%↑ X <span class="tg k">'25중간 17·18</span></td></tr>
+<tr class="hi"><td class="k">세균성 냉수병<br><span class="small">난황응고증<br>미병병 · RTFS</span></td><td><i>F. psychrophilum</i><br>flexirubin <b>+</b><br>약한 활주운동</td><td>연어과(무지개송어)<br><span class="r">치어 감수성 최고</span><br><b>12℃ 이하</b>(~16℃)<br>수직+수평</td><td><b>난황응고증</b>(전기 자어) 난황 응고 + 난황주머니 표피 문드러짐, 30~50%<br><b>미병병</b>(후기 자어) <span class="r">꼬리자루(미병부) 궤양</span>, 20%<br><b>RTFS</b>(0.2~2 g) 체표는 멀쩡하고 <span class="r">내장에만 빈혈</span>, 30~90%</td><td>미병부 = 몸통과 꼬리를 잇는 부위 → 병명의 유래<br>RTFS = <b>내장형 냉수병</b><br>회복 후 <b>척추 변형(후만·전만)</b> 또는 <b>선회 유영 + 두개골 뒤 종창 + 한쪽 흑화</b>(뇌에서 분리)<br>NaCl 1~2% X, 최적 15℃ <span class="tg k">'25중간 18 · '24중간 13</span></td></tr>
+<tr class="hi"><td class="k">해수<br>활주세균증<br><span class="small">black patch necrosis</span></td><td><i>Tenacibaculum<br>maritimum</i><br><b>carotenoid</b>(KOH 음성)</td><td>넙치·참돔·돌돔·서대<br>넙치 <b>봄 14~18℃</b><br>참돔 겨울 11~2월</td><td>넙치 치어: 배·꼬리지느러미 부분 괴사·부식, 피부 찰과·괴사 → 진피·근육 노출로 <span class="r">선홍색</span><br>넙치 성어: 여름·가을 <b>아가미 괴사</b><br>참돔: 체색 흑화, 구강 찰과, 지느러미 괴사<br>서대: <b>흑색 괴사반</b></td><td><span class="r">NaCl 농도만 맞춰선 절대 배양 안 되고, 정제 해수 30% 이상을 넣어야 함</span><br>육안으로 황백색 세균 덩어리<br>기회감염 — 이동·저수온·사료 변경·고밀도 <span class="tg k">'25중간 11 · '23중간 35</span></td></tr>
+<tr class="hi"><td class="k">장적구병<br><span class="small">ERM</span></td><td><i>Yersinia ruckeri</i><br>그람− <b>주모</b></td><td>연어과 + 뱀장어<br><b>10℃ 이상</b><br>(실내 순환여과식은 연중)</td><td>체색 흑화 + <span class="r">유속이 느린 곳·배수 스크린에 "걸려 있듯" 머묾</span><br><b>양쪽 안구돌출</b>, 복부 팽만<br>입과 아가미의 출혈 — <b>"Redmouth"는 급성엔 드물고 만성에서</b><br>장염 동반 전신 패혈증, 유문수 점상출혈, 부레 미만성 출혈<br>비장 종대 + <b>거의 검은색</b></td><td>이름값 = <b>입 주변이 빨개지는 장 패혈증</b><br>편모가 <b>주모</b>(비브리오·에로모나스의 극편모와 다름)<br><b>일반 영양배지에서 잘 자람</b>(까다롭지 않음)<br>평소 보균어의 장에 상재 <span class="tg k">'25중간 21 · '23중간 7</span></td></tr>
+<tr class="hi"><td class="k">에드워드병</td><td><i>E. tarda</i><br>→ <b>E. piscicida</b>(넙치)<br>→ <b>E. anguillarum</b>(뱀장어)</td><td>넙치·뱀장어·틸라피아·숭어<br><b>여름</b>(하우스양식은 연중)<br>실뱀장어는 먹이붙임 1주 후</td><td>식욕부진, 방향감각 상실, <b>선회 유영</b>, 머리를 내밀고 "surfing"<br>출혈성 복수, 간의 <b>검은 반구진성 병변</b>, 비장 종대, 신장 종대<br>뱀장어: <b>항문 확대·돌출·종창</b> + 신장·간 섬유소성 화농염<br>숭어: 복측 근육의 <b>고름집</b></td><td><span class="r">부검하면 나는 악취</span> — 황화수소 때문, 넙치에서 연쇄구균증과 가르는 실전 포인트<br><b>SS agar에서 중심이 검고 주변이 투명한 집락</b>(H₂S +) — 이건 <i>E. tarda</i>지 <i>E. ictaluri</i>가 아님<br>혈청형 <b>A형이 고병원성</b>(신장 분리 72%) <span class="tg k">'25중간 20 · '23중간 31·36</span></td></tr>
+<tr><td class="k">메기<br>enteric septicemia</td><td><i>E. ictaluri</i><br>H₂S <b>−</b></td><td><b>메기</b>(숙주 특이성 높음)<br>여름</td><td>출혈성 복수, 간 병변, 비장·신장 종대</td><td>미국에서 가장 흔한 어병 / <b>인수공통 아님</b><br>H₂S를 안 만들어 SS agar 검은 집락 X</td></tr>
+<tr class="hi"><td class="k">Epitheliocystis</td><td>CLO<br>(chlamydia 유사)<br><b>배양 불가</b></td><td>담수·해수 50종↑<br><b>치어</b>에서만 폐사<br>연어 포함 해산어 다수</td><td><b>양성형</b> 세포 비대 → 백색·담황색 <b>시스트</b><br><b>증식형</b> 아가미 상피 이상 증식, 점액 과다분비, 백혈구 침윤<br>성어는 폐사할 정도는 아님</td><td><span class="r">아가미 상피세포의 세포질 내 호염기성 봉입체</span><br>전자현미경에서 <b>망상체만 보이고 기본소체가 없어</b> 클라미디아로 확정 못 함<br>유효한 치료법 없음 <span class="tg k">'25중간 15</span></td></tr>
+<tr class="hi"><td class="k">SRS<br><span class="small">piscirickettsiosis</span></td><td><i>Piscirickettsia<br>salmonis</i><br>절대 세포 내</td><td>연어과 <b>해수 단계</b><br><span class="r">해수로 옮긴 뒤 첫 가을·겨울</span><br>5℃에서 생존 최고</td><td>비늘 돌출·탈락, 피부 출혈<br><span class="r">가장자리에 뚜렷한 흰 테두리를 가진 다발성 궤양</span>(일부 융합)<br>심낭·내장 복막의 <b>위막성 삼출물</b>, 장액혈액성 복수, 비장 종대<br><b>창백한 간 + 약 1 mm 회황색 반점</b>, 뇌수막 충혈</td><td><b>일반 배지에서 안 자람 → CHSE-214 세포주, 15℃, 17~21일</b> + Giemsa<br>담수에선 숙주 없이 생존 X / 해수에선 21일 생존<br><span class="r">골격근 안의 동굴(cavern)</span> — BKD와 겹치는 소견 <span class="tg k">'24중간 7 · '23중간 9</span></td></tr>
+<tr class="hi"><td class="k">NHP<br><span class="small">괴사성 간췌장염</span></td><td><i>Hepatobacter<br>penaei</i><br>세포질 내 세균</td><td>흰다리새우 <b>전 단계</b>(친하 포함)<br><span class="r">고수온 &gt;29℃ + 고염분 20~30 ppt가 오래 지속</span><br>남미</td><td><b>만성</b>, 폐사 50~95%<br>무기력, 쇠약, 심한 원충·세균 부착(fouling), 성장률 저하<br>연갑, 늘어진 몸, <b>검은 아가미</b>, 빈 장관<br><span class="r">위축·변성된 창백~백색 간췌장</span></td><td>막대형 + <b>나선형(편모 8개)</b> 두 형태<br><b>급성</b> 멜라닌화 세뇨관 + 혈구 침윤 / <b>만성</b> <span class="r">부종성 공간 + 섬유화, 혈구 염증이 거의 없음</span>, 상피가 원주→입방형<br>세포 배양 불가(갑각류 세포주 자체가 없음) <span class="tg k">'25중간 15 · '21통합 16</span></td></tr>
+</tbody></table></div>
+</section>
+
+<!-- ================= PART Ⅱ ================= -->
+<p class="part glue">PART Ⅱ</p>
+<h1 class="big glue" id="p2" data-nav="1" data-navt="Ⅱ. 결정 키워드 사전"><span class="num">Ⅱ.</span>"아, 이거면 이 질병이다" — 결정 키워드 사전 <span class="en">sign → disease</span></h1>
+<section class="u">
+<div class="info">한 줄만 보고 바로 찍을 수 있는 소견만 모았다. <span class="r">빨강</span>은 그 질병에만 있는 <b>거의 유일한</b> 소견, 검정은 "이게 있으면 후보가 2~3개로 줄어드는" 소견이다.</div>
+<h2 id="p2-1" data-nav="2">1. 체표 · 피부 · 비늘</h2>
+<div class="tw"><table>
+<thead><tr><th style="width:52%">소견</th><th>질병</th></tr></thead>
+<tbody>
+<tr class="hi"><td><span class="r">비늘이 솔방울처럼 수직으로 섬 (lepidorthosis, 입립병)</span></td><td><b>운동성 에로모나스 패혈증(MAS)</b> — 잉어과</td></tr>
+<tr class="hi"><td><span class="r">월동 중인 잉어의 체표가 점액으로 하얗게 덮임</span></td><td><b>잉어 백운증</b>(<i>Pseudomonas</i> sp.)</td></tr>
+<tr><td>붉은 충혈 테두리를 두른 <b>흰 반(plaque)</b> → 근육 노출 + 황백색 점액</td><td><b>담수 컬럼나리스</b>(<i>F. columnare</i>)</td></tr>
+<tr class="hi"><td><span class="r">피부·피하·골격근이 통째로 솟아오른 종기(furuncle)</span></td><td><b>절창병</b>(Typical <i>A. salmonicida</i>)</td></tr>
+<tr><td>두부 뒤 <b>측선 위</b>·꼬리 기저부의 손톱 크기, 가장자리가 너덜너덜한 붉은 궤양</td><td><b>궤양병</b>(Atypical <i>A. salmonicida</i>)</td></tr>
+<tr class="hi"><td><span class="r">복부·아래턱의 현저한 점상출혈 + 깊은 출혈성 궤양, 겨울 뱀장어</span></td><td><b>적점병</b>(<i>P. anguilliseptica</i>)</td></tr>
+<tr><td><b>흰 테두리가 뚜렷한</b> 다발성 궤양 + 비늘 돌출, 해수 연어</td><td><b>SRS</b>(<i>Piscirickettsia salmonis</i>)</td></tr>
+<tr><td>서대의 피부가 <b>흑색으로 괴사</b></td><td><b>black patch necrosis</b>(<i>T. maritimum</i>)</td></tr>
+<tr><td>넙치 치어의 피부·지느러미 괴사로 진피·근육이 노출되어 <b>선홍색</b></td><td><b>해수 활주세균증</b>(<i>T. maritimum</i>)</td></tr>
+<tr><td>비늘주머니 부종 + 복부 피부 출혈, 해수 가두리 연어</td><td><b>ISA</b></td></tr>
+<tr class="hi"><td><span class="r">사람 손 피부의 육아종성 결절</span>(양식·손질·낚시 중 찔림)</td><td><b>fish tank granuloma</b>(<i>M. marinum</i>)</td></tr>
+<tr><td>궤양이 복벽을 뚫어 <b>내장이 밖으로(탈장)</b></td><td>Atypical <i>A. salmonicida</i> / 넙치 에드워드병·연쇄구균증</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="u">
+<h2 id="p2-2" data-nav="2">2. 지느러미 · 아가미 · 눈</h2>
+<div class="tw"><table>
+<thead><tr><th style="width:52%">소견</th><th>질병</th></tr></thead>
+<tbody>
+<tr class="hi"><td><span class="r">등지느러미 기저부에서 시작해 바깥으로 부식(보통과 반대) → 몸을 두르는 안장 모양</span></td><td><b>안장병</b>(<i>F. columnare</i>)</td></tr>
+<tr class="hi"><td><span class="r">병변이 아가미에만 있고 내부 장기·체표는 멀쩡 + 유입수 쪽에 줄 선 병사처럼 정렬</span></td><td><b>세균성 아가미병</b>(<i>F. branchiophilum</i>) — <b>비패혈성</b></td></tr>
+<tr><td>2차 새판의 <b>과형성·융합·곤봉화</b>(구조는 남아 있음)</td><td>BGD(<i>F. branchiophilum</i>)</td></tr>
+<tr><td>아가미가 <b>황백색 + 구조 자체가 파괴</b></td><td>담수 컬럼나리스(<i>F. columnare</i>)</td></tr>
+<tr><td>아가미 상피세포의 <b>세포질 내 호염기성 봉입체 · 시스트</b></td><td><b>Epitheliocystis</b></td></tr>
+<tr><td>어린 청어의 <b>거의 흰 아가미</b></td><td>VEN</td></tr>
+<tr><td>중심정맥동·새판 모세혈관에 적혈구 + <b>혈전</b></td><td>ISA</td></tr>
+<tr class="hi"><td><span class="r">화농성 안구돌출 + 뇌수막뇌염(선회 등 신경 증상)</span></td><td><b>연쇄구균증</b></td></tr>
+<tr><td><b>양쪽 안구돌출</b> + 입 주변 발적 + 유속 느린 곳에 걸려 있듯 머묾</td><td><b>장적구병(ERM)</b></td></tr>
+<tr class="hi"><td><span class="r">전안방(눈 앞방)의 출혈</span></td><td><b>ISA</b></td></tr>
+<tr><td><b>각막 혼탁</b> + 측선 주변 출혈 + 창백한 아가미</td><td>BKD</td></tr>
+<tr><td>눈 혼탁 → 궤양 → 안구 소실(만성)</td><td><i>V. anguillarum</i> 비브리오병</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="u">
+<h2 id="p2-3" data-nav="2">3. 내부 장기 · 근육</h2>
+<div class="tw"><table>
+<thead><tr><th style="width:52%">소견</th><th>질병</th></tr></thead>
+<tbody>
+<tr class="hi"><td><span class="r">근육 안이 텅 빈 공동(cavity) — 혈액 섞인 건락물로 참</span></td><td><b>BKD</b></td></tr>
+<tr class="hi"><td><span class="r">골격근 안의 동굴 + 장액혈액성 삼출물</span>(해수 연어)</td><td><b>SRS</b></td></tr>
+<tr class="hi"><td><span class="r">간 표면을 덮은 위막(false membrane)</span></td><td><b>BKD</b> / SRS(심낭·복막 위막)</td></tr>
+<tr class="hi"><td><span class="r">창백한 간에 약 1 mm 회황색 반점이 둥글게 흩어짐</span></td><td><b>SRS</b></td></tr>
+<tr class="hi"><td><span class="r">간이 대리석 무늬(marbling) + 노랗고 악취 나는 장액이 찬 장</span></td><td><b>참돔 동계병</b>(<i>P. anguilliseptica</i>)</td></tr>
+<tr class="hi"><td><span class="r">큰 혈관에서 멀리 떨어진 곳의 간 대상(zonal) 출혈성 괴사</span></td><td><b>ISA</b> — 어류엔 간소엽이 없어서</td></tr>
+<tr class="hi"><td><span class="r">부검하자 악취 + 간·신장이 화농으로 녹아 있음</span></td><td><b>에드워드병</b>(H₂S)</td></tr>
+<tr><td>신장에 유독 현저한 <b>크림색 육아종</b></td><td>BKD</td></tr>
+<tr><td>비장·신장·간에 <b>1~2 mm 백색 결절</b>(해산어, 18℃↑)</td><td>유결절증(<i>P. damselae</i> subsp. <i>piscicida</i>)</td></tr>
+<tr><td>외부는 멀쩡한데 <b>내장에만 크기가 제각각인 백색 결절</b>(부세)</td><td>내장백점병(<i>P. plecoglossicida</i>)</td></tr>
+<tr><td>회백색 결절 + <b>중심의 건락성 괴사·석회화</b></td><td>어류 결핵 / 노카르디아증</td></tr>
+<tr><td>종대 + <b>선홍색</b>인 비장(뱀장어)</td><td>적점병</td></tr>
+<tr><td>비장이 종대되고 <b>거의 검은색</b></td><td>ERM</td></tr>
+<tr><td>비장 <b>ellipsoid 파괴</b>(fingerling 급사)</td><td>절창병 심급성형</td></tr>
+<tr><td>혈액보다 <b>근육</b>에 세균 집락이 더 많음</td><td><i>V. ordalii</i></td></tr>
+</tbody></table></div>
+</section>
+
+<section class="u">
+<h2 id="p2-4" data-nav="2">4. 소화관 · 복강 · 혈액</h2>
+<div class="tw"><table>
+<thead><tr><th style="width:52%">소견</th><th>질병</th></tr></thead>
+<tbody>
+<tr class="hi"><td><span class="r">넙치 자어의 장관이 불투명하게 하얘짐</span>(부화 2주~착저기)</td><td><b>장관 백탁증</b>(<i>V. ichthyoenteri</i>)</td></tr>
+<tr class="hi"><td><span class="r">물에 떠다니는 분변 덩어리(faecal cast)가 늘고, 장에 노란 점액성 내용물</span></td><td><b>SAV</b></td></tr>
+<tr><td>장 확장 + 맑은 점성액, <b>후장·직장</b> 병변이 가장 심함</td><td><i>V. anguillarum</i> 급성</td></tr>
+<tr><td>장 점막이 암적색인데 <b>내강에는 피가 없음</b></td><td>ISA</td></tr>
+<tr><td>출혈성 복수 + 두부·하악 발적(은어, 수조 수용 10일째)</td><td>은어 세균성 출혈성 복수증</td></tr>
+<tr><td>복강·심낭의 <b>황색~혈액성 삼출액</b> + 부레 부종</td><td>ISA</td></tr>
+<tr><td><b>항문의 확대·돌출·종창</b>(뱀장어) + 악취</td><td>에드워드병</td></tr>
+<tr class="hi"><td><span class="r">적혈구 세포질의 호염기성 봉입체 0.8~2 µm, 여러 개</span></td><td><b>EIBS</b>(PRV-2)</td></tr>
+<tr class="hi"><td><span class="r">적혈구 세포질의 호산성 봉입체 1~4 µm, 한쪽에 하나</span></td><td><b>VEN</b>(이리도)</td></tr>
+<tr><td>Hct &lt;10 + 미성숙 적혈구(erythroblast) 다수</td><td>ISA · EIBS</td></tr>
+<tr><td>smudge cell + 적혈구 탐식 + <b>비장 hemosiderin</b></td><td>EIBS</td></tr>
+<tr><td>용혈 → melanomacrophage center에 hemosiderin 대량 침착</td><td><i>V. anguillarum</i> 만성</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="u">
+<h2 id="p2-5" data-nav="2">5. 행동 · 유영</h2>
+<div class="tw"><table>
+<thead><tr><th style="width:52%">소견</th><th>질병</th></tr></thead>
+<tbody>
+<tr class="hi"><td><span class="r">수조 바닥에 옆으로 누워 있음</span>(무지개송어)</td><td><b>수면병</b>(SAV) — 적색근 광범위 괴사. ※ 비단잉어가 누우면 <b>CEV(KSD)</b></td></tr>
+<tr><td>가두리 벽 가까이에서 무기력, 먹이 안 먹음</td><td>ISA</td></tr>
+<tr class="hi"><td><span class="r">유입수 쪽에 "줄 선 병사처럼" 정렬 + 수면에서 입을 뻐끔</span></td><td><b>세균성 아가미병</b></td></tr>
+<tr class="hi"><td><span class="r">유속이 느린 곳·배수 스크린에 "걸려 있듯" 머묾</span></td><td><b>ERM</b></td></tr>
+<tr><td>선회 유영 + 머리를 물 밖으로 내밀고 "surfing"</td><td>에드워드병</td></tr>
+<tr class="hi"><td><span class="r">선회 유영 + 두개골 뒤쪽 종창 + 한쪽 체측만 흑화</span></td><td><b>냉수병</b>(<i>F. psychrophilum</i>) — 뇌에서 균 분리</td></tr>
+<tr><td>회복 후 <b>척추 변형</b>(후만·전만) + 만성 폐사</td><td>냉수병</td></tr>
+<tr><td>무기력 유영 → 물살에 밀려 부딪혀 미란·궤양</td><td>SAV(골격근 단계)</td></tr>
+<tr><td>선회 등 신경 증상 + 안구돌출(넙치)</td><td>연쇄구균증 / 터봇은 <i>P. anguilliseptica</i>(뇌혈관 세균 색전)</td></tr>
+<tr><td>먹이를 평소보다 많이 먹다가 <b>갑자기 중단</b> → 3~5일 내 전멸(새우)</td><td>YHV</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="u">
+<h2 id="p2-6" data-nav="2">6. 새우</h2>
+<div class="tw"><table>
+<thead><tr><th style="width:52%">소견</th><th>질병</th></tr></thead>
+<tbody>
+<tr class="hi"><td><span class="r">미선·유영지의 적색 색소포 확장 = red tail</span></td><td><b>TSV 급성기</b></td></tr>
+<tr class="hi"><td><span class="r">괴사세포 잔해가 "후추 뿌린·산탄총 맞은(peppered · buckshot-riddled)" 모양</span></td><td><b>TSV 급성기</b> — 진단적 소견</td></tr>
+<tr><td>큐티클의 불규칙한 <b>흑색 반점</b> + 혈구 침윤 현저</td><td>TSV 전환기(회복기)</td></tr>
+<tr class="hi"><td><span class="r">급성기에 LO가 괴사되어 있다</span></td><td><b>YHV</b> (TSV는 급성기에 LO 정상 — 둘을 가르는 기준)</td></tr>
+<tr class="hi"><td><span class="r">전체 탈색 + 두흉부가 노랗게</span>(아래의 노란 간췌장이 비쳐 보임)</td><td><b>YHV 노랑머리병</b></td></tr>
+<tr class="hi"><td><span class="r">복부 끝 체절과 미선이 하얗게 + LO가 정상의 3~4배로 비대</span></td><td><b>IMNV</b></td></tr>
+<tr class="hi"><td><span class="r">간췌장 창백·위축 + 검은 반점, 눌러도 잘 안 뭉개짐, 입식 10~35일</span></td><td><b>AHPND</b>(PirA·PirB 독소)</td></tr>
+<tr class="hi"><td><span class="r">간췌장 위축 + 부종성 공간·섬유화, 고수온·고염분이 오래 지속</span></td><td><b>NHP</b>(<i>Hepatobacter penaei</i>) — 만성</td></tr>
+<tr><td>어둠 속에서 몸 일부가 <b>빛남</b></td><td>발광 비브리오병(<i>V. harveyi</i>)</td></tr>
+<tr><td>LOS(림프기관 구형세포괴)를 만드는 것</td><td>WSSV · YHV · TSV · IMNV (+CMNV) — <span class="r">IHHNV는 X</span></td></tr>
+<tr><td>새우 근육이 하얘지는 병 셋</td><td>IMNV(Toti, 복부 끝·미선) / MrNV(Noda, 큰징거미, 2·3체절) / CMNV(Noda, 바닥에 숨음 + 간췌장 위축)</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="u">
+<h2 id="p2-7" data-nav="2">7. 검사 · 배지 · 염색</h2>
+<div class="tw"><table>
+<thead><tr><th style="width:52%">결과</th><th>질병 / 원인체</th></tr></thead>
+<tbody>
+<tr class="hi"><td>Ziehl–Neelsen <b>강한 항산성</b>(3% 산알코올에도 빨강), 긴 막대</td><td><b>Mycobacterium</b> — 어류 결핵</td></tr>
+<tr class="hi"><td><b>부분 항산성</b>(1% 약한 탈색) + 염주 모양 분지 균사</td><td><b>Nocardia</b></td></tr>
+<tr class="hi"><td>그람양성 <b>비항산성</b> 쌍간균 + PAS 양성</td><td><b>Renibacterium salmoninarum</b></td></tr>
+<tr><td>그람양성 구균 + <b>catalase·oxidase 둘 다 음성</b></td><td>연쇄구균증</td></tr>
+<tr class="hi"><td><b>O/129 감수성</b> ↔ <b>저항성</b></td><td>감수성 = <b>Vibrionaceae</b> / 저항성 = <b>Aeromonas</b></td></tr>
+<tr><td>TCBS <b>노란</b> 집락</td><td><i>V. anguillarum</i> · <i>V. ichthyoenteri</i> · Harveyi clade</td></tr>
+<tr><td>TCBS <b>초록</b> 집락</td><td><i>P. damselae</i> subsp. <b>damselae</b></td></tr>
+<tr><td>TCBS에서 <b>안 자람</b></td><td><i>Aliivibrio salmonicida</i> · <i>V. ordalii</i> · <i>P. d. piscicida</i></td></tr>
+<tr class="hi"><td><b>갈색 확산색소 + · indole −</b></td><td><b>Typical <i>A. salmonicida</i></b>(절창병) ↔ 그 외 조합은 Atypical(궤양병)</td></tr>
+<tr class="hi"><td>KOH 떨어뜨리니 노랑 → <b>갈색빛 분홍</b>으로 변함 (flexirubin)</td><td><b><i>F. columnare</i> · <i>F. psychrophilum</i></b></td></tr>
+<tr><td>KOH에도 <b>크림색 그대로</b> (carotenoid)</td><td><i>T. maritimum</i> / <i>F. branchiophilum</i>은 애초에 색소 X</td></tr>
+<tr class="hi"><td>King's B · UV에서 <b>형광이 안 남</b></td><td><b><i>P. anguilliseptica</i></b>(적점병·동계병) — 나머지 Pseudomonas는 형광 O</td></tr>
+<tr class="hi"><td>SS agar에서 <b>중심이 검고 주변이 투명한 집락</b>(H₂S +)</td><td><b><i>E. tarda</i></b> — <i>E. ictaluri</i>가 아님</td></tr>
+<tr><td>NaCl 0.1% 넘으면 안 자람 / 0.5% 넘으면 안 자람 / 1~2%에서 안 자람</td><td><i>F. branchiophilum</i> / <i>F. columnare</i> / <i>F. psychrophilum</i></td></tr>
+<tr class="hi"><td>NaCl로는 안 되고 <b>정제 해수 30% 이상</b>을 넣어야 자람</td><td><b><i>T. maritimum</i></b></td></tr>
+<tr><td>KDM-2 · 15℃ · 2~6주</td><td>BKD</td></tr>
+<tr><td>Löwenstein–Jensen · Middlebrook 7H10</td><td>Mycobacterium</td></tr>
+<tr><td>Ordal's medium · Cytophaga agar</td><td>Flavobacterium 전부</td></tr>
+<tr class="hi"><td>일반 배지에서 안 자라 <b>세포주</b>가 필요</td><td><b>SRS</b> CHSE-214 15℃ 17~21일 + Giemsa / <b>SAV</b> CHSE-214 20℃ / <b>ISA</b> SHK-1·ASK 20℃</td></tr>
+<tr><td><b>배양 자체가 불가능</b></td><td>Epitheliocystis(CLO) · <i>Hepatobacter penaei</i>(NHP)</td></tr>
+<tr><td><b>양극염색(bipolar)</b> + 비운동성</td><td><i>P. damselae</i> subsp. <i>piscicida</i>(유결절증)</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="u">
+<h2 id="p2-8" data-nav="2">8. 수온 · 계절 · 시기</h2>
+<div class="tw"><table>
+<thead><tr><th style="width:30%">조건</th><th>질병</th></tr></thead>
+<tbody>
+<tr class="hi"><td class="k">저수온 (겨울~이른 봄)</td><td><b>저수온성 비브리오병</b>(&lt;15℃) · <b>BKD</b>(&lt;15℃) · <b>냉수병</b>(&lt;12~16℃) · <b>적점병·동계병</b> · <b>잉어 백운증</b>(월동) · 저수온성 연쇄구균(<i>L. piscium</i>, <i>V. salmoninarum</i>)</td></tr>
+<tr><td class="k">봄</td><td><i>S. parauberis</i> · <b>세균성 아가미병</b>(13℃↑, 4~5월) · <b>해수 활주세균증</b>(넙치 14~18℃) · <i>V. anguillarum</i> · 은어 복수증(5월 하순~7월 상순)</td></tr>
+<tr class="hi"><td class="k">여름 (고수온)</td><td><b>에드워드병</b> · <b><i>S. iniae</i></b>(여름~가을) · <b>MAS</b>(28℃) · <b>담수 컬럼나리스</b>(20~25℃) · 유결절증(18℃↑) · 발광 비브리오(30~35℃) · <b>NHP</b>(&gt;29℃)</td></tr>
+<tr><td class="k">늦여름~초가을</td><td><b>노카르디아증</b></td></tr>
+<tr><td class="k">해수 가두리 늦봄·늦가을</td><td><b>ISA</b></td></tr>
+<tr class="hi"><td class="k">해수 이동 후 첫 가을·겨울</td><td><b>SRS</b> — 담수에선 발현 못 하고 해수로 옮겨야 터짐</td></tr>
+<tr><td class="k">입식·수용 후 며칠</td><td>은어 복수증 <b>10일째</b> · AHPND <b>10~35일</b> · TSV <b>14~40일</b> · YHV(흰다리) 50~70일</td></tr>
+<tr><td class="k">생활사 단계</td><td>장관 백탁증 = 넙치 <b>자어(부화 2주~착저기)</b> · 냉수병 = <b>치어</b> · 연쇄구균증 = <b>100 g~출하 크기</b> · 절창병 심급성 = <b>parr</b></td></tr>
+</tbody></table></div>
+</section>
+
+<section class="u">
+<h2 id="p2-9" data-nav="2">9. 질병별 호발 수온 한눈에</h2>
+<figure>
+<svg viewBox="0 0 640 619" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="기말 범위 질병별 호발 수온 막대그래프">
+<line x1="180.0" y1="22" x2="180.0" y2="593" stroke="#e3e3e3"/><text x="180.0" y="18" text-anchor="middle" font-size="10" fill="#555">0℃</text>
+<line x1="238.6" y1="22" x2="238.6" y2="593" stroke="#e3e3e3"/><text x="238.6" y="18" text-anchor="middle" font-size="10" fill="#555">5℃</text>
+<line x1="297.1" y1="22" x2="297.1" y2="593" stroke="#e3e3e3"/><text x="297.1" y="18" text-anchor="middle" font-size="10" fill="#555">10℃</text>
+<line x1="355.7" y1="22" x2="355.7" y2="593" stroke="#e3e3e3"/><text x="355.7" y="18" text-anchor="middle" font-size="10" fill="#555">15℃</text>
+<line x1="414.3" y1="22" x2="414.3" y2="593" stroke="#e3e3e3"/><text x="414.3" y="18" text-anchor="middle" font-size="10" fill="#555">20℃</text>
+<line x1="472.9" y1="22" x2="472.9" y2="593" stroke="#e3e3e3"/><text x="472.9" y="18" text-anchor="middle" font-size="10" fill="#555">25℃</text>
+<line x1="531.4" y1="22" x2="531.4" y2="593" stroke="#e3e3e3"/><text x="531.4" y="18" text-anchor="middle" font-size="10" fill="#555">30℃</text>
+<line x1="590.0" y1="22" x2="590.0" y2="593" stroke="#e3e3e3"/><text x="590.0" y="18" text-anchor="middle" font-size="10" fill="#555">35℃</text>
+<line x1="180.0" y1="22" x2="180.0" y2="593" stroke="#111" stroke-width="1.2"/>
+<text x="8" y="42" font-size="10.5" font-weight="700" fill="#c62828">연어 · 송어</text>
+<text x="172" y="61" text-anchor="end" font-size="10.5" font-weight="700">세균성 냉수병 (F. psychrophilum)</text>
+<rect x="203.4" y="52" width="117.2" height="11" fill="#1f4e8c"/>
+<rect x="320.6" y="52" width="46.8" height="11" fill="#1f4e8c" opacity=".32"/>
+<text x="372.4" y="61" font-size="9.5" fill="#333">≤12 (~16)</text>
+<text x="172" y="80" text-anchor="end" font-size="10.5" font-weight="700">BKD (R. salmoninarum)</text>
+<rect x="215.1" y="71" width="140.6" height="11" fill="#1f4e8c" opacity=".32"/>
+<rect x="344.0" y="71" width="11.7" height="11" fill="#1f4e8c"/>
+<text x="360.7" y="80" font-size="9.5" fill="#333"><15</text>
+<text x="172" y="99" text-anchor="end" font-size="10.5" font-weight="700">저수온성 비브리오병 (Aliivibrio)</text>
+<rect x="191.7" y="90" width="164.0" height="11" fill="#1f4e8c" opacity=".32"/>
+<rect x="344.0" y="90" width="11.7" height="11" fill="#1f4e8c"/>
+<text x="360.7" y="99" font-size="9.5" fill="#333"><15 · 최적 15</text>
+<text x="172" y="118" text-anchor="end" font-size="10.5" font-weight="700">SRS (Piscirickettsia)</text>
+<rect x="203.4" y="109" width="70.3" height="11" fill="#1f4e8c"/>
+<text x="278.7" y="118" font-size="9.5" fill="#333">5 최적 · 가을·겨울</text>
+<text x="172" y="137" text-anchor="end" font-size="10.5" font-weight="700">EIBS (PRV-2)</text>
+<rect x="297.1" y="128" width="58.6" height="11" fill="#1f4e8c"/>
+<text x="360.7" y="137" font-size="9.5" fill="#333">10~15</text>
+<text x="172" y="156" text-anchor="end" font-size="10.5" font-weight="700">세균성 아가미병 (F. branchiophilum)</text>
+<rect x="332.3" y="147" width="58.6" height="11" fill="#5a6b7a"/>
+<text x="395.9" y="156" font-size="9.5" fill="#333">13~18 (봄 4~5월)</text>
+<text x="172" y="175" text-anchor="end" font-size="10.5" font-weight="700">절창병 (Typical A. salmonicida)</text>
+<rect x="329.9" y="166" width="97.3" height="11" fill="#5a6b7a"/>
+<text x="432.2" y="175" font-size="9.5" fill="#333">12.8~21.1</text>
+<text x="172" y="194" text-anchor="end" font-size="10.5" font-weight="700">궤양병 (Atypical A. salmonicida)</text>
+<rect x="297.1" y="185" width="93.8" height="11" fill="#5a6b7a" opacity=".32"/>
+<rect x="297.1" y="185" width="11.8" height="11" fill="#5a6b7a"/>
+<text x="395.9" y="194" font-size="9.5" fill="#333">≥10 (조피볼락 10~17)</text>
+<text x="172" y="213" text-anchor="end" font-size="10.5" font-weight="700">장적구병 ERM (Y. ruckeri)</text>
+<rect x="297.1" y="204" width="117.2" height="11" fill="#5a6b7a" opacity=".32"/>
+<rect x="297.1" y="204" width="11.8" height="11" fill="#5a6b7a"/>
+<text x="419.3" y="213" font-size="9.5" fill="#333">≥10</text>
+<text x="172" y="232" text-anchor="end" font-size="10.5" font-weight="700">비브리오병 (V. anguillarum)</text>
+<rect x="297.1" y="223" width="187.5" height="11" fill="#5a6b7a" opacity=".32"/>
+<rect x="461.1" y="223" width="23.5" height="11" fill="#5a6b7a"/>
+<text x="489.6" y="232" font-size="9.5" fill="#333">≥10~11 · 최적 25</text>
+<text x="8" y="251" font-size="10.5" font-weight="700" fill="#c62828">넙치 · 해산어</text>
+<text x="172" y="270" text-anchor="end" font-size="10.5" font-weight="700">해수 활주세균증 (T. maritimum)</text>
+<rect x="226.9" y="261" width="93.7" height="11" fill="#5a6b7a"/>
+<rect x="344.0" y="261" width="46.9" height="11" fill="#5a6b7a" opacity=".32"/>
+<text x="395.9" y="270" font-size="9.5" fill="#333">4~12 / 넙치 봄 14~18</text>
+<text x="172" y="289" text-anchor="end" font-size="10.5" font-weight="700">적점병·동계병 (P. anguilliseptica)</text>
+<rect x="226.9" y="280" width="187.4" height="11" fill="#1f4e8c" opacity=".32"/>
+<rect x="402.6" y="280" width="11.7" height="11" fill="#1f4e8c"/>
+<text x="419.3" y="289" font-size="9.5" fill="#333"><20 (20℃↑면 가라앉음)</text>
+<text x="172" y="308" text-anchor="end" font-size="10.5" font-weight="700">연쇄구균 — S. parauberis</text>
+<rect x="297.1" y="299" width="117.2" height="11" fill="#5a6b7a" opacity=".32"/>
+<text x="419.3" y="308" font-size="9.5" fill="#333">봄 (성장 10℃~)</text>
+<text x="172" y="327" text-anchor="end" font-size="10.5" font-weight="700">연쇄구균 — S. iniae</text>
+<rect x="472.9" y="318" width="117.1" height="11" fill="#c62828" opacity=".32"/>
+<text x="467.9" y="327" text-anchor="end" font-size="9.5" fill="#333">25~37 성장 · 여름~가을</text>
+<text x="172" y="346" text-anchor="end" font-size="10.5" font-weight="700">에드워드병 (E. tarda·piscicida)</text>
+<rect x="414.3" y="337" width="117.1" height="11" fill="#c62828" opacity=".32"/>
+<text x="536.4" y="346" font-size="9.5" fill="#333">여름 고수온</text>
+<text x="172" y="365" text-anchor="end" font-size="10.5" font-weight="700">유결절증 (P. d. piscicida)</text>
+<rect x="390.9" y="356" width="117.1" height="11" fill="#c62828" opacity=".32"/>
+<rect x="390.9" y="356" width="11.7" height="11" fill="#c62828"/>
+<text x="513.0" y="365" font-size="9.5" fill="#333">≥18</text>
+<text x="172" y="384" text-anchor="end" font-size="10.5" font-weight="700">P. damselae subsp. damselae</text>
+<rect x="414.3" y="375" width="117.1" height="11" fill="#c62828"/>
+<text x="536.4" y="384" font-size="9.5" fill="#333">20~30</text>
+<text x="8" y="403" font-size="10.5" font-weight="700" fill="#c62828">담수어 — 잉어 · 메기 · 은어</text>
+<text x="172" y="422" text-anchor="end" font-size="10.5" font-weight="700">담수 컬럼나리스 (F. columnare)</text>
+<rect x="414.3" y="413" width="58.6" height="11" fill="#c62828"/>
+<rect x="320.6" y="413" width="23.4" height="11" fill="#c62828" opacity=".32"/>
+<text x="477.9" y="422" font-size="9.5" fill="#333">20~25 (송어 12~14)</text>
+<text x="172" y="441" text-anchor="end" font-size="10.5" font-weight="700">운동성 에로모나스 MAS</text>
+<rect x="414.3" y="432" width="140.6" height="11" fill="#c62828" opacity=".32"/>
+<rect x="496.3" y="432" width="23.4" height="11" fill="#c62828"/>
+<text x="559.9" y="441" font-size="9.5" fill="#333">여름 · 최적 28</text>
+<text x="172" y="460" text-anchor="end" font-size="10.5" font-weight="700">메기 enteric septicemia (E. ictaluri)</text>
+<rect x="437.7" y="451" width="93.7" height="11" fill="#c62828" opacity=".32"/>
+<text x="536.4" y="460" font-size="9.5" fill="#333">여름</text>
+<text x="172" y="479" text-anchor="end" font-size="10.5" font-weight="700">은어 세균성 출혈성 복수증</text>
+<rect x="355.7" y="470" width="58.6" height="11" fill="#5a6b7a"/>
+<text x="419.3" y="479" font-size="9.5" fill="#333">15~20</text>
+<text x="172" y="498" text-anchor="end" font-size="10.5" font-weight="700">부세 내장백점병</text>
+<rect x="367.4" y="489" width="35.2" height="11" fill="#5a6b7a"/>
+<text x="407.6" y="498" font-size="9.5" fill="#333">16~19</text>
+<text x="172" y="517" text-anchor="end" font-size="10.5" font-weight="700">잉어 백운증 (Pseudomonas sp.)</text>
+<rect x="180.0" y="508" width="93.7" height="11" fill="#1f4e8c" opacity=".32"/>
+<text x="278.7" y="517" font-size="9.5" fill="#333">월동 → 해동기</text>
+<text x="8" y="536" font-size="10.5" font-weight="700" fill="#c62828">새우</text>
+<text x="172" y="555" text-anchor="end" font-size="10.5" font-weight="700">NHP (Hepatobacter penaei)</text>
+<rect x="519.7" y="546" width="70.3" height="11" fill="#c62828" opacity=".32"/>
+<text x="514.7" y="555" text-anchor="end" font-size="9.5" fill="#333">>29 (+ 20~30 ppt)</text>
+<text x="172" y="574" text-anchor="end" font-size="10.5" font-weight="700">발광 비브리오병 (V. harveyi)</text>
+<rect x="414.3" y="565" width="175.7" height="11" fill="#c62828" opacity=".32"/>
+<rect x="531.4" y="565" width="58.6" height="11" fill="#c62828"/>
+<text x="409.3" y="574" text-anchor="end" font-size="9.5" fill="#333">최적 30~35</text>
+<text x="10" y="611" font-size="10" fill="#1f4e8c">■ 저수온형</text><text x="84" y="611" font-size="10" fill="#5a6b7a">■ 중간</text><text x="136" y="611" font-size="10" fill="#c62828">■ 고수온형</text><text x="206" y="611" font-size="10" fill="#555">옅은 막대 = 교본이 "이상·미만"으로만 준 범위 (끝의 진한 칸이 기준값)</text>
+</svg>
+<figcaption>그림. 기말 범위 질병의 발생 수온 — 파랑 저수온형 · 회색 중간 · 빨강 고수온형. 교본이 "이상·미만"으로만 제시한 것은 옅은 막대로 그리고 끝의 진한 칸에 기준값을 표시했다.</figcaption>
+</figure>
+<div class="box"><span class="t">수온이 아니라 "계절·시기·단계"로 규정되는 것들</span>
+<b>ISA</b> 해수 가두리 늦봄·늦가을 / <b>SAV</b> 수온 기준 없음, 전 생활사 단계 / <b>어류 결핵</b> 따뜻한 수온(수치 없음) / <b>노카르디아증</b> 늦여름~초가을 / <b>AHPND</b> 덥고 건조한 계절(동남아 4~7월) + 저염(&lt;20 ppt)이면 발생↓ / <b>TSV·YHV·IMNV</b> 수온보다 <span class="r">입식 후 시점·탈피·스트레스</span>가 결정 / <b>V. ichthyoenteri</b> 수온보다 <span class="r">자어기(부화 2주~착저기)</span> / <b>VEN</b> 어린 개체</div>
+<div class="note"><span class="t">★ 넙치 양식장의 1년</span>
+겨울 <b><i>P. anguilliseptica</i></b> → <b><i>T. maritimum</i></b> → 봄 <b><i>S. parauberis</i></b> → (수온 상승기 <b>Vibrio</b>) → 여름 <b>Edwardsiella</b> → 여름~가을 <b><i>S. iniae</i></b>. 문제에 계절만 주어져도 후보가 한두 개로 줄어든다.</div>
+</section>
+
+<!-- ================= PART Ⅲ ================= -->
+<p class="part glue">PART Ⅲ</p>
+<h1 class="big glue" id="p3" data-nav="1" data-navt="Ⅲ. 겹치는 증상 가르기"><span class="num">Ⅲ.</span>겹치는 증상 — 무엇으로 가르나 <span class="en">differential points</span></h1>
+<section class="u">
+<div class="tw"><table style="font-size:10.8px">
+<thead><tr><th style="width:14%">증상</th><th style="width:36%">가능한 질병</th><th>가르는 포인트</th></tr></thead>
+<tbody>
+<tr class="hi"><td class="k">안구돌출</td><td>연쇄구균증 · ERM · ISA · BKD · 어류 결핵 · 수면병(SAV)</td><td><b>화농성 + 신경 증상</b> → 연쇄구균 / <b>양쪽 + 입 주변 발적</b> → ERM / <b>전안방 출혈</b> → ISA / <b>각막 혼탁 + 측선 출혈</b> → BKD</td></tr>
+<tr class="hi"><td class="k">창백한<br>아가미<br>(빈혈)</td><td>ISA · EIBS · VEN · BKD · MAS · 저수온성 비브리오병 · 은어 복수증</td><td><b>적혈구 봉입체가 보이면</b> EIBS(호염기·작고 여럿) 또는 VEN(호산·크고 하나) / <b>Hct&lt;10 + 간 대상 괴사</b> → ISA / <b>신장 육아종·근육 공동</b> → BKD</td></tr>
+<tr class="hi"><td class="k">백색·회백색<br>결절</td><td>어류 결핵 · 노카르디아증 · BKD · 유결절증 · 내장백점병 · SRS · <i>V. ordalii</i></td><td><b>항산성 염색</b>이 1차 갈림길 — 강함=결핵, 부분·염주=노카르디아, 음성=BKD<br><b>1~2 mm 유사결핵 결절(해산어 18℃↑)</b> → 유결절증 / <b>부세 + 외부 병변 없음</b> → 내장백점병 / <b>해수 연어 + 간 1 mm 회황색</b> → SRS</td></tr>
+<tr><td class="k">만성<br>육아종</td><td>어류 결핵 · 노카르디아증 · BKD · 유결절증 · SRS · Atypical <i>A. salmonicida</i>(만성) · <i>V. anguillarum</i>(만성)</td><td><b>섬유성 피막 O</b> → 결핵·노카르디아 / <b>피막 거의 없어 경계가 흐림</b> → BKD</td></tr>
+<tr class="hi"><td class="k">피부 궤양</td><td>절창병 · 궤양병 · 컬럼나리스 · 적점병 · SRS · <i>V. anguillarum</i> · 해수 활주세균증 · 어류 결핵</td><td><b>솟아오른 종기에서 시작</b> → 절창병 / <b>측선 위·너덜한 가장자리</b> → 궤양병 / <b>흰 반 + 붉은 테</b> → 컬럼나리스 / <b>흰 테두리 뚜렷 + 비늘 돌출</b> → SRS / <b>복부·아래턱 점상출혈 동반, 겨울 뱀장어</b> → 적점병</td></tr>
+<tr><td class="k">복수</td><td>은어 복수증 · 내장백점병 · 에드워드병 · 연쇄구균증 · ISA · SRS · 동계병</td><td><b>외부 병변 없이 복부만 팽만</b> → 동계병(참돔)·내장백점병(부세) / <b>악취</b> → 에드워드병 / <b>복강·심낭 황색 삼출</b> → ISA</td></tr>
+<tr class="hi"><td class="k">비장 종대</td><td>거의 모든 패혈증</td><td><b>거의 검은색</b> → ERM / <b>선홍색</b> → 적점병 / <b>모서리가 둥글고 암적색</b> → ISA / <b>hemosiderin 침착</b> → EIBS</td></tr>
+<tr><td class="k">선회 등<br>신경 증상</td><td>연쇄구균증 · 에드워드병 · 냉수병 · 동계병(터봇)</td><td><b>뇌에서 균 분리 + 안구돌출</b> → 연쇄구균 / <b>두개골 뒤 종창 + 한쪽 흑화</b> → 냉수병 / <b>머리 내밀고 surfing</b> → 에드워드병 / <b>뇌혈관 세균 색전</b> → <i>P. anguilliseptica</i></td></tr>
+<tr class="hi"><td class="k">하얘짐<br>(백탁)</td><td>잉어 백운증 · 장관 백탁증 · IMNV · AHPND · 컬럼나리스</td><td><b>체표 점액</b> → 백운증 / <b>넙치 자어의 장관</b> → <i>V. ichthyoenteri</i> / <b>새우 꼬리 근육</b> → IMNV / <b>새우 간췌장</b> → AHPND·NHP</td></tr>
+<tr><td class="k">인수공통</td><td><i>M. marinum</i> · <i>N. asteroides</i> · <i>S. iniae</i>·<i>L. garvieae</i>·<i>S. parauberis</i> · 운동성 Aeromonas · <i>E. tarda</i> · <i>P. damselae</i> subsp. <i>damselae</i></td><td>공통적으로 <b>손 상처</b>나 <b>생식·손질</b>이 계기, 면역저하자에서 위중<br><i>N. seriolae</i>·<i>E. ictaluri</i>는 <b>해당 없음</b>(37℃ 성장 X / 숙주 특이성)</td></tr>
+<tr><td class="k">백신 유무</td><td>있음: 연쇄구균(iniae·parauberis·garvieae) · 절창병 · <i>V. anguillarum</i> · <i>Aliivibrio</i> · 유결절증 · BKD(효과 variable) · ISA · SAV<br>없음: 어류 결핵 · 노카르디아 · 운동성 Aeromonas · Pseudomonas · Flavobacterium 전부</td><td>Flavobacteriaceae는 <b>넷 다 백신이 없다</b> → 치료는 환경 개선 + 약욕(과망간산칼륨·Chloramine-T·소금)</td></tr>
+</tbody></table></div>
+</section>
+
+<!-- ================= PART Ⅳ ================= -->
+<p class="part glue">PART Ⅳ</p>
+<h1 class="big glue" id="p4" data-nav="1" data-navt="Ⅳ. 어종별 색인"><span class="num">Ⅳ.</span>어종별 색인 <span class="en">host → disease</span></h1>
+<section class="u">
+<div class="info">"○○에서 △△ 소견이 관찰되었다" 형태의 증례 문제는 <b>어종만으로 후보가 3~4개</b>로 줄어든다. <span class="r">빨강</span>은 그 어종에서 특히 자주 출제된 것.</div>
+<div class="tw"><table style="font-size:10.8px">
+<thead><tr><th style="width:14%">어종</th><th>이 범위에서 나오는 질병</th></tr></thead>
+<tbody>
+<tr class="hi"><td class="k">넙치</td><td><span class="r">연쇄구균증</span>(S. parauberis 봄 / S. iniae 여름~가을) · <span class="r">에드워드병</span>(E. piscicida, 여름, 악취) · <span class="r">해수 활주세균증</span>(T. maritimum, 봄 14~18℃) · <span class="r">장관 백탁증</span>(V. ichthyoenteri, 자어) · 궤양병(Atypical ASS) · 적점병(P. anguilliseptica) · 노카르디아증(N. seriolae)</td></tr>
+<tr class="hi"><td class="k">연어 · 송어</td><td><span class="r">ISA</span> · <span class="r">SAV</span>(연어=췌장병 / 무지개송어=수면병) · HSMI(PRV-1) · <span class="r">EIBS</span>(은연어·왕연어) · <span class="r">BKD</span> · <span class="r">절창병</span> · 저수온성 비브리오병 · V. ordalii · <span class="r">냉수병</span>(무지개송어 치어) · 세균성 아가미병(무지개송어 치어) · ERM · <span class="r">SRS</span>(해수 단계) · 어류 결핵</td></tr>
+<tr class="hi"><td class="k">뱀장어</td><td><span class="r">기적병</span>(운동성 Aeromonas, 이른 봄) · <span class="r">적점병</span>(P. anguilliseptica, 봄 저수온) · <span class="r">에드워드병</span>(E. anguillarum) · 비브리오병(V. anguillarum, red pest의 유래) · ERM · 궤양병(Atypical ASS)</td></tr>
+<tr><td class="k">잉어 · 금붕어</td><td><span class="r">잉어 백운증</span>(월동 중) · 금붕어 궤양병 · 잉어 erythrodermatitis(Atypical ASS) · <span class="r">솔방울병</span>(MAS) · 담수 컬럼나리스</td></tr>
+<tr><td class="k">은어</td><td><span class="r">세균성 출혈성 복수증</span>(P. plecoglossicida, 수용 10일째) · 세균성 아가미병(5~10 g) · BKD(비연어과) · 냉수병</td></tr>
+<tr><td class="k">참돔 · 돌돔</td><td><span class="r">동계병</span>(P. anguilliseptica) · 해수 활주세균증(T. maritimum, 겨울 11~2월) · 유결절증</td></tr>
+<tr><td class="k">조피볼락</td><td><span class="r">궤양병</span>(Atypical ASS, 겨울~봄 10~17℃) · V. ordalii</td></tr>
+<tr><td class="k">방어 · 잿방어</td><td><span class="r">노카르디아증</span>(N. seriolae — 백색 결절) · 유결절증(P. damselae subsp. piscicida)</td></tr>
+<tr><td class="k">메기</td><td><span class="r">E. ictaluri</span>(enteric septicemia) · MAS(여름, 홍채 출혈)</td></tr>
+<tr><td class="k">부세</td><td><span class="r">내장백점병</span>(P. plecoglossicida, 16~19℃)</td></tr>
+<tr><td class="k">청어</td><td><span class="r">VEN</span>(어린 개체, 흰 아가미)</td></tr>
+<tr><td class="k">서대 · 대구</td><td>black patch necrosis(T. maritimum, 서대) · Atypical ASS 궤양병(대구) · 저수온성 비브리오병(대서양 대구)</td></tr>
+<tr class="hi"><td class="k">새우</td><td><span class="r">TSV</span>(흰다리, red tail) · <span class="r">YHV</span>(블랙타이거, 노란 두흉부) · <span class="r">IMNV</span>(흰다리, 하얀 꼬리) · <span class="r">AHPND</span>(간췌장, 급성) · <span class="r">NHP</span>(간췌장, 만성) · 발광 비브리오병</td></tr>
+<tr><td class="k">관상어</td><td>어류 결핵(구피 등 난태생어는 경란 수직감염) · 담수 컬럼나리스(cotton wool disease, mouth fungus)</td></tr>
+</tbody></table></div>
+<div class="note">원래 정리본 2개에 있던 사진·조직 소견·기출 해설은 그대로 두었다. 이 파일은 <b>대조·암기용</b>이므로, 헷갈리면 반드시 원본의 해당 파트로 돌아가 확인할 것.</div>
+</section>
+</div><script>(function(){
+const TITLE='기말 범위 — 질병별 비교표 & 결정 키워드';
+const SUBJ='수생생물의학 · 바이러스성 질병 ③ + 세균성 질병';
+const src=document.getElementById('src'), out=document.getElementById('pages');
+let p,b;
+function mkPage(auto){
+  const d=document.createElement('div');d.className='page'+(auto?' auto':'');
+  d.innerHTML='<div class="run"><span><b>'+TITLE+'</b></span><span>'+SUBJ+'</span></div><div class="body"></div><div class="pno"></div>';
+  out.appendChild(d);return d;
+}
+function fit(){
+  const r=p.querySelector('.run');
+  b.style.height=(p.clientHeight-parseFloat(getComputedStyle(p).paddingTop)-parseFloat(getComputedStyle(p).paddingBottom)-r.offsetHeight-8)+'px';
+  b.style.overflow='hidden';
+}
+function newPage(){p=mkPage();b=p.querySelector('.body');fit();}
+const over=()=>b.scrollHeight>b.clientHeight+1;
+
+function units(){
+  const kids=[...src.children], us=[];let pend=[];
+  kids.forEach(k=>{pend.push(k);if(!k.classList.contains('glue')){us.push(pend);pend=[];}});
+  if(pend.length)us.push(pend);return us;
+}
+/* 표가 한 쪽보다 길 때 행 단위로 쪼개고 머리행을 반복 */
+function splitTable(wrap){
+  if(!wrap||!wrap.querySelector)return false;
+  const tbl=wrap.querySelector('table');if(!tbl)return false;
+  const tb=tbl.querySelector('tbody');if(!tb)return false;
+  const rows=[...tb.children];if(rows.length<2)return false;
+  const head=tbl.querySelector('thead');
+  const wShell=wrap.cloneNode(false),tShell=tbl.cloneNode(false);
+  wShell.removeAttribute('id');tShell.removeAttribute('id');
+  rows.forEach(r=>r.remove());
+  let cur=tb;
+  rows.forEach(r=>{
+    cur.appendChild(r);
+    if(over()&&cur.children.length>1){
+      cur.removeChild(r);
+      newPage();
+      const w2=wShell.cloneNode(false),t2=tShell.cloneNode(false);
+      if(head)t2.appendChild(head.cloneNode(true));
+      const nb=document.createElement('tbody');t2.appendChild(nb);w2.appendChild(t2);b.appendChild(w2);
+      cur=nb;cur.appendChild(r);
+    }
+  });
+  return true;
+}
+/* 한 쪽에 안 들어가는 묶음은 자식 단위로 나눠 담기 */
+function distribute(el){
+  const kids=[...el.children];
+  if(kids.length<2){splitTable(el);return;}
+  const shell=el.cloneNode(false);shell.removeAttribute('id');
+  kids.forEach(k=>k.remove());
+  let cur=el;
+  const tallerThanPage=el=>el.getBoundingClientRect().height>b.clientHeight-2;
+  const bigTable=el=>{const t=el.querySelector&&el.querySelector('table tbody');return !!t&&t.children.length>=8;};
+  kids.forEach(k=>{
+    cur.appendChild(k);
+    if(!over())return;
+    /* 한 쪽에 절대 안 들어가는 표는 그 자리에서 행을 쪼개 이어 붙인다 */
+    if((tallerThanPage(k)||bigTable(k))&&splitTable(k)){cur=shell.cloneNode(false);b.appendChild(cur);return;}
+    if(cur.children.length>1){
+      cur.removeChild(k);
+      newPage();cur=shell.cloneNode(false);b.appendChild(cur);cur.appendChild(k);
+      if(over()&&splitTable(k)){cur=shell.cloneNode(false);b.appendChild(cur);}
+    }else if(splitTable(k)){
+      cur=shell.cloneNode(false);b.appendChild(cur);
+    }
+  });
+}
+function place(group){
+  group.forEach(e=>b.appendChild(e));
+  if(!over())return;
+  if(b.children.length>group.length){newPage();group.forEach(e=>b.appendChild(e));}
+  if(!over())return;
+  const last=group[group.length-1];
+  if(last.dataset&&last.dataset.nosplit!==undefined)return;
+  distribute(last);
+}
+function paginate(){
+  if(window.innerWidth<820){
+    const pg=mkPage(true);const bd=pg.querySelector('.body');
+    [...src.children].forEach(k=>bd.appendChild(k));pg.querySelector('.pno').textContent='';return;
+  }
+  newPage();
+  units().forEach(place);
+  [...out.querySelectorAll('.page')].forEach((pg,i)=>pg.querySelector('.pno').textContent=(i+1));
+}
+function nav(){
+  const n=document.getElementById('nav');let h='<div class="nt">목차</div>';
+  document.querySelectorAll('#pages [data-nav]').forEach(e=>{
+    const lv=e.dataset.nav, t=e.dataset.navt||e.textContent;
+    h+='<a class="l'+lv+'" href="#'+e.id+'">'+t+'</a>';
+  });
+  n.innerHTML=h;
+  const links=[...n.querySelectorAll('a')];
+  const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id));}})},{rootMargin:'0px 0px -75% 0px'});
+  document.querySelectorAll('#pages [data-nav]').forEach(e=>io.observe(e));
+}
+function go(){paginate();nav();if(location.hash){const t=document.querySelector(location.hash);if(t)t.scrollIntoView();}}
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(()=>setTimeout(go,50));setTimeout(()=>{if(!out.children.length)go();},2500);}else window.addEventListener('load',go);
+})();
+</script><script>/* 형광펜·펜 필기 오버레이
+   - 각 A4 쪽 위에 SVG 레이어를 얹고, 좌표는 '쪽 너비 1000' 기준으로 정규화해 저장
+   - 저장은 이 브라우저(localStorage)에만. 다른 기기·다른 사람에게는 안 보임 */
+(function(){
+const NS='http://www.w3.org/2000/svg';
+const KEY='ink:'+(document.title||'doc');
+const TOOLS=[
+  {id:'y',n:'노랑 형광펜',t:'hl', c:'#ffe24a',w:17,o:.45},
+  {id:'p',n:'분홍 형광펜',t:'hl', c:'#ff8ab5',w:17,o:.40},
+  {id:'g',n:'초록 형광펜',t:'hl', c:'#86dc8a',w:17,o:.40},
+  {id:'b',n:'파랑 형광펜',t:'hl', c:'#8ec5ff',w:17,o:.45},
+  {id:'K',n:'검정 펜',   t:'pen',c:'#111111',w:2.4},
+  {id:'R',n:'빨강 펜',   t:'pen',c:'#c62828',w:2.4},
+  {id:'B',n:'파랑 펜',   t:'pen',c:'#1f3a68',w:2.4},
+  {id:'E',n:'지우개',    t:'er'}
+];
+let on=false, finger=false, tool=TOOLS[0];
+let data={}, hist=[], pages=[], saveT=null;
+
+function load(){try{data=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){data={}}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
+function queueSave(){clearTimeout(saveT);saveT=setTimeout(save,400);}
+
+function mk(tag,attrs){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);return e;}
+function path(s){
+  const d=s.d;let p='M'+d[0]+' '+d[1];
+  for(let i=2;i<d.length;i+=2)p+='L'+d[i]+' '+d[i+1];
+  return mk('path',{d:p,fill:'none',stroke:s.c,'stroke-width':s.w,'stroke-linecap':'round','stroke-linejoin':'round',
+    'stroke-opacity':s.o||1, ...(s.t==='hl'?{'stroke-linecap':'butt'}:{})});
+}
+function redraw(p){
+  while(p.g.firstChild)p.g.removeChild(p.g.firstChild);
+  (data[p.key]||[]).forEach(s=>p.g.appendChild(path(s)));
+}
+function attach(){
+  pages=[];
+  const list=[...document.querySelectorAll('#pages .page')];
+  list.forEach((el,i)=>{
+    const r=el.getBoundingClientRect();
+    const h=Math.round(1000*r.height/r.width);
+    const svg=mk('svg',{class:'inklayer',viewBox:'0 0 1000 '+h,preserveAspectRatio:'none','aria-hidden':'true'});
+    const g=mk('g',{});svg.appendChild(g);el.appendChild(svg);
+    const p={el,svg,g,h,key:(window.innerWidth<820?'m':'d')+i};
+    pages.push(p);redraw(p);
+    svg.addEventListener('pointerdown',e=>down(e,p));
+  });
+  setOn(on);
+}
+function pt(e,p){
+  const r=p.svg.getBoundingClientRect();
+  return [Math.round((e.clientX-r.left)/r.width*1000*10)/10,
+          Math.round((e.clientY-r.top)/r.height*p.h*10)/10];
+}
+let cur=null,curEl=null,curPage=null,erased=null;
+function allow(e){return e.pointerType==='pen'||e.pointerType==='mouse'||finger;}
+function down(e,p){
+  if(!on||!allow(e))return;
+  e.preventDefault();p.svg.setPointerCapture(e.pointerId);
+  curPage=p;
+  if(tool.t==='er'){erased=[];erase(e,p);return;}
+  cur={t:tool.t,c:tool.c,w:tool.w,o:tool.o,d:pt(e,p)};
+  curEl=path(cur);p.g.appendChild(curEl);
+}
+function move(e){
+  if(!on||!curPage)return;
+  if(tool.t==='er'){if(erased)erase(e,curPage);return;}
+  if(!cur)return;
+  const q=pt(e,curPage),d=cur.d;
+  if(Math.abs(q[0]-d[d.length-2])<1.2&&Math.abs(q[1]-d[d.length-1])<1.2)return;
+  d.push(q[0],q[1]);curEl.setAttribute('d',curEl.getAttribute('d')+'L'+q[0]+' '+q[1]);
+}
+function up(){
+  if(tool.t==='er'){
+    if(erased&&erased.length)hist.push({k:'del',items:erased});
+    erased=null;curPage=null;queueSave();return;
+  }
+  if(cur&&curPage){
+    if(cur.d.length<4){cur.d.push(cur.d[0]+0.6,cur.d[1]+0.6);curEl.setAttribute('d',curEl.getAttribute('d')+'L'+(cur.d[0]+0.6)+' '+(cur.d[1]+0.6));}
+    (data[curPage.key]=data[curPage.key]||[]).push(cur);
+    hist.push({k:'add',key:curPage.key});queueSave();
+  }
+  cur=null;curEl=null;curPage=null;
+}
+function erase(e,p){
+  const q=pt(e,p),arr=data[p.key];if(!arr||!arr.length)return;
+  const R=14;let hit=false;
+  for(let i=arr.length-1;i>=0;i--){
+    const d=arr[i].d;
+    for(let j=0;j<d.length;j+=2){
+      if(Math.abs(d[j]-q[0])<R&&Math.abs(d[j+1]-q[1])<R){
+        erased.push({key:p.key,i,s:arr[i]});arr.splice(i,1);hit=true;break;
+      }
+    }
+  }
+  if(hit){redraw(p);queueSave();}
+}
+function undo(){
+  const h=hist.pop();if(!h)return;
+  if(h.k==='add'){(data[h.key]||[]).pop();}
+  else h.items.forEach(it=>{(data[it.key]=data[it.key]||[]).splice(it.i,0,it.s);});
+  pages.forEach(redraw);queueSave();
+}
+let clearArm=0;
+function clearAll(btn){
+  if(Date.now()-clearArm>2500){clearArm=Date.now();btn.textContent='정말 지울까요?';btn.classList.add('arm');
+    setTimeout(()=>{if(Date.now()-clearArm>2400){btn.textContent='전체 지우기';btn.classList.remove('arm');}},2600);return;}
+  clearArm=0;btn.textContent='전체 지우기';btn.classList.remove('arm');
+  data={};hist=[];pages.forEach(redraw);save();
+}
+function setOn(v){
+  on=v;
+  document.getElementById('inkbar').classList.toggle('open',v);
+  document.getElementById('inktoggle').setAttribute('aria-pressed',String(v));
+  document.body.classList.toggle('inkon',v);
+  pages.forEach(p=>{p.svg.style.pointerEvents=v?'auto':'none';});
+}
+function ui(){
+  const bar=document.createElement('div');bar.id='inkbar';
+  let h='<div class="inkrow">';
+  TOOLS.forEach(t=>{
+    h+='<button type="button" class="inkt'+(t.t==='er'?' er':'')+'" data-t="'+t.id+'" title="'+t.n+'">'+
+       (t.t==='er'?'⌫':'<i style="background:'+t.c+';'+(t.t==='pen'?'height:4px;border-radius:2px;':'height:13px;border-radius:2px;opacity:.75;')+'"></i>')+'</button>';
+  });
+  h+='</div><div class="inkrow2"><button type="button" id="inkundo">되돌리기</button>'+
+     '<button type="button" id="inkclear">전체 지우기</button>'+
+     '<label><input type="checkbox" id="inkfinger"> 손가락으로도 쓰기</label></div>';
+  bar.innerHTML=h;document.body.appendChild(bar);
+  const tog=document.createElement('button');
+  tog.id='inktoggle';tog.type='button';tog.textContent='✎ 필기';tog.setAttribute('aria-pressed','false');
+  document.body.appendChild(tog);
+  tog.addEventListener('click',()=>setOn(!on));
+  bar.addEventListener('click',e=>{
+    const b=e.target.closest('.inkt');
+    if(b){tool=TOOLS.find(t=>t.id===b.dataset.t);
+      [...bar.querySelectorAll('.inkt')].forEach(x=>x.classList.toggle('sel',x===b));return;}
+    if(e.target.id==='inkundo')undo();
+    if(e.target.id==='inkclear')clearAll(e.target);
+  });
+  bar.querySelector('#inkfinger').addEventListener('change',e=>{finger=e.target.checked;});
+  bar.querySelector('.inkt').classList.add('sel');
+  addEventListener('pointermove',move,{passive:false});
+  addEventListener('pointerup',up);addEventListener('pointercancel',up);
+}
+function start(){
+  if(!document.querySelector('#pages .page')){setTimeout(start,250);return;}
+  load();ui();attach();
+  let w=innerWidth;
+  addEventListener('resize',()=>{
+    if(Math.abs(innerWidth-w)<40)return;w=innerWidth;
+    document.querySelectorAll('.inklayer').forEach(s=>s.remove());setTimeout(attach,400);
+  });
+  addEventListener('beforeunload',save);
+}
+if(document.readyState==='loading')addEventListener('DOMContentLoaded',()=>setTimeout(start,300));
+else setTimeout(start,300);
+})();
+</script></body></html>
